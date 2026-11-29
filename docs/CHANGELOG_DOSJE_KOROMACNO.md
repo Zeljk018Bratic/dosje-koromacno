@@ -3,15 +3,15 @@
 Sve značajne promjene u ovom projektu bit će dokumentirane u ovoj datoteci.
 
 ## [29.11.2026.]
-
-[2026-11-29] Natura Histrica / SPUO lanac: dokumentirano 6 dokumenata (E-173..E-178).
-  FORENZIČKA DISTINKCIJA: NH (11.02.2026.) "značajan utjecaj ne može se isključiti" (široko)
-  vs. MZOZT ZZOP (13.02.2026.) "prihvatljivo za ekološku mrežu" (usko) — različiti predmeti procjene.
-  Odluka Općine 03.04.2026. (SPUO nije potreban) oslonjena na ZZOP, uz NH upozorenje → OTVORENO pravno pitanje.
-  ⚠ ANAHRONIZAM: mišljenje IŽ (E-178) 04.11.2025. prethodi Odluci o započinjanju (23.01.2026.) i zahtjevu (30.01.2026.).
-  ⚠ NEGATIVAN NALAZ NH: nisu provođena terenska istraživanja (javno dostupni podaci) → provjeriti svih 7 točaka zahtjeva.
-  ⚠ 01b ponovljen u dva batcha — provjeriti duplikat.
-  Nova osoba u lancu: Ondina Pifar / stranka "Javno dobro" (OIB [OIB_REDACTED]) — FAKT (dokument), bez atribucije namjere.
+### 🚀 Dodano (Added) — Natura/SPUO lanac (E-173 do E-180)
+- **E-173**: ZPPI odgovor JU Natura Histrica (26.11.2026.) — dostava mišljenja 11.02.2026. (350-02/26-01/4; 02/2026) + korespondencije s Općinom Raša i IŽ, odgovor na ZPPI Ondine Pifar (stranka Javno dobro, OIB [OIB_REDACTED]). **EKSPlicitno:** nisu provođena terenska istraživanja; korišteni javno dostupni podaci (bioportal). Negativan nalaz za istraživačke točke zahtjeva.
+- **E-174**: Zahtjev Općine Raša za mišljenje NH (30.01.2026., KLASA: 350-01/23-01/5, URBROJ: 2163-31-2/1-26-38) — u postupku ocjene potrebe SPUO V. ID PPUO Raša; uključuje prethodnu ocjenu prihvatljivosti za ekološku mrežu (ZON).
+- **E-175**: Prijedlog Odluke o 1. ID Odluke o izradi V. ID PPUO Raša (08.04.2026., KLASA: 024-03/26-01/4, URBROJ: 2163-31-3-26-2) — proširenje zone TC Koromačno + industrijske luke prema jugu; prostorni uvjeti za KOdeCO Net Zero. Napomena: Zaključak OV 14.10.2026. nema obvezujući pravni učinak u postupcima izdavanja akata.
+- **E-176**: Odluka o započinjanju postupka ocjene o potrebi SPUO V. ID PPUO Raša (23.01.2026., KLASA: 024-02/26-01/4, URBROJ: 2163-31-1-26-4). ⚠️ **Napomena:** ime datoteke sadrži tipfeler "pottebi" (umjesto "potrebi").
+- **E-177**: Obrazac o ocjeni potrebe SPUO (2026.) — kriteriji: veličina, otpad, onečišćenje, rizik, krajobraz, bioraznolikost, zdravlje, kulturna baština, kumulativni → zaključak SPUO nije potreban.
+- **E-178**: Mišljenje UO za održivi razvoj Istarske županije (04.11.2025., KLASA: 350-03/25-01/398). ⚠️ **ANAHRONIZAM:** datum 04.11.2025. prethodi Odluci o započinjanju (23.01.2026., E-176) i zahtjevu Općine (30.01.2026., E-174) — provjeriti izvorni akt/datum zaprimanja.
+- **E-179**: Obavijest i Odluka o izradi V. ID PPUO Raša (prilog 1 u NH dostavi). Prema nastavili.md Odluka o izradi 16.05.2023. — datum i KLASA/URBROJ potvrditi iz PDF-a.
+- **E-180**: **PRIMARNI AKT** — Mišljenje JU Natura Histrica (11.02.2026., KLASA: 350-02/26-01/4, URBROJ: 02/2026) — značajan negativan utjecaj na okoliš NE MOŽE SE ISKLJUČITI zbog proširenja industrijske luke Koromačno i zahvata na obali/morskom dnu. Do sada samo citirano (E-144, E-173); sada izvornik u dosjeu → status 🟡→🟢 FAKT.
 
 ### 🚀 Dodano (Added) — Gospić/FZOEU klaster (E-164 do E-172)
 - **E-164**: Odluka Vlade RH (10.09.2026., KLASA: 022-03/26-04/400, URBROJ: 50301-05/31-26-3) — Holcim (Hrvatska) d.o.o. + NEXE d.d. određeni kao izvršitelji zbrinjavanja neopasnog otpada na PPK Velebit, Bilajska 50, Gospić. KBO: 07 02 13, 19 12 12, 19 12 04. Vrijednost: 357.500,00 EUR bez PDV-a. Rok: 45 dana. ⚠️ **KONTRADIKCIJA**: URBROJ na vrhu dokumenta `26-3`, na dnu `26-2`.
@@ -24,6 +24,38 @@ Sve značajne promjene u ovom projektu bit će dokumentirane u ovoj datoteci.
 - **E-171**: Ugovor o usluzi nadzora (18.09.2026., br. 2026/005724, KLASA: 351-04/26-02/15, URBROJ: 563-10/372-26-6) — FZOEU + FRANOLIĆ PROJEKTI d.o.o. (Vedran Franolić). Vrijednost 14.400,00 EUR bez PDV-a. Okvirna količina 650,00 t. Rok 7 mjeseci.
 - **E-172**: Elaborati procjene opasnih svojstava + analitička izvješća (Sample Control d.o.o., 02.07.2026., anal. br. 2026/30985–30994) — 3 elaborata (HP1–HP15) + 10 analitičkih izvješća. Lokacija BIG-BAG vreće, Novoselo Bilajsko 50, Gospić. Uzorkovanje po HRN EN 14899:2007 (3 skupine × 16 vreća = 48 vreća, 3 kompozita). **Sva tri KBO proglašena NEOPASNIMA** (DOC: 07 02 13=53, 19 12 04=55, 19 12 12=450; MDK 800). Ogrjevna vrijednost: 15,0 / 28,4 / 16,2 MJ/kg.
 
+### 🚀 Dodano (Added) — Civilna zaštita & Inicijative (E-158 do E-163)
+- **E-158**: Inicijativa vijećnice (18.11.2026.) — Dopis Admine Žakule predsjedniku OV Bedrini; pečat "Primljeno 19-11-2026" bez KLASA/URBROJ. Dokumentiran kroz 3 jedinstvena screenshot-a (zakula1/2/3.jpg); zakula.jpg = zakula3.jpg duplikat.
+- **E-159**: FB objava (28.11.2026.) — Bedrina najavio uvrštavanje točke u dnevni red prosinačke sjednice. **TVRDNJA (atribuirano)**.
+- **E-160**: ZPPI Zahtjev (Peticija 7.152, 28.11.2026.) — Općina Raša. Rok ~13.12.2026.
+- **E-161**: Vanjski plan CZ (29.11.2026.) — Istarska županija. Lanac slanja: .eml + PDF + Fw + automatski odgovor MUP-a (potvrda zaprimanja 29.11.2026. u 02:55).
+- **E-162**: Procjena rizika IŽ (2022.) — Str. 184 eksplicitno navodi Holcim kao izvor industrijske opasnosti. ⏳ **HASH NEDOSTAJE**.
+- **E-163**: ZPPI Zahtjev (29.11.2026.) — IŽ / Grad Labin / Ravnateljstvo CZ. Rok ~14.12.2026.
+
+### 🔬 Forenzički nalazi (Forensic Findings)
+- **PRAVNI ŠAV SPUO:** Dva mišljenja istog mjeseca (veljača 2026.) daju različite signale:
+  - NH (11.02.2026., E-180): "značajan utjecaj ne može se isključiti" (široki opseg: obalna/morska staništa, krajobraz, nasipavanje, produbljivanje dna)
+  - MZOZT ZZOP (13.02.2026., E-144 kontekst): "prihvatljivo za ekološku mrežu" (uski opseg: Natura 2000)
+  - Odluka Općine 03.04.2026. (SPUO nije potreban) oslonjena na ZZOP, uz NH upozorenje → **OTVORENO pravno pitanje** (ne optužba).
+- **NEGATIVAN NALAZ NH (E-173):** nisu provođena terenska istraživanja; korišteni javno dostupni podaci (bioportal.hr); nema ugovorenih vanjskih izvršitelja.
+- **ANAHRONIZAM IŽ (E-178):** mišljenje 04.11.2025. prethodi Odluci o započinjanju (23.01.2026.) i zahtjevu Općine (30.01.2026.) — provjeriti izvorni akt/datum zaprimanja.
+- **DOC FLIP 2024→2026 (E-168 vs E-172):** Isti KBO, ista lokacija (Bilajska 50), dva laboratorija, dvije godine:
+  | KBO | DOC 2024 (Štampar/DIRH) | Ocj. 2024 | DOC 2026 (Sample Control) | Ocj. 2026 |
+  |---|---|---|---|---|
+  | 19 12 04 | 93,8 mg/kg | **Da** | 55 mg/kg | Da |
+  | 19 12 12 | 2290/4390/1410 | **Ne ×3** | 450 mg/kg | **Da** |
+  | 07 02 13 | **5010** (6,25× MDK) | **Ne** | **53** (≈95× niže) | **Da** |
+  **OTVORENO**: razlika može biti (a) drugačiji materijalni tok, (b) vremensko starenje, (c) drugačija pozicija uzorkovanja, (d) različit protokol (DIRH višezahvatni vs. Sample kompozit).
+- **PRAVNI ŠAV JN:** Poništenje JN 09.09.2026. (E-169) → Odluka Vlade 10.09.2026. (E-164), ista cijena 357.500 EUR. **OTVORENO**: je li izravno imenovanje bez nove JN utemeljeno na čl. 8./10./11. ZGO ili zaobilazi ZJN 2016?
+- **MASS-BALANCE:** Okvirna količina (Ugovor nadzora) = 650,00 t. Kumulativno obračunato = 256,46 t (39,5%). Preostalo ≈ 393,5 t + vreća 30 (19 12 11\* OPASNI) + otpad u hali (zabrana viličara, Hudec Plan FZO 01-951 rev.2).
+- **DUPlikati identificirani:** `06 IZVJEŠĆE 1.PS - NADZOR.pdf` = `IZVJEŠĆE 1.PS NADZOR.pdf` (SHA256: `C204FBCA...CC21C66`); `07 IZVJEŠĆE 2.PS - NADZOR.pdf` = `IZVJEŠĆE 2.PS NADZOR.pdf` (SHA256: `2F056621...E8F1E16`). 11 datoteka = 9 jedinstvenih dokumenata.
+- **01b (E-175):** postoji samo u `docs/Natura Histrica/` — nema duplikata u cijelom repo-u.
+
+### ⏳ Otvoreno (Pending)
+- **E-159, E-162:** hashovi i dalje nedostaju (datoteke nisu bile u batchevima).
+- **E-181 (predloženo):** ZPPI Općina Raša — obrazloženje Odluke 03.04.2026. (zašto ZZOP umjesto SPUO).
+- **E-182 (predloženo):** ZPPI IŽ — izvor + datum zaprimanja za E-178 (anahronizam).
+- **E-173 provjera:** Ondina je tražila 7 točaka; NH dostavila mišljenje + korespondenciju, ali za istraživačke točke dala negativan nalaz → provjeriti je li dostavljeno svih 7 ili samo dio; ako dio izostaje bez obrazloženja → žalba Povjereniku (uz HZ-2026-014, rok 01.12.).
 ### 🔬 Forenzički nalazi (Forensic Findings)
 - **DOC FLIP 2024→2026**: Isti KBO, ista lokacija (Bilajska 50), dva laboratorija, dvije godine:
   | KBO | DOC 2024 (Štampar/DIRH) | Ocj. 2024 | DOC 2026 (Sample Control) | Ocj. 2026 |
