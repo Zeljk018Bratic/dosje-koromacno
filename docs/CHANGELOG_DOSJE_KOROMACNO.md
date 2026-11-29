@@ -2,6 +2,54 @@
 
 Sve značajne promjene u ovom projektu bit će dokumentirane u ovoj datoteci.
 
+## [29.11.2026.]
+### 🚀 Dodano (Added) — Gospić/FZOEU klaster (E-164 do E-172)
+- **E-164**: Odluka Vlade RH (10.09.2026., KLASA: 022-03/26-04/400, URBROJ: 50301-05/31-26-3) — Holcim (Hrvatska) d.o.o. + NEXE d.d. određeni kao izvršitelji zbrinjavanja neopasnog otpada na PPK Velebit, Bilajska 50, Gospić. KBO: 07 02 13, 19 12 12, 19 12 04. Vrijednost: 357.500,00 EUR bez PDV-a. Rok: 45 dana. ⚠️ **KONTRADIKCIJA**: URBROJ na vrhu dokumenta `26-3`, na dnu `26-2`.
+- **E-165**: Odluka MZOZT o produljenju roka (22.10.2026., KLASA: 011-01/26-01/1025, URBROJ: 517-09-1-26-1) — produljenje za +30 dana do 24.11.2026. ⚠️ **KONTRADIKCIJA**: Navodi "Holcim **d.d.**" umjesto "Holcim (Hrvatska) **d.o.o.**" (E-164). ROK ISTJEKAO 24.11.2026.; nema dokaza izvršenja.
+- **E-166**: Izvješće nadzora 1.PS (19.10.2026., IOD: I-05-F-1174-170/26) — NEXE: 31,280 t (19 12 04), 17.204,00 EUR bez PDV-a. Utovar 25.09.2026., 32 vreće, bagerom zbog pucanja ambalaže.
+- **E-167**: Izvješće nadzora 2.PS (17.11.2026., IOD: I-05-F-1174-171/26) — NEXE: 112,900 t (6× 19 12 04 + 1× 19 12 12), 62.095,00 EUR. HOLCIM: 161,800 t preuzeto / 112,280 t obračunato, 61.754,00 EUR. **Lanac**: Sekundar Usluge d.o.o. (OIB 71392384822) → Geocycle Hrvatska d.o.o. (OIB 54207561957) → Holcim Koromačno. **Saldo 49,520 t** (pošiljke 6, 7, 8 — "proizvodnja u tijeku"). **Vreća br. 30** (plava) izdvojena → KBO **19 12 11\*** (OPASNI), ostala na lokaciji; Bioinstitut OT 00761/26 (21.10.2026.). Kumulativno 256,46 t / 141.053,00 EUR. ZAVRŠETAK NIJE POTVRĐEN.
+- **E-168**: Laboratorijski izvještaji DIRH (NZZJZAS, 18.04.2024., KLASA: 351-04/24-02/75) — 5 uzoraka (16–20), Gospić Bilajska 50. Inspektori: Jadranka Krstelj, Marijana Božičević. **4/5 uzoraka NE zadovoljava NN 4/23** (DOC iznad MDK 800 mg/kg s.t.): U17=2290, U18=4390, U19=5010, U20=1410.
+- **E-169**: Odluka o poništenju JN (09.09.2026., KLASA: 406-07/26-03/7, URBROJ: 563-10/61-26-50) — TABAK GRUPA povukla ponudu 08.09.2026.; preostala (CE-ZA-R+SAUBERMACHER-TS) neprihvatljiva (578.500 EUR > 400.000 EUR). Odgovorna osoba: Luka Balen.
+- **E-170**: Zapisnik o pregledu i ocjeni ponuda (25.08.–09.09.2026., E-VV-9/2026/R4) — Procijenjena vrijednost 400.000 EUR. TABAK GRUPA: 357.500 EUR (odabrana 01.09., povučena 08.09.). CE-ZA-R+SAUBERMACHER-TS: 578.500 EUR (odbijena).
+- **E-171**: Ugovor o usluzi nadzora (18.09.2026., br. 2026/005724, KLASA: 351-04/26-02/15, URBROJ: 563-10/372-26-6) — FZOEU + FRANOLIĆ PROJEKTI d.o.o. (Vedran Franolić). Vrijednost 14.400,00 EUR bez PDV-a. Okvirna količina 650,00 t. Rok 7 mjeseci.
+- **E-172**: Elaborati procjene opasnih svojstava + analitička izvješća (Sample Control d.o.o., 02.07.2026., anal. br. 2026/30985–30994) — 3 elaborata (HP1–HP15) + 10 analitičkih izvješća. Lokacija BIG-BAG vreće, Novoselo Bilajsko 50, Gospić. Uzorkovanje po HRN EN 14899:2007 (3 skupine × 16 vreća = 48 vreća, 3 kompozita). **Sva tri KBO proglašena NEOPASNIMA** (DOC: 07 02 13=53, 19 12 04=55, 19 12 12=450; MDK 800). Ogrjevna vrijednost: 15,0 / 28,4 / 16,2 MJ/kg.
+
+### 🔬 Forenzički nalazi (Forensic Findings)
+- **DOC FLIP 2024→2026**: Isti KBO, ista lokacija (Bilajska 50), dva laboratorija, dvije godine:
+  | KBO | DOC 2024 (Štampar/DIRH) | Ocj. 2024 | DOC 2026 (Sample Control) | Ocj. 2026 |
+  |---|---|---|---|---|
+  | 19 12 04 | 93,8 mg/kg | **Da** | 55 mg/kg | Da |
+  | 19 12 12 | 2290/4390/1410 | **Ne ×3** | 450 mg/kg | **Da** |
+  | 07 02 13 | **5010** (6,25× MDK) | **Ne** | **53** (≈95× niže) | **Da** |
+  **OTVORENO**: razlika može biti (a) drugačiji materijalni tok, (b) vremensko starenje, (c) drugačija pozicija uzorkovanja, (d) različit protokol (DIRH višezahvatni vs. Sample kompozit).
+- **PRAVNI ŠAV**: Poništenje JN 09.09.2026. (E-169) → Odluka Vlade 10.09.2026. (E-164), ista cijena 357.500 EUR. **OTVORENO**: je li izravno imenovanje bez nove JN utemeljeno na čl. 8./10./11. ZGO ili zaobilazi ZJN 2016?
+- **MASS-BALANCE**: Okvirna količina (Ugovor nadzora) = 650,00 t. Kumulativno obračunato = 256,46 t (39,5%). Preostalo ≈ 393,5 t + vreća 30 (19 12 11\* OPASNI) + otpad u hali (zabrana viličara, Hudec Plan FZO 01-951 rev.2).
+- **DUPlikati identificirani**: `06 IZVJEŠĆE 1.PS - NADZOR.pdf` = `IZVJEŠĆE 1.PS NADZOR.pdf` (SHA256: `C204FBCA...CC21C66`); `07 IZVJEŠĆE 2.PS - NADZOR.pdf` = `IZVJEŠĆE 2.PS NADZOR.pdf` (SHA256: `2F056621...E8F1E16`). 11 datoteka = 9 jedinstvenih dokumenata.
+
+### 📋 Dodano — Civilna zaštita & Inicijative (E-158 do E-163)
+- **E-158**: Inicijativa vijećnice (18.11.2026.) — Dopis Admine Žakule predsjedniku OV Bedrini; pečat "Primljeno 19-11-2026" bez KLASA/URBROJ. Dokumentiran kroz 3 jedinstvena screenshot-a (zakula1/2/3.jpg); zakula.jpg = zakula3.jpg duplikat.
+- **E-159**: FB objava (28.11.2026.) — Bedrina najavio uvrštavanje točke u dnevni red prosinačke sjednice. **TVRDNJA (atribuirano)**.
+- **E-160**: ZPPI Zahtjev (Peticija 7.152, 28.11.2026.) — Općina Raša. Rok ~13.12.2026.
+- **E-161**: Vanjski plan CZ (29.11.2026.) — Istarska županija. Lanac slanja: .eml + PDF + Fw + automatski odgovor MUP-a (potvrda zaprimanja 29.11.2026. u 02:55).
+- **E-162**: Procjena rizika IŽ (2022.) — Str. 184 eksplicitno navodi Holcim kao izvor industrijske opasnosti. ⏳ **HASH NEDOSTAJE**.
+- **E-163**: ZPPI Zahtjev (29.11.2026.) — IŽ / Grad Labin / Ravnateljstvo CZ. Rok ~14.12.2026.
+
+### 🛠️ Ažurirano (Updated)
+- Evidence_Matrix_CANON_v2.csv: dodani redci E-158 do E-172 (hashovi za E-164 do E-172 potvrđeni PowerShell skriptom).
+- `docs/zppi_fzoeu/` folder: 11 PDF-ova hashirano, 9 jedinstvenih dokumenata.
+- `docs/Civilna_Zastita/` folder: 7 datoteka hashirano (E-161, E-163 lanac slanja).
+
+### ⏳ Otvoreno (Pending)
+- **E-159, E-162**: hashovi i dalje nedostaju (datoteke nisu bile u batchevima).
+- **E-173 (predloženo)**: ZPPI mass-balance (MZOZT + FZOEU) — rok 24.11.2026. istekao; traži se potvrda izvršenja, e-ONTO/ISGO zapisi, obrazloženje "objektivnih okolnosti" (E-165).
+- **Bioinstitut OT 00761/26**: izvještaj za vreću br. 30 (KBO 19 12 11\* OPASNI) nedostaje — tražiti ZPPI-jem.
+- **DKOM/DORH pravno mišljenje**: šav poništenje→izravno imenovanje (E-169→E-164) — kao pravno pitanje, ne optužba.
+
+---
+
+## [15.10.2026.]
+*(nastavlja se prethodni sadržaj...)*
+
 ## [15.10.2026.]
 ### 🚀 Dodano (Added)
 - **E-077**: Dodan "MASTER FORENZIČKI STATUS 14.10.2026." kao kanonski kontrolni dokument koji definira pravila zaključivanja i prioritete ZPPI.
