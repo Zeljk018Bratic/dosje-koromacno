@@ -1,7 +1,7 @@
 # MASTER FORENZIČKI STATUS — DOSJE KOROMAČNO
 **Datum:** 29.11.2026. (ažurirano s Gospić/FZOEU klasterom E-164 do E-172)
 **Prethodna verzija:** 14.10.2026. (v1.0)
-**Status:** Kanonski kontrolni dokument
+**Status:** Kanonski kontrolni dokument 
 **Svrha:** Jasno odvojiti dokazano od nedokazanog. Zaštititi dosje od prejakih zaključaka i osigurati da svaka tvrdnja ima uporište u dokumentu.
 
 ---
