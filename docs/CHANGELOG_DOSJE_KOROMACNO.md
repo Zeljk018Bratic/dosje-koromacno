@@ -3,6 +3,16 @@
 Sve značajne promjene u ovom projektu bit će dokumentirane u ovoj datoteci.
 
 ## [29.11.2026.]
+
+[2026-11-29] Natura Histrica / SPUO lanac: dokumentirano 6 dokumenata (E-173..E-178).
+  FORENZIČKA DISTINKCIJA: NH (11.02.2026.) "značajan utjecaj ne može se isključiti" (široko)
+  vs. MZOZT ZZOP (13.02.2026.) "prihvatljivo za ekološku mrežu" (usko) — različiti predmeti procjene.
+  Odluka Općine 03.04.2026. (SPUO nije potreban) oslonjena na ZZOP, uz NH upozorenje → OTVORENO pravno pitanje.
+  ⚠ ANAHRONIZAM: mišljenje IŽ (E-178) 04.11.2025. prethodi Odluci o započinjanju (23.01.2026.) i zahtjevu (30.01.2026.).
+  ⚠ NEGATIVAN NALAZ NH: nisu provođena terenska istraživanja (javno dostupni podaci) → provjeriti svih 7 točaka zahtjeva.
+  ⚠ 01b ponovljen u dva batcha — provjeriti duplikat.
+  Nova osoba u lancu: Ondina Pifar / stranka "Javno dobro" (OIB [OIB_REDACTED]) — FAKT (dokument), bez atribucije namjere.
+
 ### 🚀 Dodano (Added) — Gospić/FZOEU klaster (E-164 do E-172)
 - **E-164**: Odluka Vlade RH (10.09.2026., KLASA: 022-03/26-04/400, URBROJ: 50301-05/31-26-3) — Holcim (Hrvatska) d.o.o. + NEXE d.d. određeni kao izvršitelji zbrinjavanja neopasnog otpada na PPK Velebit, Bilajska 50, Gospić. KBO: 07 02 13, 19 12 12, 19 12 04. Vrijednost: 357.500,00 EUR bez PDV-a. Rok: 45 dana. ⚠️ **KONTRADIKCIJA**: URBROJ na vrhu dokumenta `26-3`, na dnu `26-2`.
 - **E-165**: Odluka MZOZT o produljenju roka (22.10.2026., KLASA: 011-01/26-01/1025, URBROJ: 517-09-1-26-1) — produljenje za +30 dana do 24.11.2026. ⚠️ **KONTRADIKCIJA**: Navodi "Holcim **d.d.**" umjesto "Holcim (Hrvatska) **d.o.o.**" (E-164). ROK ISTJEKAO 24.11.2026.; nema dokaza izvršenja.
