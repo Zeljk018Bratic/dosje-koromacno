@@ -1,10 +1,11 @@
 <!DOCTYPE html>
+
 <html lang="hr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Građani Labinštine Odlučuju | Dosje Koromačno</title>
-    <style>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Građani Labinštine Odlučuju | Dosje Koromačno</title>
+<style>
         :root { --primary: #1a365d; --accent: #c53030; --bg: #f7fafc; --text: #2d3748; --light: #ffffff; --border: #e2e8f0; }
         html { scroll-behavior: smooth; }
         body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: var(--text); background: var(--bg); margin: 0; padding: 0; }
@@ -58,74 +59,89 @@
             .template-box { border: 1px solid #000; white-space: pre-wrap; }
             h2 { border-bottom: 1px solid #000; }
         }
-    </style>
+    
+        /* OLYMPUS vs KOdeCO VISUAL COMPARISON */
+        .comparison-hero { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin:25px 0; }
+        .project-photo { margin:0; background:#fff; border:1px solid var(--border); border-radius:8px; overflow:hidden; box-shadow:0 3px 8px rgba(0,0,0,.08); }
+        .project-photo img { width:100%; height:240px; object-fit:cover; display:block; }
+        .project-photo figcaption { padding:14px 16px; font-size:.92rem; }
+        .project-photo figcaption strong { display:block; color:var(--primary); font-size:1.05rem; margin-bottom:4px; }
+        .metric-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin:20px 0; }
+        .metric { background:#edf2f7; border-radius:8px; padding:16px; text-align:center; border:1px solid var(--border); }
+        .metric strong { display:block; font-size:1.45rem; color:var(--primary); }
+        .metric span { font-size:.82rem; }
+        .source-note { font-size:.82rem; color:#718096; margin-top:8px; }
+        .warning-box { background:#fffaf0; border-left:5px solid #dd6b20; padding:18px; border-radius:0 8px 8px 0; margin:20px 0; }
+        .fact-box { background:#f0fff4; border-left:5px solid #38a169; padding:18px; border-radius:0 8px 8px 0; margin:20px 0; }
+        @media (max-width:768px) {
+            .comparison-hero { grid-template-columns:1fr; }
+            .metric-grid { grid-template-columns:1fr 1fr; }
+            .project-photo img { height:210px; }
+        }
+        @media print {
+            .comparison-hero { grid-template-columns:1fr 1fr; }
+            .project-photo img { height:180px; }
+        }
+</style>
 </head>
 <body>
-
 <header>
-    <h1>GRAĐANI LABINŠTINE ODLUČUJU</h1>
-    <p>Legalno. Organizirano. Transparentno. Bez skrivenih agenda.</p>
+<h1>GRAĐANI LABINŠTINE ODLUČUJU</h1>
+<p>Legalno. Organizirano. Transparentno. Bez skrivenih agenda.</p>
 </header>
-
 <div class="container">
-
-    <div class="hero-statement">
+<div class="hero-statement">
         "Ovo nije borba protiv pojedinaca niti političkih opcija. Ovo je borba za naš zrak, vodu, imovinu i budućnost naše djece. Sve što je do sada napravljeno je javno, kriptografski zaštićeno (SHA-256) i dostupno svima. Sada je na nama da napravimo sljedeći korak: preuzimanje kontrole kroz zakonite, demokratske alate."
     </div>
-
-    <!-- ACTION BUTTONS -->
-    <div class="action-grid">
-        <div class="action-card">
-            <h2>🏛️ OSNUJMO LEGALNU UDRUGU</h2>
-            <p>Ne možemo tužiti, primati donacije ili pregovarati kao "grupa na WhatsAppu". Trebamo pravni subjektivitet. Preuzmite kompletan paket za osnivanje udruge u 5 koraka.</p>
-            <a href="#udruga" class="btn">Idi na alate za Udrugu</a>
-        </div>
-        <div class="action-card">
-            <h2>🗳️ REFERENDUM U OPĆINI RAŠA</h2>
-            <p>Peticija obvezuje Vijeće samo na raspravu. Referendum donosi <strong>pravno obvezujuću odluku</strong>. Saznajte točan broj potrebnih potpisa i proceduru.</p>
-            <a href="#referendum" class="btn btn-secondary">Idi na alate za Referendum</a>
-        </div>
-    </div>
-
-    <!-- SECTION: TIMELINE -->
-    <section id="timeline">
-        <h2>📊 PRESJEK: ŠTO JE DO SADA UČINJENO (Dokazni Lanac)</h2>
-        <p>Ovo nije narativ, ovo je dokumentirana kronologija s referentnim brojevima institucija. Svi dokumenti su hashirani i dostupni u <a href="https://github.com/Zeljk018Bratic/dosje-koromacno" target="_blank">Dosje Koromačno repozitoriju</a>.</p>
-        <table>
-            <thead>
-                <tr><th>Datum</th><th>Događaj / Akcija</th><th>Dokaz / E-ID</th></tr>
-            </thead>
-            <tbody>
-                <tr><td>14.10.2026.</td><td>Zaključak Općinskog vijeća Raša: Jednoglasno protiv KOdeCO Net Zero.</td><td>E-105</td></tr>
-                <tr><td>28.08.2026.</td><td>Holcim privremeno povukao Zahtjev za Procjenu utjecaja na okoliš (SUO).</td><td>E-055</td></tr>
-                <tr><td>03.11.2026.</td><td>ZPPI zahtjev MZOZT-u: Lanac otpada Gospić → Pazin → Koromačno.</td><td>E-128</td></tr>
-                <tr><td>11.11.2026.</td><td><strong>EPPO zaprimio prijavu</strong> (Ack. of receipt).</td><td>Ref: PP.02503_2026_EN (E-139)</td></tr>
-                <tr><td>20.11.2026.</td><td>MZOZT potvrdio tokove otpada i prekoračenja EU kvota (Slučaj SI 010549: 192,2% realizacije).</td><td>E-147</td></tr>
-                <tr><td>24.11.2026.</td><td>Automatske potvrde i očitovanja DIRH / MZOZT.</td><td>9 PDF zapisa</td></tr>
-                <tr><td>26.11.2026.</td><td>Sjednica OV Raša: Građanski amandmani nisu uvršteni u dnevni red.</td><td>Zapisnik u obradi</td></tr>
-                <tr><td>28.11.2026.</td><td>Službeni ZPPI zahtjev Općini Raša za očitovanje o postupanju po peticiji od 7.152 potpisa.</td><td>SHA-256: 9237FB95...B32B</td></tr>
-            </tbody>
-        </table>
-        <p><em>Napomena: Ukupno 199.097,87 tona uvezenog otpada (2015.-2024.) i 7 žalbi Povjereniku za informiranje (P-07 do P-16) detaljno su razrađeni u modulima <a href="https://zeljk018bratic.github.io/dosje-koromacno/promet.html">Promet</a> i <a href="https://zeljk018bratic.github.io/dosje-koromacno/energija.html">Energija</a>.</em></p>
-    </section>
-
-    <!-- SECTION: UDRUGA -->
-    <section id="udruga">
-        <h2>🏛️ 1. ALAT: OSNIVANJE LEGALNE UDRUGE</h2>
-        <p>Udruga daje legitimitet, mogućnost zapošljavanja pravnog zastupnika, transparentnog primanja donacija i formalnog nastupa pred institucijama.</p>
-        
-        <h3>📝 Korak-po-korak procedura (15-30 dana):</h3>
-        <ul class="checklist">
-            <li><strong>Sazivanje:</strong> 3+ građana s prebivalištem u RH dogovore naziv i sjedište.</li>
-            <li><strong>Potpisivanje:</strong> Svi osnivači potpisuju Odluku, Statut i Zapisnik.</li>
-            <li><strong>Upis:</strong> Podnošenje zahtjeva (REG-1) nadležnom uredu državne uprave ili via e-Građani.</li>
-            <li><strong>Žiro račun:</strong> Po dobivanju Rješenja, otvara se račun isključivo na ime udruge.</li>
-            <li><strong>Transparentnost:</strong> Sve donacije idu na žiro račun. Godišnji izvještaj se objavljuje javno. Nema "crnih fondova".</li>
-        </ul>
-
-        <details>
-            <summary>📄 PRIKAŽI: Predložak Odluke o osnivanju (Kopiraj u Word)</summary>
-            <div class="template-box">
+<!-- ACTION BUTTONS -->
+<div class="action-grid">
+<div class="action-card">
+<h2>🏛️ OSNUJMO LEGALNU UDRUGU</h2>
+<p>Ne možemo tužiti, primati donacije ili pregovarati kao "grupa na WhatsAppu". Trebamo pravni subjektivitet. Preuzmite kompletan paket za osnivanje udruge u 5 koraka.</p>
+<a class="btn" href="#udruga">Idi na alate za Udrugu</a>
+</div>
+<div class="action-card">
+<h2>🗳️ REFERENDUM U OPĆINI RAŠA</h2>
+<p>Peticija obvezuje Vijeće samo na raspravu. Referendum donosi <strong>pravno obvezujuću odluku</strong>. Saznajte točan broj potrebnih potpisa i proceduru.</p>
+<a class="btn btn-secondary" href="#referendum">Idi na alate za Referendum</a>
+</div>
+</div>
+<!-- SECTION: TIMELINE -->
+<section id="timeline">
+<h2>📊 PRESJEK: ŠTO JE DO SADA UČINJENO (Dokazni Lanac)</h2>
+<p>Ovo nije narativ, ovo je dokumentirana kronologija s referentnim brojevima institucija. Svi dokumenti su hashirani i dostupni u <a href="https://github.com/Zeljk018Bratic/dosje-koromacno" target="_blank">Dosje Koromačno repozitoriju</a>.</p>
+<table>
+<thead>
+<tr><th>Datum</th><th>Događaj / Akcija</th><th>Dokaz / E-ID</th></tr>
+</thead>
+<tbody>
+<tr><td>14.10.2026.</td><td>Zaključak Općinskog vijeća Raša: Jednoglasno protiv KOdeCO Net Zero.</td><td>E-105</td></tr>
+<tr><td>28.08.2026.</td><td>Holcim privremeno povukao Zahtjev za Procjenu utjecaja na okoliš (SUO).</td><td>E-055</td></tr>
+<tr><td>03.11.2026.</td><td>ZPPI zahtjev MZOZT-u: Lanac otpada Gospić → Pazin → Koromačno.</td><td>E-128</td></tr>
+<tr><td>11.11.2026.</td><td><strong>EPPO zaprimio prijavu</strong> (Ack. of receipt).</td><td>Ref: PP.02503_2026_EN (E-139)</td></tr>
+<tr><td>20.11.2026.</td><td>MZOZT potvrdio tokove otpada i prekoračenja EU kvota (Slučaj SI 010549: 192,2% realizacije).</td><td>E-147</td></tr>
+<tr><td>24.11.2026.</td><td>Automatske potvrde i očitovanja DIRH / MZOZT.</td><td>9 PDF zapisa</td></tr>
+<tr><td>26.11.2026.</td><td>Sjednica OV Raša: Građanski amandmani nisu uvršteni u dnevni red.</td><td>Zapisnik u obradi</td></tr>
+<tr><td>28.11.2026.</td><td>Službeni ZPPI zahtjev Općini Raša za očitovanje o postupanju po peticiji od 7.152 potpisa.</td><td>SHA-256: 9237FB95...B32B</td></tr>
+</tbody>
+</table>
+<p><em>Napomena: Ukupno 199.097,87 tona uvezenog otpada (2015.-2024.) i 7 žalbi Povjereniku za informiranje (P-07 do P-16) detaljno su razrađeni u modulima <a href="https://zeljk018bratic.github.io/dosje-koromacno/promet.html">Promet</a> i <a href="https://zeljk018bratic.github.io/dosje-koromacno/energija.html">Energija</a>.</em></p>
+</section>
+<!-- SECTION: UDRUGA -->
+<section id="udruga">
+<h2>🏛️ 1. ALAT: OSNIVANJE LEGALNE UDRUGE</h2>
+<p>Udruga daje legitimitet, mogućnost zapošljavanja pravnog zastupnika, transparentnog primanja donacija i formalnog nastupa pred institucijama.</p>
+<h3>📝 Korak-po-korak procedura (15-30 dana):</h3>
+<ul class="checklist">
+<li><strong>Sazivanje:</strong> 3+ građana s prebivalištem u RH dogovore naziv i sjedište.</li>
+<li><strong>Potpisivanje:</strong> Svi osnivači potpisuju Odluku, Statut i Zapisnik.</li>
+<li><strong>Upis:</strong> Podnošenje zahtjeva (REG-1) nadležnom uredu državne uprave ili via e-Građani.</li>
+<li><strong>Žiro račun:</strong> Po dobivanju Rješenja, otvara se račun isključivo na ime udruge.</li>
+<li><strong>Transparentnost:</strong> Sve donacije idu na žiro račun. Godišnji izvještaj se objavljuje javno. Nema "crnih fondova".</li>
+</ul>
+<details>
+<summary>📄 PRIKAŽI: Predložak Odluke o osnivanju (Kopiraj u Word)</summary>
+<div class="template-box">
 Na temelju članka 14. Zakona o udrugama (NN 74/14, 70/17, 98/19, 151/22), mi, niže potpisani osnivači, dana [DATUM] u [MJESTO], donosimo
 
 ODLUKU O OSNIVANJU UDUGE
@@ -140,11 +156,10 @@ POTPISI OSNIVAČA (Minimalno 3):
 2. Ime i prezime: _________________ OIB: _______________ Potpis: _______
 3. Ime i prezime: _________________ OIB: _______________ Potpis: _______
             </div>
-        </details>
-
-        <details>
-            <summary>📄 PRIKAŽI: Deklaracija potpore za druge udruge/stranke (Kopiraj u Word)</summary>
-            <div class="template-box">
+</details>
+<details>
+<summary>📄 PRIKAŽI: Deklaracija potpore za druge udruge/stranke (Kopiraj u Word)</summary>
+<div class="template-box">
 DEKLARACIJA POTPORE GRAĐANSKOJ INICIJATIVI ZA ZAŠTITU OKOLIŠA I PRAVO NA REFERENDUM U OPĆINI RAŠA
 
 Mi, niže potpisana organizacija/udruga/stranka, ovime dajemo punu i nedvosmislenu potporu građanskoj inicijativi za raspisivanje lokalnog referenduma u Općini Raša, čiji je cilj trajna zabrana izgradnje infrastrukture za hvatanje, transport i skladištenje CO₂, te zabrana širenja industrijske zone i luke Koromačno izvan postojećih gabarita u Prostornom planu uređenja Općine Raša.
@@ -159,29 +174,25 @@ OIB organizacije: _______________________________________
 Ime i funkcija ovlaštene osobe: __________________________
 Potpis i pečat: ___________________  Datum: ______________
             </div>
-        </details>
-    </section>
-
-    <!-- SECTION: REFERENDUM -->
-    <section id="referendum">
-        <h2>🗳️ 2. ALAT: LOKALNI REFERENDUM</h2>
-        
-        <h3>🔢 Matematika referenduma (Općina Raša):</h3>
-        <ul>
-            <li>Ukupan broj birača u Općini Raša: <strong>~2.300</strong></li>
-            <li>Zakonski prag za pokretanje: <strong>20 %</strong></li>
-            <li><strong>CILJ:</strong> Prikupiti minimalno <strong>460 pravovaljanih potpisa</strong> (Preporuka: prikupiti 600+ radi sigurnosti kod verifikacije MUP-a).</li>
-        </ul>
-
-        <h3>⚖️ Pravno neprobojno referendumsko pitanje:</h3>
-        <div style="background:#edf2f7; padding:15px; border-left:4px solid var(--primary); font-weight:bold; font-size: 1.05rem;">
+</details>
+</section>
+<!-- SECTION: REFERENDUM -->
+<section id="referendum">
+<h2>🗳️ 2. ALAT: LOKALNI REFERENDUM</h2>
+<h3>🔢 Matematika referenduma (Općina Raša):</h3>
+<ul>
+<li>Ukupan broj birača u Općini Raša: <strong>~2.300</strong></li>
+<li>Zakonski prag za pokretanje: <strong>20 %</strong></li>
+<li><strong>CILJ:</strong> Prikupiti minimalno <strong>460 pravovaljanih potpisa</strong> (Preporuka: prikupiti 600+ radi sigurnosti kod verifikacije MUP-a).</li>
+</ul>
+<h3>⚖️ Pravno neprobojno referendumsko pitanje:</h3>
+<div style="background:#edf2f7; padding:15px; border-left:4px solid var(--primary); font-weight:bold; font-size: 1.05rem;">
             "Jeste li za to da se u Prostornom planu uređenja Općine Raša, za gospodarsku zonu Koromačno (I1) i pripadajuću industrijsku luku, trajno zabrani izgradnja postrojenja, cjevovoda i infrastrukture za hvatanje, ukapljivanje, transport i skladištenje ugljikova dioksida (CO₂), te svako širenje zone i luke izvan postojećih gabarita?"
         </div>
-        <p><em>Napomena: Pitanje je formulirano isključivo u domeni prostornog uređenja (samoupravna nadležnost Općine), čime se izbjegava pravni argument da Općina nema nadležnost nad državnim dozvolama za otpad.</em></p>
-
-        <details>
-            <summary>📄 PRIKAŽI: Obrazac potpisne liste (MORA biti na vrhu svake stranice!)</summary>
-            <div class="template-box">
+<p><em>Napomena: Pitanje je formulirano isključivo u domeni prostornog uređenja (samoupravna nadležnost Općine), čime se izbjegava pravni argument da Općina nema nadležnost nad državnim dozvolama za otpad.</em></p>
+<details>
+<summary>📄 PRIKAŽI: Obrazac potpisne liste (MORA biti na vrhu svake stranice!)</summary>
+<div class="template-box">
 ================================================================================
 POTPISNA LISTA ZA POKRETANJE LOKALNOG REFERENDUMA U OPĆINI RAŠA
 Stranica br.: [___]
@@ -201,11 +212,10 @@ Red. br. | Ime i prezime birača       | OIB (11 znamenki) | Vlastoručni potpis
 ================================================================================
 VAŽNO: Liste moraju biti fizički uvezane (prošivene i zapečaćene) PRIJE početka prikupljanja.
             </div>
-        </details>
-
-        <details>
-            <summary>📄 PRIKAŽI: Prijava Policijskoj postaji Labin (Zakon o javnom okupljanju)</summary>
-            <div class="template-box">
+</details>
+<details>
+<summary>📄 PRIKAŽI: Prijava Policijskoj postaji Labin (Zakon o javnom okupljanju)</summary>
+<div class="template-box">
 MINISTARSTVO UNUTARNJIH POSLOVA RH
 POLICIJSKA UPRAVA ISTARSKA
 POLICIJSKA POSTAJA LABIN
@@ -228,76 +238,245 @@ U prilogu dostavljamo Odluku o osnivanju Organizacijskog odbora.
 S poštovanjem,
 [Voditelj Odbora, potpis]
             </div>
-        </details>
-    </section>
+</details>
+</section>
+<!-- SECTION: GRČKA PARALELA -->
 
-    <!-- SECTION: GRČKA PARALELA -->
-    <section id="grcka">
-        <h2>🌍 PARALELA: KAKO SE BORITI (Primjer Grčke)</h2>
-        <p>Projekt OLYMPUS u Milakiju (Grčka) je sestrinski projekt KOdeCO-a. Isti investitor (Holcim/HERACLES), ista tehnologija, isti EU fondovi. Pogledajte kako su se građani tamo organizirali:</p>
-        <table>
-            <thead>
-                <tr><th>Element</th><th>Grčka (Milaki / Thassos / Kavala)</th><th>Labinština (Koromačno / Raša)</th></tr>
-            </thead>
-            <tbody>
-                <tr><td><strong>Organizacija</strong></td><td>Koalicija <strong>73 udruge</strong> pod krovnom platformom <em>oxiCO2prinos</em>.</td><td>Fra-mentirane grupe. <strong>Potrebno:</strong> Jedna krovna, pravno registrirana udruga.</td></tr>
-                <tr><td><strong>Pravna akcija</strong></td><td>Tužba najvišem upravnom sudu (Državno vijeće - StE) za poništenje dozvola.</td><td>Priprema upravnih sporova protiv dozvola za otpad i primjedbe na V. Izmjene PPUO.</td></tr>
-                <tr><td><strong>EU razina</strong></td><td>Službena peticija <strong>PETI odboru</strong> Europskog parlamenta zbog kršenja Aarhuške konvencije.</td><td>Prijava podnesena <strong>EPPO-u</strong> (PP.02503_2026_EN) i obavijest OLAF-u.</td></tr>
-                <tr><td><strong>Taktika</strong></td><td>Masovni prosvjedi, blokade luke Filip II., "Zid glasova" (video poruke građana).</td><td>Prikupljanje potpisa, primjedbe na planove, ZPPI zahtjevi, najava referenduma.</td></tr>
-            </tbody>
-        </table>
-        
-        <h3>📬 Izravni kontakti grčkih inicijativa (za razmjenu dokaza i solidarnost):</h3>
-        <ul class="checklist">
-            <li><strong>Koordinacijski odbor Thassosa protiv CO₂:</strong> <a href="mailto:thassosagainstco2@gmail.com">thassosagainstco2@gmail.com</a> | <a href="https://co2-syntonistiki-thassos.com/en/" target="_blank">co2-syntonistiki-thassos.com</a></li>
-            <li><strong>Građanska inicijativa „Kavala STOP CO₂“:</strong> <a href="mailto:protovouliaprinos2025@yahoo.com">protovouliaprinos2025@yahoo.com</a> | <a href="https://www.facebook.com/KavalaSTOPCO2/" target="_blank">Facebook stranica</a></li>
-            <li><strong>Kampanja „oxiCO2prinos“ (73 udruge):</strong> <a href="https://oxico2prinos.gr/en/about-the-project/" target="_blank">oxico2prinos.gr</a></li>
-        </ul>
-        <p><strong>Zaključak:</strong> Grci nisu pobijedili vikanjem na cesti, već <strong>pravnom kohezijom i međunarodnim pritiskom</strong>. Mi imamo iste alate. Moramo ih samo koristiti ujedinjeni.</p>
-    </section>
+<section id="grcka">
+<h2>🌍 PARALELA: OLYMPUS (GRČKA) ↔ KOdeCO (KOROMAČNO)</h2>
+<p>
+<strong>Važna ispravka:</strong> OLYMPUS nije neovisni "grčki" projekt izvan Holcima.
+        Projekt u Milakiju provodi HERACLES Group, član HOLCIM Group. Zbog toga je OLYMPUS
+        izravno relevantna tehnička paralela za KOdeCO: ista korporativna grupa, Air Liquide
+        kao ključni tehnološki partner i CCS lanac koji uključuje ukapljivanje, brodski prijevoz
+        i geološko skladištenje.
+    </p>
+<div class="comparison-hero">
+<figure class="project-photo">
+<img alt="Milaki, Evia, Grčka – tvornica cementa i morska luka" src="https://www.holcim.com/sites/holcim/files/styles/overlap_slider_extra/public/2023-10/aget_milaki-0650.jpg.webp?h=c282529e&amp;itok=JrPqVrfI"/>
+<figcaption>
+<strong>OLYMPUS — Milaki, Evia, Grčka</strong>
+                Tvornica cementa HERACLES/Holcim uz obalu; planirani CCS lanac prema skladištu Prinos u Egejskom moru.
+            </figcaption>
+</figure>
+<figure class="project-photo">
+<img alt="Koromačno, Istra – Holcimova tvornica cementa uz more" src="https://www.holcim.com/sites/holcim/files/styles/overlap_slider_extra/public/2023-07/koromacno_fotograf-mateo-gobo.jpg.webp?h=8e64c01d&amp;itok=FMG9-Ml4"/>
+<figcaption>
+<strong>KOdeCO — Koromačno, Hrvatska</strong>
+                Holcimova cementara uz naselje i more; planirani CCS lanac prema trajnom skladištenju pod Sredozemnim morem.
+            </figcaption>
+</figure>
+</div>
+<div class="metric-grid">
+<div class="metric"><strong>1,0 Mt/god.</strong><span>OLYMPUS – cilj hvatanja CO₂</span></div>
+<div class="metric"><strong>366 kt/god.</strong><span>KOdeCO – cilj hvatanja CO₂</span></div>
+<div class="metric"><strong>~400 M€</strong><span>OLYMPUS – aktualno navedena investicija</span></div>
+<div class="metric"><strong>237 M€*</strong><span>KOdeCO – projektni CAPEX prema EU factsheetu</span></div>
+</div>
+<p class="source-note">
+        *Za KOdeCO EU CINEA factsheet (ažuriran 27.03.2026.) navodi 116,926 mil. € Innovation Fund granta,
+        financijsko zatvaranje 30.06.2027. i ulazak u rad 31.05.2030. Holcimova stranica također navodi
+        ukupnu vrijednost 237 mil. €. OLYMPUS je 2025. javno predstavljen kao ulaganje od oko 400 mil. €.
+    </p>
+<table>
+<thead>
+<tr>
+<th>Element</th>
+<th>OLYMPUS – Milaki, Grčka</th>
+<th>KOdeCO – Koromačno, Hrvatska</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Investitor / grupa</strong></td>
+<td>HERACLES Group, član HOLCIM Group</td>
+<td>Holcim Hrvatska, član HOLCIM Group</td>
+</tr>
+<tr>
+<td><strong>Kapacitet hvatanja</strong></td>
+<td>Oko 1.000.000 t CO₂/god.</td>
+<td>Oko 366.000 t CO₂/god.</td>
+</tr>
+<tr>
+<td><strong>Omjer</strong></td>
+<td colspan="2">OLYMPUS je približno 2,73 puta veći po planiranom godišnjem kapacitetu hvatanja CO₂.</td>
+</tr>
+<tr>
+<td><strong>Tehnologija</strong></td>
+<td>OxyCalciner + Cryocap™ FG/Oxy; obogaćivanje kisikom i kriogeno pročišćavanje.</td>
+<td>Cryocap™ FG druge generacije, end-of-pipe hvatanje i ukapljivanje iz dimnih plinova.</td>
+</tr>
+<tr>
+<td><strong>Air Liquide</strong></td>
+<td>FEED za sustave hvatanja, ukapljivanja, skladištenja i otpreme CO₂.</td>
+<td>Cryocap™ FG tehnologija za hvatanje i ukapljivanje.</td>
+</tr>
+<tr>
+<td><strong>Privremeno skladištenje</strong></td>
+<td>Da, tekući CO₂ prije otpreme brodom.</td>
+<td>Da, unutar tvornice prije utovara na brod.</td>
+</tr>
+<tr>
+<td><strong>Transport</strong></td>
+<td>Brodom prema Prinosu.</td>
+<td>Brodom prema lokaciji trajnog skladištenja.</td>
+</tr>
+<tr>
+<td><strong>Skladištenje</strong></td>
+<td>Prinos, offshore skladište u sjevernom Egejskom moru.</td>
+<td>Trajno geološko skladištenje pod Sredozemnim morem; konačna infrastruktura i dozvole moraju se pratiti kroz službenu dokumentaciju.</td>
+</tr>
+<tr>
+<td><strong>Planirani početak rada</strong></td>
+<td>2029.</td>
+<td>EU CINEA factsheet: 31.05.2030.</td>
+</tr>
+<tr>
+<td><strong>EU potpora</strong></td>
+<td>EU Innovation Fund; javno navedeno €124,5 mil. u ranijim objavama.</td>
+<td>EU Innovation Fund: €116,926 mil. prema aktualnom CINEA factsheetu.</td>
+</tr>
+</tbody>
+</table>
+<div class="fact-box">
+<strong>Što je najvažnije za građane Koromačna?</strong><br/>
+        OLYMPUS pokazuje da KOdeCO nije izolirani hrvatski eksperiment, nego dio šire Holcimove
+        strategije CCS projekata. Međutim, projekti nisu identični. OLYMPUS mijenja sam proces
+        proizvodnje kroz OxyCalciner i obogaćivanje kisikom, dok KOdeCO prema aktualnoj dokumentaciji
+        koristi Cryocap™ FG kao postrojenje na kraju procesa. Zato se tvrdnje o potrošnji energije,
+        vodi, emisijama i sigurnosti ne smiju automatski prenositi s jednog projekta na drugi.
+    </div>
+<h3>🔬 Tehnološki lanac – OLYMPUS</h3>
+<ul class="checklist">
+<li>Milaki cementara → OxyCalciner / obogaćivanje kisikom.</li>
+<li>Koncentrirani CO₂ → Cryocap™ / kriogena separacija i ukapljivanje.</li>
+<li>Tekući CO₂ → privremeno skladištenje.</li>
+<li>Utovar → brod → offshore skladište Prinos.</li>
+<li>Cilj: oko 1 Mt CO₂ godišnje i oko 2 Mt near-zero cementa godišnje.</li>
+</ul>
+<h3>🏭 Tehnološki lanac – KOdeCO</h3>
+<ul class="checklist">
+<li>Koromačno → dimni plinovi iz proizvodnje klinkera.</li>
+<li>Cryocap™ FG → hvatanje i ukapljivanje CO₂.</li>
+<li>Postrojenje unutar tvornice → međuskladištenje ukapljenog CO₂.</li>
+<li>Utovar → brod → trajno geološko skladištenje pod Sredozemnim morem.</li>
+<li>Projekt uključuje i obradu/desalinizaciju vode s ciljem smanjenja korištenja svježe vode.</li>
+</ul>
+<h3>⚠️ Što NE treba prepisivati iz grčkog projekta bez provjere</h3>
+<ul class="checklist">
+<li>kapacitet i broj brodova – OLYMPUS je gotovo tri puta veći;</li>
+<li>potrošnju električne energije – procesi nisu isti;</li>
+<li>potrošnju vode – KOdeCO ima vlastiti sustav obrade/desalinizacije;</li>
+<li>sigurnosne udaljenosti i lučku infrastrukturu – ovise o konkretnoj lokaciji;</li>
+<li>odgovornost za skladište – treba čitati konkretne dozvole i ugovore za svaki lanac.</li>
+</ul>
+<h3>🇬🇷 Grčki primjer građanskog nadzora – Prinos</h3>
+<p>
+        Aktualna stranica koordinacijskog odbora Thassosa javno objavljuje dokumente, studije,
+        peticije i materijale o planiranom CCS skladištu Prinos te navodi da su Thassos Coordination
+        Committee i Kavala Citizens’ Initiative pokrenuli peticiju Europskom parlamentu.
+        To je korisna paralela za Labinštinu jer pokazuje institucionalni kanal: dokumentacija →
+        stručna analiza → javna rasprava → nacionalni pravni postupak → EU institucije.
+    </p>
+<p>
+<a href="https://co2-syntonistiki-thassos.com/en/" rel="noopener" target="_blank">
+            Thassos says NO to CO₂ storage in Prinos – aktualna stranica inicijative
+        </a>
+</p>
+<p class="source-note">
+        Izvori za ovaj modul: službeni OLYMPUS/HERACLES, Holcim, Europska komisija/CINEA i aktualna
+        stranica koordinacijskog odbora Thassosa. Brojke označene kao cilj/planska vrijednost nisu
+        dokaz da je postrojenje već u punom radu.
+    </p>
+</section>
 
-    <!-- SECTION: POZIV NA UJEDINJENJE -->
-    <section id="ujedinjenje">
-        <h2>🤝 POZIV NA UJEDINJENJE I POTPORU</h2>
-        <p>Ova inicijativa nije vlasništvo nijedne osobe, niti je ekskluzivna domena bilo koje političke opcije. Naš cilj je zajednički: zaštita zdravlja, imovine i okoliša Labinštine.</p>
-        <p><strong>Pozivamo sve:</strong> lokalne udruge, ekološke inicijative, strukovne komore, ali i političke predstavnike na svim razinama, da nam se pridruže.</p>
-        <h3>Kako možete podržati, a da ne "politizirate" borbu?</h3>
-        <ul class="checklist">
-            <li><strong>Javna deklaracija:</strong> Vaša udruga/stranka može potpisati "Deklaraciju potpore" (gore). Vaše ime/logotip bit će naveden na ovoj stranici kao znak široke društvene podrške, bez da inicijativa postaje dio vaše političke kampanje.</li>
-            <li><strong>Stručna pomoć:</strong> Ako ste pravnik, inženjer, ekolog ili komunikacijski stručnjak, ponudite svoje vrijeme <em>pro bono</em> kroz legalno osnovanu udrugu.</li>
-            <li><strong>Umrežavanje:</strong> Podijelite ove alate sa svojim članstvom. Što je više ljudi upoznato s procedurom, manje je prostora za manipulaciju.</li>
-        </ul>
-        <p style="font-style: italic; border-left: 3px solid var(--accent); padding-left: 15px; margin-top: 20px;">
+<!-- SECTION: POZIV NA UJEDINJENJE -->
+<section id="ujedinjenje">
+<h2>🤝 POZIV NA UJEDINJENJE I POTPORU</h2>
+<p>Ova inicijativa nije vlasništvo nijedne osobe, niti je ekskluzivna domena bilo koje političke opcije. Naš cilj je zajednički: zaštita zdravlja, imovine i okoliša Labinštine.</p>
+<p><strong>Pozivamo sve:</strong> lokalne udruge, ekološke inicijative, strukovne komore, ali i političke predstavnike na svim razinama, da nam se pridruže.</p>
+<h3>Kako možete podržati, a da ne "politizirate" borbu?</h3>
+<ul class="checklist">
+<li><strong>Javna deklaracija:</strong> Vaša udruga/stranka može potpisati "Deklaraciju potpore" (gore). Vaše ime/logotip bit će naveden na ovoj stranici kao znak široke društvene podrške, bez da inicijativa postaje dio vaše političke kampanje.</li>
+<li><strong>Stručna pomoć:</strong> Ako ste pravnik, inženjer, ekolog ili komunikacijski stručnjak, ponudite svoje vrijeme <em>pro bono</em> kroz legalno osnovanu udrugu.</li>
+<li><strong>Umrežavanje:</strong> Podijelite ove alate sa svojim članstvom. Što je više ljudi upoznato s procedurom, manje je prostora za manipulaciju.</li>
+</ul>
+<p style="font-style: italic; border-left: 3px solid var(--accent); padding-left: 15px; margin-top: 20px;">
             "Svi koji žele pomoći su dobrodošli. Bez obzira na prošla neslaganja, budućnost našeg prostora zahtijeva zajednički front. Dokazi su tu, alati su tu. Ostalo je samo djelovanje."
         </p>
-    </section>
+</section>
+<!-- SECTION: STAMBENE POTPORE -->
 
-    <!-- SECTION: STAMBENE POTPORE -->
-    <section id="potpore">
-        <h2>🏡 BUDUĆNOST: STAMBENE POTPORE ZA MLADE OBITELJI</h2>
-        <p>Naša borba nije samo "protiv" nečega, ona je "za" održivu budućnost. Općina Raša (kao jedinica s &lt; 6.000 stanovnika) ispunjava uvjete za maksimalne državne potpore.</p>
-        <ul class="checklist">
-            <li><strong>MPGI:</strong> Godišnji poziv (otvara se 24.12., prijave do 31.01.) za darovanje zemljišta, materijala ili novca za prvu nekretninu. <a href="https://mpgi.gov.hr" target="_blank">Više ovdje</a>.</li>
-            <li><strong>Ministarstvo poljoprivrede:</strong> Program potpora za mlade obitelji u ruralnim područjima. Bespovratna sredstva za kupnju, gradnju ili rekonstrukciju. <a href="https://poljoprivreda.gov.hr" target="_blank">Više ovdje</a>.</li>
-            <li><strong>Općina Raša:</strong> Oslobađanje od komunalnog doprinosa za mlade obitelji i povećane naknade za novorođenčad (600€ / 700€ / 1000€).</li>
-        </ul>
-    </section>
+<section id="potpore">
+<h2>🏡 BUDUĆNOST: STAMBENE POTPORE ZA MLADE OBITELJI</h2>
+<div class="warning-box">
+<strong>ISPRAVAK STARE VERZIJE:</strong> Prethodni tekst je previše široko tvrdio da Općina Raša
+        automatski ispunjava uvjete za "maksimalne državne potpore" samo zato što ima manje od 6.000
+        stanovnika. To nije točno za sve programe. Program Ministarstva poljoprivrede ima poseban uvjet
+        da JLS mora imati manje od 6.000 stanovnika, osigurati sredstva u svom proračunu i donijeti vlastiti
+        program potpore. Ministarstvo prostornoga uređenja ima zaseban režim stambenog zbrinjavanja na
+        potpomognutim područjima, koji se ne smije automatski izjednačiti s programom za ruralne JLS.
+    </div>
+<h3>1. Ministarstvo poljoprivrede – mlade obitelji u ruralnim područjima</h3>
+<p>
+        Za 2026. godinu objavljen je program vrijedan 1 milijun eura. Zahtjeve Ministarstvu podnose
+        JLS s manje od 6.000 stanovnika koje su u proračunu za 2026. osigurale sredstva za stambeno
+        zbrinjavanje mladih obitelji i donijele vlastiti program potpore. Krajnji korisnici su mlade
+        obitelji koje ispunjavaju uvjete lokalnog programa.
+    </p>
+<p>
+<a href="https://poljoprivreda.gov.hr/print.aspx?id=8438&amp;url=print" rel="noopener" target="_blank">
+            👉 Službeni Javni poziv Ministarstva poljoprivrede – 2026.
+        </a>
+         | 
+        <a href="https://poljoprivreda.gov.hr/pristup-informacijama/javni-pozivi-i-natjecaji/1198" rel="noopener" target="_blank">
+            Svi javni pozivi Ministarstva
+        </a>
+</p>
+<h3>2. Ministarstvo prostornoga uređenja – stambeno zbrinjavanje</h3>
+<p>
+        Ovaj program nije opća "subvencija za mlade u Raši". Primjenjuje se na područja obuhvaćena
+        Zakonom o stambenom zbrinjavanju na potpomognutim područjima i ima vlastite modele, uvjete
+        i rokove. Za 2026. javni poziv predviđa, među ostalim, najam državnih stambenih jedinica,
+        darovanje građevinskog zemljišta i građevnog materijala te druge modele.
+    </p>
+<p>
+<a href="https://mpgi.gov.hr/print.aspx?id=19385&amp;page=1&amp;url=print" rel="noopener" target="_blank">
+            👉 Službeni Javni poziv za stambeno zbrinjavanje – 2026.
+        </a>
+         | 
+        <a href="https://mpgi.gov.hr/pristup-informacijama-16/cesta-pitanja-i-odgovori/podrucje-stambenog-zbrinjavanja-16570/prijave-za-stambeno-zbrinjavanje/16585?big=0" rel="noopener" target="_blank">
+            Kako se prijavljuje i koji su uvjeti
+        </a>
+</p>
+<h3>3. Što Općina Raša treba napraviti</h3>
+<ul class="checklist">
+<li>provjeriti je li Općina Raša obuhvaćena konkretnim režimom Ministarstva prostornoga uređenja;</li>
+<li>za program Ministarstva poljoprivrede osigurati sredstva u proračunu i donijeti lokalni program potpore;</li>
+<li>objaviti jasne kriterije: dob, prebivalište, prihod, vlasništvo nekretnine, kupnja/gradnja/rekonstrukcija;</li>
+<li>objaviti rokove, obrasce i rang-listu na službenoj stranici Općine;</li>
+<li>omogućiti mladim građanima da vide koliko je sredstava raspoloživo i koliko je korisnika stvarno dobilo potporu.</li>
+</ul>
+<p class="source-note">
+        Linkovi iz ove sekcije su ažurirani prema službenim stranicama Ministarstva prostornoga uređenja
+        i Ministarstva poljoprivrede za 2026. godinu. Prije objave treba provjeriti i aktualni lokalni
+        program Općine Raša jer državna potpora nije automatsko pravo samo na temelju broja stanovnika.
+    </p>
+</section>
 
 </div>
-
 <footer>
-    <p>Svi podaci, analize i dokumenti temelje se na isključivo javno dostupnim službenim izvorima, ZPPI zahtjevima i registrima EU.</p>
-    <p>Ova stranica je informativnog karaktera i ne predstavlja pravni savjet. Svi dokumenti su zaštićeni SHA-256 hash funkcijom radi očuvanja integriteta.</p>
-    <p>
-        <a href="https://github.com/Zeljk018Bratic/dosje-koromacno" target="_blank">GitHub Repozitorij</a> | 
+<p>Svi podaci, analize i dokumenti temelje se na isključivo javno dostupnim službenim izvorima, ZPPI zahtjevima i registrima EU.</p>
+<p>Ova stranica je informativnog karaktera i ne predstavlja pravni savjet. Svi dokumenti su zaštićeni SHA-256 hash funkcijom radi očuvanja integriteta.</p>
+<p>
+<a href="https://github.com/Zeljk018Bratic/dosje-koromacno" target="_blank">GitHub Repozitorij</a> | 
         <a href="https://zeljk018bratic.github.io/dosje-koromacno/promet.html" target="_blank">Analiza Prometa Otpada</a> | 
         <a href="https://zeljk018bratic.github.io/dosje-koromacno/energija.html" target="_blank">Energetski Lanac</a>
-    </p>
-    <p style="margin-top: 20px; font-weight: bold; color: var(--primary);">#BajteBrothers | Dosje Koromačno | Nikad na koljenima.</p>
-    <p style="font-family: monospace; font-size: 0.75rem; color: #a0aec0; margin-top: 15px;">
+</p>
+<p style="margin-top: 20px; font-weight: bold; color: var(--primary);">#BajteBrothers | Dosje Koromačno | Nikad na koljenima.</p>
+<p style="font-family: monospace; font-size: 0.75rem; color: #a0aec0; margin-top: 15px;">
         SHA-256 integritet ove stranice: [73BEFB24240D300370181AE1B112610ECF5D52A41B4CE37E427D6AB8158F20E6]
     </p>
 </footer>
-
 </body>
 </html>
