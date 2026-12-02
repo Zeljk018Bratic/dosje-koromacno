@@ -1,0 +1,54 @@
+Matrix rows synchronized: E-144, E-166, E-176
+PDF files hashed: 39
+Note: count is matrix references checked; repeated references to the same file may be hashed more than once.
+CSV hashes filled: 0
+Hash mismatches: 0
+Missing local PDF references: 30
+Rows with multiple differing PDFs (one hash field): 0
+CRITICAL ERROR — MISSING FILE | E-034 | evidence/USKOK_Geotehnicki_vjestacenje_Gospic_2026.pdf
+CRITICAL ERROR — MISSING FILE | E-074 | docs/Mediji/2026-10-07_Istra24_Holcim_spaljuje_otpad.pdf
+CRITICAL ERROR — MISSING FILE | E-075 | docs/Mediji/2026-10-13_Labinstina_Holcim_odgovor.pdf
+CRITICAL ERROR — MISSING FILE | E-076 | docs/Mediji/2026-10-14_Peticija_KOdeCO.pdf
+CRITICAL ERROR — MISSING FILE | E-082 | docs/evidence/Pripuz dobio posao zbrinjavanja rasutog otpada u Gospiću — tportal.pdf
+CRITICAL ERROR — MISSING FILE | E-085 | docs/evidence/Gmail - WG_ Subject_ RE_ Notification of possible irregularities – EU-funded equipment and horizontal principles – Sekundar Usluge d.o.o. _ Holcim Hrvatska - Ares(2026)9536412.pdf
+CRITICAL ERROR — MISSING FILE | E-088 | docs/evidence/Petry_ 'Vrh države znao je za otpad'. O Plenkoviću ipak ne može reći kada je saznao tportal.pdf
+CRITICAL ERROR — MISSING FILE | E-091 | docs/evidence/CINEA_PCI_fiche_13.11_Prinos.pdf
+CRITICAL ERROR — MISSING FILE | E-092 | docs/evidence/EC_BAT_conclusions_cement_2013.pdf
+CRITICAL ERROR — MISSING FILE | E-093 | docs/evidence/EC_workshop_Aalborg_11-2023.pdf
+CRITICAL ERROR — MISSING FILE | E-096 | docs/evidence/IOGP_CO2_storage_map_06-2026.pdf
+CRITICAL ERROR — MISSING FILE | E-098 | docs/evidence/Opcina Raša odbacila Holcimov projekt KOdeCO Net Zero i traži njegovo uklanjanje sa strateške liste.pdf
+CRITICAL ERROR — MISSING FILE | E-099 | docs/evidence/POBJEDA GRAĐANA U RAŠI! Vijecnici jednoglasno izglasali odluku protiv Holcimovog KOdeCO projekta! - Istra24.pdf
+CRITICAL ERROR — MISSING FILE | E-100 | docs/evidence/Potpisana Žalba na Rješenje Grada Labina.pdf
+CRITICAL ERROR — MISSING FILE | E-102 | docs/evidence/Rješenje-.pdf
+CRITICAL ERROR — MISSING FILE | E-103 | docs/evidence/Tematska sjednica u Raši_ KodeCO net zero - YouTube.pdf
+CRITICAL ERROR — MISSING FILE | E-104 | docs/evidence/Traffic · Zeljk018Bratic_dosje-koromacno.pdf
+CRITICAL ERROR — MISSING FILE | E-105 | docs/evidence/Zakljucak-Opcinskog-vijeca-KodeCo-Net-Zero.pdf
+CRITICAL ERROR — MISSING FILE | E-125 | docs/evidence/Presuda_28-10-2024.pdf
+CRITICAL ERROR — MISSING FILE | E-132 | artifacts/E-121_Gospic_Italija_Tipos_Resurs_Kostelac_21-10-2026.pdf
+CRITICAL ERROR — MISSING FILE | E-133 | artifacts/FAZA_2_Detaljna_Analiza_18-10-2026.pdf
+CRITICAL ERROR — MISSING FILE | E-134 | artifacts/FAZA_2_Analiza_Blaskovic_Blokade_18-10-2026.pdf
+CRITICAL ERROR — MISSING FILE | E-135 | docs/evidence/Gmail - DIRH odbijanje 21.10.pdf
+CRITICAL ERROR — MISSING FILE | E-137 | docs/evidence/Gmail - MZOZT Bralic 20.10.pdf
+CRITICAL ERROR — MISSING FILE | E-139 | docs/evidence/EPPO_Potvrda_PP02503_2026.pdf
+CRITICAL ERROR — MISSING FILE | E-141 | docs/evidence/INNOVFUND_Croatia.pdf
+CRITICAL ERROR — MISSING FILE | E-158 | docs/Prostorni_Planovi/V_Izmjene_PPUO_Rasa_2026/Zakula_inicijativa_18-11-2026.pdf
+CRITICAL ERROR — MISSING FILE | E-161 | docs/Civilna_Zastita/Vanjski_plan_Holcim_2015.pdf
+CRITICAL ERROR — MISSING FILE | E-162 | docs/Civilna_Zastita/Procjena_rizika_IZ_2022.pdf
+CRITICAL ERROR — MISSING FILE | E-163 | docs/ZPPI/Civilna_Zastita_Holcim_2026-11-29.pdf
+TARGET E-173 | SHA-256=7E853825CB30F8433DE4F88FDBAFA4520F576E4E3C5A0AFABCAB26544E189802
+TARGET E-174 | SHA-256=07606BC775C4022BE69313AA622CD73902BF1D7F1A5B06A083FEA1DBDFA252AF
+TARGET E-175 | SHA-256=BF022E6C022FAF2208898F1D311EC4A388808E8C4D4FE199940FC322FFCC185F
+TARGET E-176 | SHA-256=33E13502A22F594BB9BA523038A7AA5A492B7A1071A4A8EA5D636E9ED2D355A5
+TARGET E-177 | SHA-256=1E2A91B50988165EC04CB68E2A5596C50188448609644CC4DB1364C0CF4FD0D2
+TARGET E-178 | SHA-256=AF5FA044567650382830B313812B63FF9ECFFA48E3BDD7E37CAF81ABD97DC82D
+TARGET E-179 | SHA-256=1DCDF658846FAB6E30A27CC344E45450CDD9C2D9E3CBB1B98D91ABDA1146319C
+TARGET E-180 | SHA-256=E4D98D7E50CAD72C53B04CDAB099B4413DECF7DF2523F0E77172374C9750D07B
+
+
+Repair-sheet reconciliation
+- E-136 now points to the verified E-130 source PDF; SHA-256 is 0D82B5FEAD0AA22720AE1A5245F4C8E3722A8978A4F23F564903D9E2DDF83130. E-130 already uses the same path and hash.
+- E-138 now points to the verified renamed source PDF; SHA-256 is 44694BAB5A3DCBB81B4D519BA94B866781F97E443FAD81669AAF3CB588DB86CB.
+- E-168 copies in docs/evidence and docs/zppi_fzoeu have identical SHA-256; CANON already points to the latter. E-169 path and hash already match.
+- E-139 was not redirected to EPPO_OLAF_package.pdf: the two-page PDF is a drafted report, not an EPPO receipt or PP.02503_2026_EN confirmation. The existing E-139 reference remains explicitly offline/redacted-only.
+- Full-hash scan covered 244 local PDFs; no additional missing-matrix SHA matches were found beyond repaired paths and E-166/E-167 duplicates.
+- Final audit after repair: 39 local PDF paths verified, 0 mismatches, 30 unresolved references.

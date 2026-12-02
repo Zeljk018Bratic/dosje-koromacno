@@ -2,6 +2,15 @@
 
 Sve značajne promjene u ovom projektu bit će dokumentirane u ovoj datoteci.
 
+## [02.12.2026.]
+
+### Dodano
+- `nastavili.md` — strukturirani Master Index projekta.
+- `docs/evidence/hash_audit_2026-12-02.txt` — izvještaj provjere SHA-256 i putanja dokaznih datoteka.
+
+### Promijenjeno
+- Javno objavljiva kopija `Evidence_Matrix_CANON_v2.csv` redigirana je: e-adresa uklonjena je iz putanje E-130, a OIB-i iz zapisa E-167, E-171 i E-172 zamijenjeni su oznakom `[OIB_REDACTED]`.
+
 ## [29.11.2026.]
 ### 🚀 Dodano (Added) — Natura/SPUO lanac (E-173 do E-180)
 - **E-173**: ZPPI odgovor JU Natura Histrica (26.11.2026.) — dostava mišljenja 11.02.2026. (350-02/26-01/4; 02/2026) + korespondencije s Općinom Raša i IŽ, odgovor na ZPPI Ondine Pifar (stranka Javno dobro, OIB [OIB_REDACTED]). **EKSPlicitno:** nisu provođena terenska istraživanja; korišteni javno dostupni podaci (bioportal). Negativan nalaz za istraživačke točke zahtjeva.

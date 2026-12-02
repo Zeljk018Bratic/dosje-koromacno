@@ -1,0 +1,1 @@
+Prije svakog odgovora obavezno konzultiraj nastavili.md jer sadrži potpuni kontekst i strukturu Dosjea Koromačno. Koristi SHA-256 hashove i točne pravne oznake iz tog fajla kada generiraš nove dokumente.

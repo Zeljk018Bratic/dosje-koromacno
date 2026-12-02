@@ -1,5 +1,18 @@
 # CHANGELOG — Dosje Koromačno
 
+## 02.12.2026 — Master index i provjera dokazne matrice
+
+### Dodano
+- `nastavili.md` — strukturirani Master Index pravnog statusa, dozvola i otpada, Gospić/Pazin dokaznog niza, mjerenja zraka, arhive i rokova.
+- `alati/audit_sync_2026_12_02.py` — skripta za provjeru PDF SHA-256 vrijednosti u CANON v2 i ažuriranje Excel ZPPI evidencije nakon zatvaranja radne knjige.
+
+### Promijenjeno
+- Ažuriran status E-144 / HZ-2026-014 nakon isteka roka 01.12.2026. u 23:59; nacrt žalbe Povjereniku označen kao pripremljen, ne kao podnesen.
+- U Excel evidenciji označeno je 5 zahtjeva s isteklim rokovima; HZ-2026-014 dobio je traženi status. Formula rokova ponovno je izračunata. Hashovi nisu kopirani jer CSV nema SHA-256 za izričito povezane HZ predmete.
+- Završno provjereno 39 PDF referenci koje vode do lokalnih datoteka; popunjeni nedostajući hashovi E-009–E-011; provjereni E-173–E-180; putanje E-090, E-097, E-136, E-138, E-140, E-153-E-156 povezane su s datotekama istog SHA-256.
+- Potpuni redak-po-redak izvještaj provjere spremljen je u `docs/evidence/hash_audit_2026-12-02.txt`.
+- Završni audit prijavio je 0 nepodudarnih hashova i 30 nedostajućih PDF veza; izvještaj sadrži popis preostalih nedostupnih putanja.
+
 ## 11.11.2026 — Matrix v2.1 (Automated update)
 
 ### Dodano
