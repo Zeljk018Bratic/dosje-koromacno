@@ -5,3 +5,17 @@
 __pycache__/
 .git/
 dosje-koromacno-main/
+
+# Sensitive evidence and local-only working files
+*.xlsx
+*Postfach*.pdf
+docs/Natura Histrica/
+docs/Prostorni_Planovi_V_Izmjene_PPUO_Rasa_2026/
+docs/Civilna_Zastita/
+docs/MZOZT_Odgovor_*/
+docs/downloads/
+prijedlozi_nedostajucih_fajlova.txt
+nadji_nedostajuce_fajlove.txt
+hash_audit_*.txt
+.tmp/
+*~
