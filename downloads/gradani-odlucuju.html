@@ -17,7 +17,7 @@
         
         .hero-statement { background: #edf2f7; border-left: 5px solid var(--accent); padding: 25px; margin: 30px 0; font-style: italic; font-size: 1.15rem; color: #2d3748; border-radius: 0 8px 8px 0; }
         
-        .action-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin: 40px 0; }
+        .action-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px; margin: 40px 0; }
         @media (max-width: 768px) { .action-grid { grid-template-columns: 1fr; } }
         .action-card { background: var(--light); border: 1px solid var(--border); border-radius: 8px; padding: 30px; text-align: center; box-shadow: 0 4px 6px rgba(0,0,0,0.05); transition: transform 0.2s, box-shadow 0.2s; }
         .action-card:hover { transform: translateY(-5px); box-shadow: 0 10px 15px rgba(0,0,0,0.1); }
@@ -25,6 +25,8 @@
         .btn:hover { background: #9b2c2c; }
         .btn-secondary { background: var(--primary); }
         .btn-secondary:hover { background: #2c5282; }
+        .btn-petition { background: #38a169; }
+        .btn-petition:hover { background: #2f855a; }
 
         section { margin: 50px 0; background: var(--light); padding: 30px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); }
         h2 { color: var(--primary); border-bottom: 2px solid var(--border); padding-bottom: 10px; margin-top: 0; }
@@ -38,7 +40,6 @@
         ul.checklist li { padding: 10px 0; border-bottom: 1px solid var(--border); }
         ul.checklist li::before { content: "✅ "; }
 
-        /* Collapsible Templates */
         details { background: #f8fafc; border: 1px solid var(--border); border-radius: 6px; margin: 15px 0; padding: 15px; }
         summary { font-weight: bold; color: var(--primary); cursor: pointer; outline: none; }
         summary:hover { color: var(--accent); }
@@ -48,7 +49,6 @@
         footer a { color: var(--primary); text-decoration: none; font-weight: 600; }
         footer a:hover { text-decoration: underline; }
 
-        /* PRINT STYLES - Crucial for legal forms */
         @media print {
             .btn, .action-grid, header, footer { display: none; }
             body { background: white; color: black; font-size: 11pt; }
@@ -60,7 +60,6 @@
             h2 { border-bottom: 1px solid #000; }
         }
     
-        /* OLYMPUS vs KOdeCO VISUAL COMPARISON */
         .comparison-hero { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin:25px 0; }
         .project-photo { margin:0; background:#fff; border:1px solid var(--border); border-radius:8px; overflow:hidden; box-shadow:0 3px 8px rgba(0,0,0,.08); }
         .project-photo img { width:100%; height:240px; object-fit:cover; display:block; }
@@ -82,17 +81,38 @@
             .comparison-hero { grid-template-columns:1fr 1fr; }
             .project-photo img { height:180px; }
         }
+
+        /* PETI EU sekcija */
+        .peti-box { background: linear-gradient(135deg, #ebf8ff, #f0fff4); border: 1px solid #3182ce; border-left: 5px solid #3182ce; border-radius: 8px; padding: 25px; margin: 30px 0; }
+        .peti-box h2 { color: #2b6cb0; border-bottom-color: #3182ce; }
+        .peti-box .meta { font-size: 0.88rem; color: #718096; margin-top: 12px; }
+
+        /* Županijska peticija CTA */
+        .petition-cta { background: #f0fff4; border: 2px solid #38a169; border-radius: 8px; padding: 25px; text-align: center; }
+        .petition-cta h2 { color: #2f855a; border-bottom-color: #38a169; }
+        .petition-cta .count { font-size: 1.8rem; font-weight: bold; color: #2f855a; }
 </style>
 </head>
 <body>
 <header>
 <h1>GRAĐANI LABINŠTINE ODLUČUJU</h1>
 <p>Legalno. Organizirano. Transparentno. Bez skrivenih agenda.</p>
+<p style="font-size: 0.95rem; opacity: 0.8; margin-top: 8px;">Dosje Koromačno · FINAL-CLEANUP · <strong>05.12.2026.</strong></p>
 </header>
 <div class="container">
 <div class="hero-statement">
         "Ovo nije borba protiv pojedinaca niti političkih opcija. Ovo je borba za naš zrak, vodu, imovinu i budućnost naše djece. Sve što je do sada napravljeno je javno, kriptografski zaštićeno (SHA-256) i dostupno svima. Sada je na nama da napravimo sljedeći korak: preuzimanje kontrole kroz zakonite, demokratske alate."
     </div>
+
+<!-- ŽUPANIJSKA PETICIJA CTA -->
+<div class="petition-cta" style="margin: 30px 0;">
+<h2 style="margin-top:0;">🚨 ŽUPANIJSKA PETICIJA — rok 13.12.2026.</h2>
+<p style="font-size:1.1rem; margin: 10px 0;"><strong>Zabrana CO₂ i spaljivanja otpada u Prostornom planu Istarske županije</strong></p>
+<p style="margin: 10px 0;">Trenutno: <span class="count">3.815</span> potpisa · Cilj: 5.000 · Rok: <strong>13.12.2026.</strong></p>
+<p style="font-size:0.92rem; color:#4a5568; margin: 10px 0;">Jedini pravno obvezujući mehanizam je izričita zabrana u krovnom planu — bez usklađenosti s PPIŽ ne može se izdati lokacijska dozvola.</p>
+<a class="btn btn-petition" href="https://www.peticijeonline.com/zabrana_co_i_spaljivanja_otpada_u_prostornom_planu_istarske_upanije" target="_blank" rel="noopener">POTPIŠI I PODIJELI</a>
+</div>
+
 <!-- ACTION BUTTONS -->
 <div class="action-grid">
 <div class="action-card">
@@ -105,7 +125,13 @@
 <p>Peticija obvezuje Vijeće samo na raspravu. Referendum donosi <strong>pravno obvezujuću odluku</strong>. Saznajte točan broj potrebnih potpisa i proceduru.</p>
 <a class="btn btn-secondary" href="#referendum">Idi na alate za Referendum</a>
 </div>
+<div class="action-card">
+<h2>🇪🇺 PETI EU</h2>
+<p>Europska razina pritiska — suradnja Maris Spero × Željko Bratić. Forenzički trag dosjea ide izravno europskim nadzornim tijelima.</p>
+<a class="btn btn-secondary" href="#peti">Detalji PETI EU</a>
 </div>
+</div>
+
 <!-- SECTION: TIMELINE -->
 <section id="timeline">
 <h2>📊 PRESJEK: ŠTO JE DO SADA UČINJENO (Dokazni Lanac)</h2>
@@ -123,10 +149,22 @@
 <tr><td>24.11.2026.</td><td>Automatske potvrde i očitovanja DIRH / MZOZT.</td><td>9 PDF zapisa</td></tr>
 <tr><td>26.11.2026.</td><td>Sjednica OV Raša: Građanski amandmani nisu uvršteni u dnevni red.</td><td>Zapisnik u obradi</td></tr>
 <tr><td>28.11.2026.</td><td>Službeni ZPPI zahtjev Općini Raša za očitovanje o postupanju po peticiji od 7.152 potpisa.</td><td>SHA-256: 9237FB95...B32B</td></tr>
+<tr><td><strong>01.12.2026.</strong></td><td><strong>Pokrenuta županijska peticija</strong> „Zabrana CO₂ i spaljivanja otpada u Prostornom planu Istarske županije" na Peticijeonline.com (autorica Tanja Pejić / Građanska inicijativa ujedinjene Labinštine). Medijska objava isti dan: Istra24, Glas Istre, Labinština.info. Stanje 07.12. 15:42: 3.815 potpisa, cilj 5.000, rok prikupljanja 13.12.2026.</td><td>🟢 medijski zapis · <a href="https://www.peticijeonline.com/zabrana_co_i_spaljivanja_otpada_u_prostornom_planu_istarske_upanije" target="_blank" rel="noopener">🔗 link</a> · E-ID: dodijeliti u dosjeu</td></tr>
 </tbody>
 </table>
 <p><em>Napomena: Ukupno 199.097,87 tona uvezenog otpada (2015.-2024.) i 7 žalbi Povjereniku za informiranje (P-07 do P-16) detaljno su razrađeni u modulima <a href="https://zeljk018bratic.github.io/dosje-koromacno/promet.html">Promet</a> i <a href="https://zeljk018bratic.github.io/dosje-koromacno/energija.html">Energija</a>.</em></p>
 </section>
+
+<!-- PETI EU SEKCIJA -->
+<section id="peti" class="peti-box">
+<h2>🇪🇺 PETI EU — Europska razina pritiska</h2>
+<p><strong>Suradnja:</strong> Maris Spero × Željko Bratić · <strong>Status:</strong> 🟡 U TIJEKU</p>
+<p><strong>Kanal:</strong> PETI (Odbor Europskog parlamenta za peticije), u koordinaciji s već zaprimljenom EPPO prijavom (PP.02503_2026_EN) i OLAF-om.</p>
+<p><strong>Predmet:</strong> Kumulativni prekogranični aspekti — tokovi otpada Gospić → Pazin → Koromačno, Seveso status Holcima (II.B od 2024.), odluka o SPUO bez eksplicitne Seveso analize, KOdeCO/OLYMPUS unutar HOLCIM Group, EU Innovation Fund grant 116,926 mil. € (CINEA, ugovor 101133120).</p>
+<p><strong>Značaj:</strong> PETI omogućuje da se forenzički trag iz Dosjea (SHA-256 hashirani dokumenti, ZPPI evidencija) uputi europskim nadzornim tijelima neovisno o lokalnoj šutnji uprave.</p>
+<p class="meta">Redoslijed eskalacije: ① lokalni ZPPI → ② EPPO/OLAF → ③ PETI EU. Paralelni kanali. Datum pokretanja: upisuje se nakon službene potvrde.</p>
+</section>
+
 <!-- SECTION: UDRUGA -->
 <section id="udruga">
 <h2>🏛️ 1. ALAT: OSNIVANJE LEGALNE UDRUGE</h2>
@@ -240,8 +278,8 @@ S poštovanjem,
             </div>
 </details>
 </section>
-<!-- SECTION: GRČKA PARALELA -->
 
+<!-- SECTION: GRČKA PARALELA -->
 <section id="grcka">
 <h2>🌍 PARALELA: OLYMPUS (GRČKA) ↔ KOdeCO (KOROMAČNO)</h2>
 <p>
@@ -374,7 +412,7 @@ S poštovanjem,
 <p>
         Aktualna stranica koordinacijskog odbora Thassosa javno objavljuje dokumente, studije,
         peticije i materijale o planiranom CCS skladištu Prinos te navodi da su Thassos Coordination
-        Committee i Kavala Citizens’ Initiative pokrenuli peticiju Europskom parlamentu.
+        Committee i Kavala Citizens' Initiative pokrenuli peticiju Europskom parlamentu.
         To je korisna paralela za Labinštinu jer pokazuje institucionalni kanal: dokumentacija →
         stručna analiza → javna rasprava → nacionalni pravni postupak → EU institucije.
     </p>
@@ -404,9 +442,10 @@ S poštovanjem,
 <p style="font-style: italic; border-left: 3px solid var(--accent); padding-left: 15px; margin-top: 20px;">
             "Svi koji žele pomoći su dobrodošli. Bez obzira na prošla neslaganja, budućnost našeg prostora zahtijeva zajednički front. Dokazi su tu, alati su tu. Ostalo je samo djelovanje."
         </p>
+<p style="margin-top:20px;"><strong>Redoslijed djelovanja:</strong> ① zatvoriti obvezu po peticiji (rok 14.01.2027.) → ② urudžbirati primjedbe u službenoj ponovljenoj javnoj raspravi čim bude objavljena → ③ osnovati udrugu → ④ referendum kao pravno provjeren instrument → ⑤ nadzor kroz EPPO/OLAF/PETI kanale.</p>
 </section>
-<!-- SECTION: STAMBENE POTPORE -->
 
+<!-- SECTION: STAMBENE POTPORE -->
 <section id="potpore">
 <h2>🏡 BUDUĆNOST: STAMBENE POTPORE ZA MLADE OBITELJI</h2>
 <div class="warning-box">
@@ -428,7 +467,7 @@ S poštovanjem,
 <a href="https://poljoprivreda.gov.hr/print.aspx?id=8438&amp;url=print" rel="noopener" target="_blank">
             👉 Službeni Javni poziv Ministarstva poljoprivrede – 2026.
         </a>
-         | 
+         | 
         <a href="https://poljoprivreda.gov.hr/pristup-informacijama/javni-pozivi-i-natjecaji/1198" rel="noopener" target="_blank">
             Svi javni pozivi Ministarstva
         </a>
@@ -444,7 +483,7 @@ S poštovanjem,
 <a href="https://mpgi.gov.hr/print.aspx?id=19385&amp;page=1&amp;url=print" rel="noopener" target="_blank">
             👉 Službeni Javni poziv za stambeno zbrinjavanje – 2026.
         </a>
-         | 
+         | 
         <a href="https://mpgi.gov.hr/pristup-informacijama-16/cesta-pitanja-i-odgovori/podrucje-stambenog-zbrinjavanja-16570/prijave-za-stambeno-zbrinjavanje/16585?big=0" rel="noopener" target="_blank">
             Kako se prijavljuje i koji su uvjeti
         </a>
