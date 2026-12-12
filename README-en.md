@@ -1,7 +1,14 @@
 # 🔬 ECOCIDE KOROMAČNO · Interactive Research Dossier & Legal Tool
 
+## 🔄 Dossier update — December 12, 2026
+
+The evidence matrix now includes requests E-181 and E-182, the FZOEU response E-183, and MUP records E-184 and E-185. Public copies of two MUP PDFs were removed; their private local paths remain marked in the matrix. The multilingual portal is available from `index.html`.
+
+---
+
+
 > **⚡ KOROMAČNO DOSSIER — FORENSIC DOCUMENTATION**
-> ## 🚨 Latest Update (November 11, 2026)
+> ## 🚨 EPPO update (November 11, 2026)
 
 **The EPPO has officially received the submission.**
 *   **Reference Number:** `PP.02503_2026_EN`
@@ -220,4 +227,4 @@ Open content. All documents and analyses are available for public use, verificat
 
 ---
 
-*Last updated: November 11, 2026.*
+*Last updated: December 12, 2026.*

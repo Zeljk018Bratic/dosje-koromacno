@@ -1,7 +1,14 @@
 # 🔬 ÖKOZID KOROMAČNO · Interaktives Recherche-Dossier & Rechtliches Instrument
 
+## 🔄 Dossier-Update — 12. Dezember 2026
+
+Die Beweismittelmatrix enthält jetzt die Anträge E-181 und E-182, die Antwort des FZOEU E-183 sowie die MUP-Einträge E-184 und E-185. Öffentliche Kopien von zwei MUP-PDFs wurden entfernt; ihre privaten lokalen Pfade bleiben in der Matrix vermerkt. Das mehrsprachige Portal ist über `index.html` erreichbar.
+
+---
+
+
 > **⚡ DOSSIER KOROMAČNO — FORENSISCHE DOKUMENTATION**
-> ## 🚨 Aktuelles Update (11. November 2026)
+> ## 🚨 EPPO-Update (11. November 2026)
 
 **Die EPPO hat die Einreichung offiziell erhalten.**
 *   **Referenznummer:** `PP.02503_2026_EN`
@@ -220,4 +227,4 @@ Offener Inhalt. Alle Dokumente und Analysen sind für die öffentliche Nutzung, 
 
 ---
 
-*Letzte Aktualisierung: 11. November 2026.*
+*Letzte Aktualisierung: 12. Dezember 2026.*

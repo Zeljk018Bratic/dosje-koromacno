@@ -1,8 +1,15 @@
 # 🔬 ECOCIDIO KOROMAČNO · Dossier di Ricerca Interattivo & Strumento Legale
 
+## 🔄 Aggiornamento del dossier — 12 dicembre 2026
+
+La matrice delle prove ora include le richieste E-181 ed E-182, la risposta FZOEU E-183 e le registrazioni MUP E-184 ed E-185. Sono state rimosse dal repository pubblico le copie di due PDF MUP; i relativi percorsi locali privati restano indicati nella matrice. Il portale multilingue è disponibile da `index.html`.
+
+---
+
+
 > **⚡ DOSSIER KOROMAČNO — DOCUMENTAZIONE FORENSE**
 > 
-> ## 🚨 Ultimi aggiornamenti (11 novembre 2026)
+> ## 🚨 Aggiornamento EPPO (11 novembre 2026)
 
 **La EPPO ha ufficialmente ricevuto la segnalazione.**
 *   **Numero di riferimento:** `PP.02503_2026_EN`
@@ -221,4 +228,4 @@ Contenuto aperto. Tutti i documenti e le analisi sono disponibili per uso pubbli
 
 ---
 
-*Ultimo aggiornamento: 11 novembre 2026.*
+*Ultimo aggiornamento: 12 dicembre 2026.*

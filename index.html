@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Interaktivni Dokumentacijski i Pravni Sustav - Teška kaznena djela protiv okoliša Koromačno</title>
+  <title>DOSJE.FORENSIC | Portal Koromačno</title>
 <style>
     :root {
       --bg-main: #140303;
@@ -184,6 +184,69 @@
 .site-legal-footer a {
     color: #38bdf8 !important; /* Plava za linkove */
 }
+    .portal-hub {
+      margin: 0 auto 30px;
+      padding: 26px;
+      background: linear-gradient(145deg, #171b22, #101318);
+      border: 1px solid #3b4654;
+      border-top: 3px solid #dc2626;
+      border-radius: 12px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+    }
+    .portal-hub h2 {
+      margin-bottom: 6px;
+      color: #fbbf24;
+      font-size: clamp(1.5rem, 3vw, 2rem);
+      letter-spacing: 0.04em;
+    }
+    .portal-hub-intro {
+      margin-bottom: 20px;
+      color: #cbd5e1;
+    }
+    .portal-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 14px;
+    }
+    .portal-card {
+      display: flex;
+      min-height: 150px;
+      flex-direction: column;
+      gap: 9px;
+      padding: 18px;
+      color: #f8fafc;
+      text-decoration: none;
+      background: linear-gradient(145deg, #202630, #171b22);
+      border: 1px solid #3b4654;
+      border-radius: 9px;
+      transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+    }
+    .portal-card:hover {
+      transform: translateY(-4px);
+      border-color: #ef4444;
+      box-shadow: 0 10px 24px rgba(220, 38, 38, 0.18);
+    }
+    .portal-card:focus-visible {
+      outline: 3px solid #fbbf24;
+      outline-offset: 3px;
+    }
+    .portal-card strong {
+      color: #f8fafc;
+      font-size: 1.05rem;
+    }
+    .portal-card span {
+      color: #cbd5e1;
+      font-size: 0.92rem;
+    }
+    .portal-card .portal-card-action {
+      margin-top: auto;
+      color: #fca5a5;
+      font-weight: 700;
+    }
+    @media (max-width: 560px) {
+      .portal-hub { padding: 20px 16px; }
+      .portal-grid { grid-template-columns: 1fr; }
+    }
 </style>
 </head>
 <body>
@@ -239,6 +302,63 @@
 </header>
 
   <div class="container">
+
+    <section class="portal-hub" aria-labelledby="portal-title">
+      <h2 id="portal-title">DOSJE.FORENSIC · Portal</h2>
+      <p class="portal-hub-intro">Središnje mjesto za istraživački dosje, analize i povezane tematske stranice.</p>
+      <div class="portal-grid">
+        <a class="portal-card" href="index_dosje_koromacno/index_dosje_koromacno.html">
+          <strong>Glavni Dosje</strong>
+          <span>Središnji istraživački dosje i pregled dokumentacije.</span>
+          <span class="portal-card-action">Otvori dosje →</span>
+        </a>
+        <a class="portal-card" href="aktivizam/eko_strategija.html">
+          <strong>Eko Strategija</strong>
+          <span>Strategija i okolišne teme za područje Labinštine.</span>
+          <span class="portal-card-action">Otvori strategiju →</span>
+        </a>
+        <a class="portal-card" href="docs/pantheon.html">
+          <strong>Pantheon</strong>
+          <span>Pregled vlasničke strukture i povezanih društava.</span>
+          <span class="portal-card-action">Otvori pregled →</span>
+        </a>
+        <a class="portal-card" href="promet.html">
+          <strong>Promet</strong>
+          <span>Analiza prometa i logističkih tokova.</span>
+          <span class="portal-card-action">Otvori analizu →</span>
+        </a>
+        <a class="portal-card" href="brevik_kodeco.html">
+          <strong>Brevik &amp; KOdeCO</strong>
+          <span>Usporedni pregled cementara i dekarbonizacijskih projekata.</span>
+          <span class="portal-card-action">Otvori pregled →</span>
+        </a>
+        <a class="portal-card" href="MASTER_CO2_KODECO_DOCUMENT_FLOW_2026-12-12.md">
+          <strong>Master CO₂ / KOdeCO · Tok dokumentacije</strong>
+          <span>Pregled CO₂ dokumentacije, toka otpada i Natura podloga; odvaja utvrđeno od daljnje provjere.</span>
+          <span class="portal-card-action">Otvori dokument →</span>
+        </a>
+        <a class="portal-card" href="asymmetrie.html#protokoll">
+          <strong>Asymmetrie</strong>
+          <span>Protokol i pregled asimetrija u predmetu.</span>
+          <span class="portal-card-action">Otvori protokol →</span>
+        </a>
+        <a class="portal-card" href="brevik_vs_kodeco_4lang.html">
+          <strong>4-Language Analiza</strong>
+          <span>Usporedna analiza dostupna na četiri jezika.</span>
+          <span class="portal-card-action">Otvori analizu →</span>
+        </a>
+        <a class="portal-card" href="dijalog_ili_zamka.html">
+          <strong>Dijalog ili Zamka</strong>
+          <span>Pregled dijaloga i otvorenih pitanja.</span>
+          <span class="portal-card-action">Otvori stranicu →</span>
+        </a>
+        <a class="portal-card" href="dozvole.html">
+          <strong>Dozvole</strong>
+          <span>Pregled dozvola i povezane dokumentacije.</span>
+          <span class="portal-card-action">Otvori pregled →</span>
+        </a>
+      </div>
+    </section>
 
     <div class="header-banner">
       <h1>Cjeloviti Interaktivni Istraživački Dosje & Pravni Alat</h1>
@@ -1001,7 +1121,7 @@ CertUtil -hashfile "putanja\do\datoteke" SHA256</code></pre>
 Sukladno Zakonu o medijima, svaka fizička ili pravna osoba koja smatra da je objavljena informacija netočna ili da joj je povrijeđeno pravo, ima pravo na objavljivanje ispravka ili odgovora. Molimo da se zahtjevi za ispravak šalju izravno na e-mail: <a href="mailto:dosje.koromacno@proton.me" style="color:#4aa3ff">dosje.koromacno@proton.me</a>. U slučaju utemeljenog zahtjeva, ispravak će biti objavljen u najkraćem mogućem roku.</p>
       Ova stranica sadrži linkove na vanjske web stranice (npr. službene registre, medijske portale, GitHub). Autor ne kontrolira sadržaj tih stranica i ne preuzima odgovornost za njihov sadržaj.</p>
       <p>© 2026 @BajteBrothers / Dosje Koromačno. Sva prava pridržana. Materijali objavljeni na ovoj stranici dostupni su za osobnu, nekomercijalnu i edukativnu upotrebu. U javnoj uporabi obavezno navedite izvor: „Dosje Koromačno, https://zeljk018bratic.github.io/dosje-koromacno/”. Komercijalna uporaba, masovno umnožavanje ili objavljivanje bez prethodnog pisanog odobrenja nije dopušteno.</p>
-      <p style="margin-bottom:0;font-size:12px;color:#a7adb8"><em>Posljednje ažuriranje: 12. 11. 2026.</em></p>
+      <p style="margin-bottom:0;font-size:12px;color:#a7adb8"><em>Posljednje ažuriranje: 12. 12. 2026.</em></p>
     </div>
   </div>
 </section>

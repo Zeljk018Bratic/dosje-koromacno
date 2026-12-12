@@ -1,5 +1,12 @@
 # Dosje Koromačno
 
+## 🔄 Ažuriranje dosjea — 12. prosinca 2026.
+
+Matrica dokaza sada uključuje zahtjeve E-181 i E-182, odgovor FZOEU E-183 te zapise MUP-a E-184 i E-185. Javne kopije dvaju MUP PDF-ova uklonjene su, a privatne lokalne putanje ostaju označene u matrici. Početne stranice dostupne su kroz višejezični portal u `index.html`.
+
+---
+
+
 Javni, transparentan i neovisan alat za praćenje postupanja s otpadom, emisija i institucionalne odgovornosti u vezi s Tvornicom cementa Koromačno (Holcim Hrvatska d.o.o.).
 
 > **EN · [Read this README in English →](README-en.md)** | **DE · [Auf Deutsch lesen →](README-de.md)** | **IT · [Leggi in italiano →](README-it.md)**
@@ -8,7 +15,7 @@ Javni, transparentan i neovisan alat za praćenje postupanja s otpadom, emisija 
 
 ## 📑 Sadržaj
 
-## 🚨 Najnovije (11. studenog 2026.)
+## 🚨 EPPO ažuriranje (11. studenog 2026.)
 
 **EPPO je službeno zaprimio prijavu.**
 *   **Referentni broj:** `PP.02503_2026_EN`
@@ -298,4 +305,4 @@ Ova stranica sadrži linkove na vanjske web stranice (npr. službene registre, m
 
 > Sadržaj ovog repozitorija služi isključivo informiranju, dokumentiranju i zaštiti javnog interesa. Svi dokumenti i podaci prikupljeni su iz javnih izvora i/ili vlastitih zapisa. Ovo nije pravni savjet. Za poduzimanje pravnih radnji obratite se kvalificiranom odvjetniku.
 
-*Posljednje ažuriranje: 11. 11. 2026.*
+*Posljednje ažuriranje: 12. 12. 2026.*
