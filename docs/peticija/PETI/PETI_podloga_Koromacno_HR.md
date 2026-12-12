@@ -5,7 +5,7 @@
 
 ## Što je izdvojeno iz matrice
 
-U aktualnoj datoteci [Evidence_Matrix_CANON_v2.csv](../../../Evidence_Matrix_CANON_v2.csv) polje `Dokazna_vrijednost` za dolje navedene stavke nije ljestvica važnosti. Zato je ovo praktični izbor relevantnih dokumenata, a ne rangiranje koje je zabilježeno u matrici.
+U aktualnoj datoteci [Evidence_Matrix_CANON_v2.csv](../../evidence/Evidence_Matrix_CANON_v2.csv) polje `Dokazna_vrijednost` za dolje navedene stavke nije ljestvica važnosti. Zato je ovo praktični izbor relevantnih dokumenata, a ne rangiranje koje je zabilježeno u matrici.
 
 | Zapis | Što dokumentira | Zašto može biti koristan |
 |---|---|---|
@@ -20,7 +20,7 @@ Dodatni kontekst daje **E-060**: objava Općine Raša o raspravi, obrascima za p
 - [E-054 — tekst službene informacije o javnoj raspravi](../../evidence/PUO_2026-08-14_INFORMACIJA_JR_text.txt)
 - [E-055 — tekst rješenja o obustavi](../../evidence/PUO_2026-09-01_RJESENJE_obustava_text.txt)
 - [E-056 — tekstualni izvod Studije](../../evidence/STUDIJA_text.txt)
-- [E-060 i ostali zapisi — matrica dokaza](../../../Evidence_Matrix_CANON_v2.csv)
+- [E-060 i ostali zapisi — matrica dokaza](../../evidence/Evidence_Matrix_CANON_v2.csv)
 
 ## Institucionalno postupanje i otvorena pitanja
 
@@ -40,6 +40,8 @@ Negativni rezultati opravdavaju zahtjev za tehničkim pojašnjenjem: statusom va
 
 ## Moguće poveznice s pravom i politikama EU-a
 
+Odluke Općine Raša od 24. studenoga 2026. pokrenule su postupanje s V. izmjenama i dopunama PPUO Raša i stratešku procjenu utjecaja (E-153–E-155). Ti se zapisi mogu usporediti s obustavljenim postupkom PUO kako bi se provjerilo nastavlja li se prostorno planiranje neovisno o povlačenju Studije.
+
 Dokumentacija može biti polazište za pitanja o pristupu informacijama o okolišu i sudjelovanju javnosti, kao i o tome kako se planirane aktivnosti uspoređuju s dozvolama i primjenjivim okolišnim uvjetima. Za PETI se može zatražiti da razmotri koji su propisi EU-a primjenjivi i zatraži pojašnjenja nadležnih tijela. **Ova podloga ne zaključuje da je pravo EU-a prekršeno.**
 
 Korisni prilozi za ta pitanja su obavijest o raspravi, rješenje o obustavi, izvješće o dotadašnjem tijeku rasprave (ako je dostupno), Studija i relevantne dozvole. Za mjerenja treba tražiti izvorne zapise i metapodatke, ne oslanjati se samo na izdvojene ili neprovjerene vrijednosti.
@@ -53,7 +55,7 @@ Korisni prilozi za ta pitanja su obavijest o raspravi, rješenje o obustavi, izv
 
 ## Primjer teksta za prilagodbu
 
-> Podnositelj/podnositelji mole Europski parlament da razmotri pitanja pristupa informacijama i sudjelovanja javnosti u postupku procjene utjecaja na okoliš koji se odnosi na projekt dekarbonizacije cementare u Koromačnu. Prema zapisima E-054 i E-060, javna rasprava o Studiji bila je zakazana od 17. kolovoza do 16. rujna 2026., s javnim izlaganjem 3. rujna. Rješenjem MZOZT-a od 28. kolovoza 2026. (E-055; KLASA UP/I-351-03/25-08/46, URBROJ 517-04-1-1-26-30) postupak je obustavljen nakon odustanka nositelja zahvata.
+> Podnositelj/podnositelji mole Europski parlament da razmotri pitanja pristupa informacijama i sudjelovanja javnosti u postupku procjene utjecaja na okoliš koji se odnosi na projekt dekarbonizacije cementare u Koromačnu. Prema zapisima E-054 i E-060, javna rasprava o Studiji bila je zakazana od 17. kolovoza do 16. rujna 2026., s javnim izlaganjem 3. rujna. Rješenjem MZOZT-a od 28. kolovoza 2026. (E-055; KLASA UP/I-351-03/25-08/46, URBROJ 517-04-1-1-26-30) postupak je obustavljen nakon odustanka nositelja zahvata. EPPO je prijavu primio 11. studenog 2026. pod referencijom **PP.02503_2026_EN** (E-139), ali potvrđeno zaprimanje samo po sebi ne znači da je istraga otvorena.
 >
 > Molimo da se razjasni gdje su dostupni izvješće o dotadašnjem tijeku javne rasprave i evidencija primljenih primjedbi te je li pokrenut novi ili izmijenjeni postupak. Također molimo pojašnjenje koje dozvole i uvjeti vrijede za aktivnosti opisane u Studiji i kako se nadzire njihova usklađenost.
 >
