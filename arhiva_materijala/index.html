@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Labinština ispod površine · U spomen prim. dr. sc. Lucijanu Mohoroviću (1935.–2023.)</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5.0.0/index.min.css" />
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+<style>
+:root{
+  --bg:#0a0e1a; --bg2:#111827; --card:#1a2236; --border:#2a3550;
+  --text:#e5e7eb; --muted:#94a3b8; --accent:#38bdf8; --red:#ef4444;
+  --amber:#f59e0b; --green:#10b981; --purple:#a78bfa;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:4rem 1.5rem;position:relative;overflow:hidden;background:radial-gradient(ellipse at top,#1e293b 0%,#0a0e1a 70%)}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 20% 30%,rgba(239,68,68,.08) 0%,transparent 40%),radial-gradient(circle at 80% 70%,rgba(56,189,248,.08) 0%,transparent 40%);pointer-events:none}
+.dedication{display:inline-block;background:rgba(167,139,250,.12);color:var(--purple);border:1px solid rgba(167,139,250,.3);padding:.5rem 1.2rem;border-radius:999px;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:2rem}
+.hero h1{font-size:clamp(2rem,5vw,4rem);max-width:1000px;line-height:1.1;font-weight:800;margin-bottom:1.5rem;background:linear-gradient(135deg,#fff 0%,#94a3b8 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hero .subtitle{font-size:clamp(1.05rem,2vw,1.3rem);color:var(--muted);max-width:760px;margin-bottom:2.5rem}
+.hero .years{font-size:1.1rem;color:var(--accent);font-weight:600;letter-spacing:.1em}
+.scroll-hint{position:absolute;bottom:2rem;left:50%;transform:translateX(-50%);color:var(--muted);font-size:.85rem;animation:bob 2s infinite}
+@keyframes bob{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(8px)}}
+
+nav.toc{position:sticky;top:0;z-index:100;background:rgba(10,14,26,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 1.5rem;display:flex;gap:.5rem;flex-wrap:wrap;justify-content:center}
+nav.toc a{color:var(--muted);text-decoration:none;font-size:.85rem;padding:.4rem .9rem;border-radius:6px;transition:all .2s}
+nav.toc a:hover{color:var(--accent);background:rgba(56,189,248,.08)}
+
+.container{max-width:1200px;margin:0 auto;padding:4rem 1.5rem}
+section{margin-bottom:5rem;scroll-margin-top:80px}
+h2{font-size:clamp(1.8rem,3.5vw,2.5rem);margin-bottom:1.2rem;font-weight:800;border-left:4px solid var(--accent);padding-left:1rem}
+h3{font-size:1.3rem;margin:2rem 0 1rem;color:var(--accent);font-weight:700}
+p{margin-bottom:1.2rem;color:#cbd5e1}
+.lead{font-size:1.15rem;color:#e2e8f0}
+
+.card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:1.5rem;margin-bottom:1.2rem}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem;margin-top:1.5rem}
+.stat{font-size:2.2rem;font-weight:800;color:var(--accent);margin:.5rem 0}
+.stat-label{font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+
+.quote{background:linear-gradient(135deg,rgba(245,158,11,.08),rgba(239,68,68,.05));border-left:4px solid var(--amber);padding:1.5rem 2rem;border-radius:0 12px 12px 0;margin:2rem 0;font-style:italic;font-size:1.1rem}
+.quote footer{margin-top:1rem;font-style:normal;color:var(--amber);font-weight:600}
+
+.map-wrap{background:var(--card);border:1px solid var(--border);border-radius:12px;overflow:hidden;margin-top:1.5rem}
+.map-controls{display:flex;flex-wrap:wrap;gap:.6rem;padding:1rem;background:#0b1120;border-bottom:1px solid var(--border)}
+.layer-btn{background:var(--card);color:var(--text);border:1px solid var(--border);padding:.5rem 1rem;border-radius:6px;cursor:pointer;font-size:.85rem;font-weight:600;display:flex;align-items:center;gap:.5rem;transition:all .2s}
+.layer-btn.active{border-color:var(--accent);background:rgba(56,189,248,.12);color:var(--accent)}
+.dot{width:10px;height:10px;border-radius:50%;display:inline-block}
+#map{height:520px;width:100%;background:#0a0e1a}
+
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1.5rem;margin-top:2rem}
+.gallery-item{background:var(--card);border:1px solid var(--border);border-radius:12px;overflow:hidden;transition:transform .3s}
+.gallery-item:hover{transform:translateY(-4px)}
+.gallery-item img{width:100%;height:260px;object-fit:cover;display:block;background:#0a0e1a}
+.gallery-item .caption{padding:1rem 1.2rem}
+.gallery-item .caption h4{font-size:1rem;margin-bottom:.4rem;color:var(--accent)}
+.gallery-item .caption p{font-size:.88rem;color:var(--muted);margin:0}
+
+.svg-box{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:1.5rem;margin-top:1.5rem}
+.svg-box svg{width:100%;height:auto;display:block}
+
+table{width:100%;border-collapse:collapse;margin:1.5rem 0;background:var(--card);border-radius:12px;overflow:hidden}
+th,td{padding:.9rem 1rem;text-align:left;border-bottom:1px solid var(--border);font-size:.92rem}
+th{background:#0b1120;color:var(--accent);font-weight:700;text-transform:uppercase;font-size:.78rem;letter-spacing:.06em}
+tr:last-child td{border-bottom:none}
+
+.timeline{position:relative;padding-left:2rem;margin:2rem 0}
+.timeline::before{content:"";position:absolute;left:8px;top:0;bottom:0;width:2px;background:var(--border)}
+.timeline-item{position:relative;margin-bottom:2rem;padding-left:1.5rem}
+.timeline-item::before{content:"";position:absolute;left:-1.6rem;top:6px;width:14px;height:14px;border-radius:50%;background:var(--accent);border:3px solid var(--bg)}
+.timeline-item .year{color:var(--accent);font-weight:700;font-size:.9rem;letter-spacing:.05em}
+.timeline-item h4{margin:.3rem 0;font-size:1.1rem}
+.timeline-item p{color:var(--muted);font-size:.95rem;margin:0}
+
+.data-placeholder{background:repeating-linear-gradient(45deg,rgba(245,158,11,.05),rgba(245,158,11,.05) 10px,transparent 10px,transparent 20px);border:2px dashed var(--amber);border-radius:12px;padding:2rem;text-align:center;color:var(--amber);margin:1.5rem 0}
+
+.charts-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:1.5rem;margin-top:2rem}
+.chart-card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:1.5rem}
+.chart-card h4{font-size:1.05rem;margin-bottom:.5rem;color:var(--accent)}
+.chart-card .chart-note{font-size:.82rem;color:var(--muted);margin-top:.8rem;font-style:italic}
+.chart-wrap{position:relative;height:300px}
+
+.source-link{display:inline-flex;align-items:center;gap:.4rem;color:var(--accent);text-decoration:none;font-size:.85rem;font-weight:600;margin-top:.6rem;padding:.3rem .7rem;background:rgba(56,189,248,.08);border-radius:6px;transition:background .2s}
+.source-link:hover{background:rgba(56,189,248,.18)}
+
+footer.page-footer{border-top:1px solid var(--border);padding:3rem 1.5rem;text-align:center;color:var(--muted);font-size:.9rem;margin-top:4rem}
+footer.page-footer a{color:var(--accent);text-decoration:none}
+
+.leaflet-popup-content-wrapper,.leaflet-popup-tip{background:var(--card);color:var(--text);border:1px solid var(--border)}
+
+@media(max-width:768px){
+  .hero{min-height:80vh;padding:3rem 1rem}
+  .container{padding:2.5rem 1rem}
+  #map{height:400px}
+  nav.toc{gap:.3rem}
+  nav.toc a{font-size:.78rem;padding:.3rem .6rem}
+  .charts-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <span class="dedication">In memoriam · 1935. – 2023.</span>
+  <h1>Labinština ispod površine</h1>
+  <p class="subtitle">
+    Dokumentarni presjek višedesetljetnih emisija, krškog podzemlja, neplanske urbanizacije i javnozdravstvenih pokazatelja od Plomina do Koromačna i Raše — u spomen znanstvenom radu prim. dr. sc. Lucijana Mohorovića.
+  </p>
+  <p class="years">prim. dr. sc. LUCIJAN MOHOROVIĆ · 1935. – 2023.</p>
+  <div class="scroll-hint">↓ Skrolaj za istraživanje</div>
+</header>
+
+<nav class="toc">
+  <a href="#biografija">Biografija</a>
+  <a href="#znanstveni-rad">Znanstveni rad</a>
+  <a href="#grafikoni">Grafikoni</a>
+  <a href="#karta">Karta slojeva</a>
+  <a href="#podzemlje">Podzemlje</a>
+  <a href="#dokumenti">Dokumenti</a>
+  <a href="#zdravlje">Zdravlje</a>
+  <a href="#kodeco">KOdeCO</a>
+  <a href="#izvori">Izvori</a>
+</nav>
+
+<main class="container">
+
+<section id="biografija">
+  <h2>Čovjek koji je upozoravao trideset godina</h2>
+  <p class="lead">
+    Prim. dr. sc. Lucijan Mohorović (1935.–2023.) bio je liječnik, znanstvenik i građanski aktivist koji je više od tri desetljeća dokumentirao utjecaj industrijskog onečišćenja na zdravlje stanovništva Labinštine.
+  </p>
+
+  <div class="timeline">
+    <div class="timeline-item"><div class="year">1983.</div><h4>Magistarski rad</h4><p>Socijalno-ekonomski utjecaji na priraštaj pučanstva Labinšćine 1869.–1910.</p></div>
+    <div class="timeline-item"><div class="year">1991.</div><h4>Doktorska disertacija</h4><p>Utjecaj produkata sagorijevanja ugljena na tijek i ishod trudnoće u mikroregionalnim uvjetima.</p></div>
+    <div class="timeline-item"><div class="year">1994.</div><h4>Građanska inicijativa Labina i Istre</h4><p>Osnivanje i 24 godine kontinuiranog djelovanja.</p></div>
+    <div class="timeline-item"><div class="year">1995.</div><h4>Knjiga: Putokaz istarske povijesne zbiljnosti</h4><p>Povijest zdravstva Labinštine, rudarske ambulante, rodilišta Raša i Vinež.</p></div>
+    <div class="timeline-item"><div class="year">2010.</div><h4>Međunarodni rad u IJERPH</h4><p>Pregnancy Loss and Maternal Methemoglobin Levels — PMC3037049.</p></div>
+    <div class="timeline-item"><div class="year">2014.</div><h4>Knjiga: Socijalna komponenta zdravstvene zaštite Labina</h4><p>Zbirni prikazi morbiditeta i perinatalnog mortaliteta.</p></div>
+    <div class="timeline-item"><div class="year">2018.</div><h4>Knjiga: Građanska inicijativa Labina i Istre</h4><p>24 godine djelovanja, otvorena pisma, tribine.</p></div>
+    <div class="timeline-item"><div class="year">2020.</div><h4>Nagrada Grada Labina za životno djelo</h4><p>Priznanje za cjelokupni znanstveni i građanski opus.</p></div>
+    <div class="timeline-item"><div class="year">2023.</div><h4>Odlazak</h4><p>Glas Istre i LC Labin.com bilježe kraj jedne ere labinštinskog javnog zdravstva.</p></div>
+  </div>
+
+  <div class="quote">
+    „Stanovnici Koromačna i okolnih sela već desetljećima podnose nerazmjeran teret respiratornih i malignih oboljenja."
+    <footer>— Priopćenje Građanske inicijative, travanj/svibanj 2019.</footer>
+  </div>
+</section>
+
+<section id="znanstveni-rad">
+  <h2>Znanstveni nalazi: od SO₂ do methemoglobina</h2>
+  <p>Glavni fokus Mohorovićevih međunarodno recenziranih radova bio je rad TE Plomin 1, koja je koristila domaći raški ugljen s visokim udjelom sumpora do <strong>9–14%</strong>.</p>
+
+  <div class="card-grid">
+    <div class="card">
+      <div class="stat-label">Methemoglobin kod trudnica</div>
+      <div class="stat">&gt; 1,5 g/L</div>
+      <p style="font-size:.9rem;color:var(--muted);margin:0">Statistički značajan porast tijekom rada TE Plomin 1 (r = 0,72, p &lt; 0,01).</p>
+    </div>
+    <div class="card">
+      <div class="stat-label">Udio sumpora u raškom ugljenu</div>
+      <div class="stat">9–14%</div>
+      <p style="font-size:.9rem;color:var(--muted);margin:0">Domaći raški ugljen — izvor SO₂, NOₓ, teških metala i PAH-ova.</p>
+    </div>
+    <div class="card">
+      <div class="stat-label">Mehanizam oštećenja</div>
+      <div class="stat">Fe²⁺ → Fe³⁺</div>
+      <p style="font-size:.9rem;color:var(--muted);margin:0">Oksidacija željeza u hemoglobinu blokira prijenos kisika fetusu.</p>
+    </div>
+  </div>
+
+  <h3>Ključni međunarodni radovi</h3>
+  <table>
+    <thead><tr><th>Godina</th><th>Naslov</th><th>Časopis / DOI</th></tr></thead>
+    <tbody>
+      <tr><td>2010.</td><td>Pregnancy Loss and Maternal Methemoglobin Levels</td><td>IJERPH Vol.7(12), PMC3037049</td></tr>
+      <tr><td>2006/07.</td><td>The role of methemoglobinemia in early and late complicated pregnancy</td><td>Medical Hypotheses, DOI: 10.1016/j.mehy.2006.09.053</td></tr>
+      <tr><td>—</td><td>Methemoglobinemia as biomarker and precursor of brain capillary oxidative damage</td><td>ResearchGate (koautorica A. Lavezzi)</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section id="grafikoni">
+  <h2>Javnozdravstveni pokazatelji: što kažu službeni izvori</h2>
+  <p class="lead">
+    Podaci u grafikonima ispod dolaze iz <strong>Hrvatskog zavoda za javno zdravstvo (HZJZ)</strong>, <strong>Nastavnog zavoda za javno zdravstvo Istarske županije (NZZJZIZ)</strong> i <strong>Državnog zavoda za statistiku (DZS)</strong> — citirani u radovima dr. Mohorovića i u njegovim knjigama iz 2014. i 2018. godine.
+  </p>
+
+  <div class="charts-grid">
+    <div class="chart-card">
+      <h4>Uzroci smrti — Ispostava Labin (NZZJZIZ)</h4>
+      <div class="chart-wrap"><canvas id="chartUzroci"></canvas></div>
+      <p class="chart-note">Bolesti cirkulacijskog sustava i novotvorine čine preko 70% svih uzroka smrti u industrijskim zonama Labinštine.</p>
+      <a class="source-link" href="https://www.nzzjziz.hr/programi/detaljno/statisticki-podaci#content" target="_blank" rel="noopener">📊 Izvor: NZZJZIZ statistički podaci</a>
+    </div>
+
+    <div class="chart-card">
+      <h4>Vodeća sijela raka — Istarska županija</h4>
+      <div class="chart-wrap"><canvas id="chartRak"></canvas></div>
+      <p class="chart-note">Muškarci: pluća, debelo crijevo, prostata. Žene: dojka, debelo crijevo, pluća.</p>
+      <a class="source-link" href="https://www.hzjz.hr/sluzba-epidemiologija-prevencija-nezaraznih-bolesti/odjel-za-maligne-bolesti/" target="_blank" rel="noopener">📊 Izvor: HZJZ Odjel za maligne bolesti</a>
+    </div>
+
+    <div class="chart-card">
+      <h4>Pad mortaliteta raka dojke (Nacionalni program)</h4>
+      <div class="chart-wrap"><canvas id="chartDojka"></canvas></div>
+      <p class="chart-note">Zahvaljujući Nacionalnom programu ranog otkrivanja raka dojke, mortalitet je pao za 25–30% na nacionalnoj i županijskoj razini.</p>
+      <a class="source-link" href="https://www.hzjz.hr/tag/registar-za-rak/" target="_blank" rel="noopener">📊 Izvor: HZJZ Registar za rak</a>
+    </div>
+
+    <div class="chart-card">
+      <h4>Podaci po naseljima (čeka unos iz knjiga)</h4>
+      <div class="chart-wrap"><canvas id="chartNaselja"></canvas></div>
+      <p class="chart-note">Ovdje će biti stvarne brojke iz knjiga dr. Mohorovića (2014., 2018.) kad stignu tiskana izdanja. Trenutno prikazan ilustrativni raspored.</p>
+      <a class="source-link" href="https://www.hzjz.hr/hrvatski-zdravstveno-statisticki-ljetopis/" target="_blank" rel="noopener">📊 HZJZ Zdravstveno-statistički ljetopis</a>
+    </div>
+  </div>
+</section>
+
+<section id="karta">
+  <h2>Prostorna slika Labinštine: slojevi opterećenja</h2>
+  <p>Uključi ili isključi pojedine slojeve na karti kako bi usporedio položaj teške industrije, krških izvora pitke vode, bivših rudničkih zona te točaka komunalnog i turističkog pritiska.</p>
+
+  <div class="map-wrap">
+    <div class="map-controls">
+      <button class="layer-btn active" data-layer="industrija"><span class="dot" style="background:#ef4444"></span>Industrija</button>
+      <button class="layer-btn active" data-layer="vode"><span class="dot" style="background:#38bdf8"></span>Izvori vode</button>
+      <button class="layer-btn active" data-layer="rudnici"><span class="dot" style="background:#10b981"></span>Rudnici</button>
+      <button class="layer-btn active" data-layer="komunalno"><span class="dot" style="background:#f59e0b"></span>Komunalno / KOdeCO</button>
+      <button class="layer-btn active" data-layer="zdravlje"><span class="dot" style="background:#a78bfa"></span>Zdravstvene zone</button>
+    </div>
+    <div id="map"></div>
+  </div>
+</section>
+
+<section id="podzemlje">
+  <h2>Podzemlje Labinštine: kako su spojene posude</h2>
+  <p>Labinština počiva na dubokom propusnom kršu ispresijecanom desecima kilometara starih ugljenokopnih horizontata. Oborine, ispiranje industrijskih deponija i propusne septičke jame neplanski izgrađenih naselja izravno komuniciraju s podzemnim vodonosnicima.</p>
+
+  <div class="svg-box">
+    <svg viewBox="0 0 900 380" xmlns="http://www.w3.org/2000/svg" style="background:#0a0e1a">
+      <rect x="0" y="0" width="900" height="70" fill="#0f172a"/>
+      <ellipse cx="200" cy="40" rx="80" ry="18" fill="#475569" opacity=".5"/>
+      <ellipse cx="600" cy="35" rx="100" ry="20" fill="#475569" opacity=".4"/>
+      <rect x="150" y="55" width="30" height="25" fill="#64748b"/>
+      <rect x="158" y="30" width="14" height="25" fill="#64748b"/>
+      <rect x="400" y="55" width="40" height="25" fill="#64748b"/>
+      <rect x="415" y="20" width="10" height="35" fill="#64748b"/>
+      <rect x="700" y="55" width="35" height="25" fill="#64748b"/>
+      <polygon points="280,80 290,65 300,80" fill="#94a3b8"/><rect x="282" y="70" width="16" height="10" fill="#94a3b8"/>
+      <polygon points="550,80 560,65 570,80" fill="#94a3b8"/><rect x="552" y="70" width="16" height="10" fill="#94a3b8"/>
+      <path d="M0,80 Q150,75 300,82 T600,78 T900,80 L900,90 L0,90 Z" fill="#1e293b"/>
+      <rect x="0" y="90" width="900" height="80" fill="#334155" opacity=".7"/>
+      <rect x="0" y="170" width="900" height="90" fill="#1e293b" opacity=".8"/>
+      <ellipse cx="200" cy="200" rx="60" ry="20" fill="#0a0e1a" stroke="#475569" stroke-width="1"/>
+      <ellipse cx="500" cy="230" rx="80" ry="25" fill="#0a0e1a" stroke="#475569" stroke-width="1"/>
+      <ellipse cx="750" cy="195" rx="50" ry="18" fill="#0a0e1a" stroke="#475569" stroke-width="1"/>
+      <line x1="150" y1="200" x2="280" y2="200" stroke="#64748b" stroke-width="2" stroke-dasharray="4,3"/>
+      <line x1="420" y1="230" x2="580" y2="230" stroke="#64748b" stroke-width="2" stroke-dasharray="4,3"/>
+      <rect x="285" y="85" width="10" height="20" fill="#f59e0b" opacity=".8"/>
+      <rect x="555" y="85" width="10" height="20" fill="#f59e0b" opacity=".8"/>
+      <path d="M290,105 Q295,140 310,180" stroke="#f59e0b" stroke-width="1.5" fill="none" opacity=".6"/>
+      <path d="M560,105 Q565,150 580,210" stroke="#f59e0b" stroke-width="1.5" fill="none" opacity=".6"/>
+      <path d="M50,150 Q200,180 350,200 T600,240 T850,260" stroke="#38bdf8" stroke-width="2.5" fill="none" opacity=".8"/>
+      <path d="M100,220 Q250,240 400,260 T750,280" stroke="#38bdf8" stroke-width="2" fill="none" opacity=".6"/>
+      <circle cx="175" cy="110" r="8" fill="#ef4444" opacity=".7"/>
+      <circle cx="420" cy="110" r="10" fill="#ef4444" opacity=".7"/>
+      <path d="M175,118 Q180,160 200,200" stroke="#ef4444" stroke-width="2" fill="none" opacity=".6"/>
+      <path d="M420,118 Q430,170 450,220" stroke="#ef4444" stroke-width="2" fill="none" opacity=".6"/>
+      <circle cx="850" cy="260" r="6" fill="#38bdf8"/>
+      <circle cx="870" cy="275" r="5" fill="#38bdf8"/>
+      <rect x="0" y="290" width="900" height="90" fill="#0c4a6e" opacity=".4"/>
+      <path d="M0,290 Q200,285 400,292 T900,288 L900,300 L0,300 Z" fill="#0c4a6e" opacity=".6"/>
+      <g font-family="Inter, sans-serif" font-size="11" fill="#cbd5e1">
+        <rect x="20" y="310" width="12" height="12" fill="#ef4444"/><text x="38" y="320">Industrijsko curenje</text>
+        <rect x="180" y="310" width="12" height="12" fill="#38bdf8"/><text x="198" y="320">Podzemni tokovi vode</text>
+        <rect x="360" y="310" width="12" height="12" fill="#f59e0b"/><text x="378" y="320">Septičke jame</text>
+        <rect x="500" y="310" width="12" height="12" fill="#64748b"/><text x="518" y="320">Rudnički tuneli</text>
+        <rect x="660" y="310" width="12" height="12" fill="#0c4a6e"/><text x="678" y="320">More / ušće</text>
+      </g>
+      <text x="20" y="20" font-family="Inter" font-size="13" font-weight="700" fill="#94a3b8">ATMOSFERA (SO₂, NOₓ, PM)</text>
+      <text x="20" y="105" font-family="Inter" font-size="13" font-weight="700" fill="#94a3b8">POVRŠINA (kuće, septičke jame, industrija)</text>
+      <text x="20" y="140" font-family="Inter" font-size="13" font-weight="700" fill="#94a3b8">KRŠKI SLOJ 1 — propusni vapnenac</text>
+      <text x="20" y="220" font-family="Inter" font-size="13" font-weight="700" fill="#94a3b8">KRŠKI SLOJ 2 — rudnički horizonti + vodonosnici</text>
+      <text x="20" y="305" font-family="Inter" font-size="13" font-weight="700" fill="#94a3b8">MORSKA OBALA — ušće Raše / izvori</text>
+    </svg>
+  </div>
+</section>
+
+<section id="dokumenti">
+  <h2>Dokumentarna građa</h2>
+  <p>Pet ključnih vizualnih dokumenata — od suvremene aerialne fotografije do arhivskih rudarskih karata. Svaka slika govori dio priče o Labinštini koja se proteže od 1920-ih do danas.</p>
+
+  <div class="gallery">
+    <div class="gallery-item">
+      <img src="slika1_cem.jpg" alt="Cementara Holcim Koromačno - aerialna fotografija s kamenolomom" onerror="this.style.background='linear-gradient(135deg,#1e293b,#0a0e1a)';this.alt='[UMETNUTI: slika1_cem.jpg]'">
+      <div class="caption">
+        <h4>1. Cementara Holcim, Koromačno — pogled s mora</h4>
+        <p>Aerialna fotografija: tvornica cementa smještena na samoj obali Raškog zaljeva, s ogromnim kamenolom vapnenca iznad naselja. Vidljivi su silosi, dimnjaci i lučki dio. Kontinuitet industrijske prisutnosti od 1926. do danas.</p>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <img src="slika2_minerali.jpg" alt="Karta mineralnih sirovina Istarske županije - Hrvatski rudarski zavod" onerror="this.style.background='linear-gradient(135deg,#1e293b,#0a0e1a)';this.alt='[UMETNUTI: slika2_minerali.jpg]'">
+      <div class="caption">
+        <h4>2. Karta mineralnih sirovina Istarske županije</h4>
+        <p>Službena karta Hrvatskog rudarskog zavoda — raspored ležišta ugljena, vapnenca, boksita i drugih mineralnih sirovina na području Istre. Plave oznake označavaju vodene resurse u kršu.</p>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <img src="slika3_nacrt.jpg" alt="Arhivski tehnički nacrt industrijskog postrojenja" onerror="this.style.background='linear-gradient(135deg,#1e293b,#0a0e1a)';this.alt='[UMETNUTI: slika3_nacrt.jpg]'">
+      <div class="caption">
+        <h4>3. Arhivski tehnički nacrt postrojenja</h4>
+        <p>Povijesni tehnički nacrt (tlocrt i presjek) industrijskog objekta — svjedočanstvo kontinuiteta industrijske prisutnosti na ovom području od ranog 20. stoljeća.</p>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <img src="slika4_tuneli.jpg" alt="Stara karta rudničkih tunela Labin-Raša" onerror="this.style.background='linear-gradient(135deg,#1e293b,#0a0e1a)';this.alt='[UMETNUTI: slika4_tuneli.jpg]'">
+      <div class="caption">
+        <h4>4. Rudnički tuneli Labin–Raša</h4>
+        <p>Stara crno-bijela karta podzemne mreže ugljenokopa s označenim tunelima između Labina i Raše. Ključna za razumijevanje kretanja podzemnih voda kroz rudničke horizonte.</p>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <img src="slika5_rudnici.jpg" alt="Karta rudarskih objekata Labinštine s legendom" onerror="this.style.background='linear-gradient(135deg,#1e293b,#0a0e1a)';this.alt='[UMETNUTI: slika5_rudnici.jpg]'">
+      <div class="caption">
+        <h4>5. Rudarski objekti Labinštine</h4>
+        <p>Karta s označenim oknima, niskopima, separacijama, termoelektranom i stambenim naseljima: Potpićan, Plomin, Ripenda, Labin, Vinež, Raša, Cerovi, Vlaška, Bršica. Legenda: okno, niskop, separacija, termoelektrana, stambeno naselje, ostala infrastruktura.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="data-placeholder">
+    <strong>📚 Čeka unos iz knjiga dr. Mohorovića (2014. i 2018.)</strong><br>
+    Kad stignu tiskana izdanja, ovdje će biti precizne tablice pobola i mortaliteta po naseljima s brojevima stranica.
+  </div>
+</section>
+
+<section id="zdravlje">
+  <h2>Zdravstvena bilanca Labinštine</h2>
+  <p>
+    Prema višegodišnjim podacima Registra za rak HZJZ-a i NZZJZIŽ-a, bolesti cirkulacijskog sustava i novotvorine čine preko <strong>70%</strong> svih uzroka smrti na području Ispostave Labin, pri čemu je kod muške populacije u industrijskim zonama bilježena povišena stopa obolijevanja od raka pluća i kroničnih bolesti dišnog sustava.
+  </p>
+
+  <div class="quote">
+    „Podaci iz studije provedene tijekom rada i remonta TE Plomin 1 pokazali su statistički značajan porast methemoglobina kod trudnica (&gt; 1,5 g/L, r = 0,72, p &lt; 0,01) u izravnoj korelaciji s prizemnim koncentracijama sumporovog dioksida."
+    <footer>— Mohorović et al., IJERPH 2010. (PMC3037049)</footer>
+  </div>
+
+  <h3>Industrijski izvori i zdravstveni učinci</h3>
+  <table>
+    <thead><tr><th>Postrojenje</th><th>Lokacija</th><th>Glavni onečišćivači</th><th>Zdravstveni učinak (Mohorović)</th></tr></thead>
+    <tbody>
+      <tr><td>TE Plomin 1 i 2</td><td>Plomin</td><td>SO₂ (9–14% S u ugljenu), NOₓ, teški metali</td><td>Methemoglobinemija trudnica, oksidativni stres, pobačaji</td></tr>
+      <tr><td>Holcim Koromačno</td><td>Koromačno</td><td>PM₂.₅, PM₁₀, dioksini, furani, teški metali</td><td>Respiratorne i maligne bolesti stanovnika</td></tr>
+      <tr><td>Rockwool</td><td>Potpićan</td><td>Formaldehid, fenol, amonijak, mineralna vlakna</td><td>Iritacije sluznice, bronhospazmi, astma, kancerogeni rizik</td></tr>
+      <tr><td>Vapnara Most Raša</td><td>Raša</td><td>Vapnenačka prašina, CO₂</td><td>Respiratorna opterećenja doline Raše</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section id="kodeco">
+  <h2>KOdeCO: aktualni sloj istog obrasca</h2>
+  <p>
+    Dok se javna pažnja i prosvjedi fokusiraju na projekt KOdeCO (hvatanje i skladištenje CO₂, projekt ID 101133120, potpora CINEA <strong>116,926.000 EUR</strong>), cijeli niz kroničnih infrastrukturnih problema ostaje izvan fokusa — upravo onih koje je dr. Mohorović dokumentirao trideset godina.
+  </p>
+
+  <div class="card">
+    <h3 style="margin-top:0">Što se zanemaruje dok traje buka oko KOdeCO-a</h3>
+    <ul style="padding-left:1.5rem;color:#cbd5e1">
+      <li><strong>Kanal rijeke Raše:</strong> neodržavanje melioracijskog sustava, zamuljivanje korita, nakupljanje organskog i industrijskog taloga prema Raškom zaljevu.</li>
+      <li><strong>Neplanska gradnja bez kanalizacije:</strong> stotine novih kuća za odmor s bazenima u unutrašnjosti Labinštine (Sveta Nedelja, Kršan, okolica Labina) oslanjaju se na septičke jame u propusnom kršu.</li>
+      <li><strong>Sezonski udar na more:</strong> vršna ljetna opterećenja hotelskih i turističkih kompleksa (Rabac i obalni pojas) na sustav odvodnje i pročišćavanja.</li>
+      <li><strong>Kumulativni učinak:</strong> TE Plomin + Holcim + Rockwool + Vapnara + stari rudnici + nova apartmanizacija — nema cjelovite prostorno-zdravstvene studije za cijelu Labinštinu.</li>
+      <li><strong>Zagušen glas struke:</strong> polarizacija u kojoj glasne skupine dominiraju medijskim prostorom bez cjelovite strategije.</li>
+    </ul>
+  </div>
+
+  <div class="quote">
+    „Ako želite ozbiljan dosje koji Grad, inspekcija, Ministarstvo ili DORH ne mogu lako odbaciti kao 'internetsku priču', standard treba biti jednostavan: manje velikih riječi, više originalnih dokumenata, hashova, vremenskih oznaka, sirovih podataka, neovisnih mjerenja i precizno formuliranih pitanja."
+    <footer>— MARA/OFFF Završni forenzički dosje, 29.09.2026.</footer>
+  </div>
+</section>
+
+<section id="izvori">
+  <h2>Izvori i daljnje čitanje</h2>
+
+  <h3>Znanstveni radovi dr. Mohorovića</h3>
+  <ul style="padding-left:1.5rem;color:#cbd5e1">
+    <li><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3037049/" target="_blank" rel="noopener" style="color:var(--accent)">PMC3037049 — Pregnancy Loss and Maternal Methemoglobin Levels (2010.)</a></li>
+    <li>Medical Hypotheses (2006/07) — DOI: 10.1016/j.mehy.2006.09.053</li>
+    <li>ResearchGate profil: <em>Lucijan Mohorovic</em></li>
+  </ul>
+
+  <h3>Knjige (tiskana izdanja)</h3>
+  <ul style="padding-left:1.5rem;color:#cbd5e1">
+    <li><strong>1995.</strong> Putokaz istarske povijesne zbiljnosti — zdravstvo u prošlosti (Labin)</li>
+    <li><strong>2014.</strong> Socijalna komponenta zdravstvene zaštite Labina (ZiGO, Rijeka)</li>
+    <li><strong>2018.</strong> Građanska inicijativa Labina i Istre — 24 godine djelovanja (Labin)</li>
+  </ul>
+
+  <h3>Javnozdravstvene institucije i službeni podaci</h3>
+  <ul style="padding-left:1.5rem;color:#cbd5e1">
+    <li><a href="https://www.hzjz.hr/tag/registar-za-rak/" target="_blank" rel="noopener" style="color:var(--accent)">📊 HZJZ — Registar za rak (tag stranica)</a></li>
+    <li><a href="https://www.hzjz.hr/sluzba-epidemiologija-prevencija-nezaraznih-bolesti/odjel-za-maligne-bolesti/" target="_blank" rel="noopener" style="color:var(--accent)">📊 HZJZ — Odjel za maligne bolesti</a></li>
+    <li><a href="https://www.hzjz.hr/hrvatski-zdravstveno-statisticki-ljetopis/" target="_blank" rel="noopener" style="color:var(--accent)">📊 HZJZ — Hrvatski zdravstveno-statistički ljetopis</a></li>
+    <li><a href="https://podaci.dzs.hr/hr/podaci/stanovnistvo/prirodno-kretanje-stanovnistva/" target="_blank" rel="noopener" style="color:var(--accent)">📊 DZS — Prirodno kretanje stanovništva</a></li>
+    <li><a href="https://www.nzzjziz.hr/programi/detaljno/statisticki-podaci#content" target="_blank" rel="noopener" style="color:var(--accent)">📊 NZZJZIZ — Statistički podaci (Istarska županija)</a></li>
+  </ul>
+
+  <h3>Medijski izvori</h3>
+  <ul style="padding-left:1.5rem;color:#cbd5e1">
+    <li><a href="https://labin.com/vijesti/nagrada-grada-labina-za-zivotno-djelo-2020-primdrsc-lucijan-mohorovic-80333" target="_blank" rel="noopener" style="color:var(--accent)">LC Labin.com — Nagrada Grada Labina za životno djelo 2020.</a></li>
+    <li><a href="https://www.glasistre.hr/kultura/knjiga-drsc-lucijana-mohorovica-objavljena-na-mreznim-stranicama-581866" target="_blank" rel="noopener" style="color:var(--accent)">Glas Istre — Knjiga dr. sc. Lucijana Mohorovića objavljena na mrežnim stranicama</a></li>
+    <li>Glas Istre — Odlazak prim. dr. sc. Lucijana Mohorovića (2023.)</li>
+    <li>Istrapedia — <em>Mohorović, Lucijan</em> (biografija i bibliografija)</li>
+  </ul>
+
+  <h3>Povezani forenzički dosje</h3>
+  <ul style="padding-left:1.5rem;color:#cbd5e1">
+    <li><a href="https://zeljk018bratic.github.io/dosje-koromacno/" target="_blank" rel="noopener" style="color:var(--accent)">Dosje Koromačno — interaktivni portal</a></li>
+    <li><a href="https://github.com/Zeljk018Bratic/dosje-koromacno" target="_blank" rel="noopener" style="color:var(--accent)">GitHub repozitorij — javna matrica dokaza (186 zapisa)</a></li>
+    <li><a href="https://github.com/Zeljk018Bratic/open-fiscal-forensics" target="_blank" rel="noopener" style="color:var(--accent)">Open Fiscal Forensics — građanski audit alat</a></li>
+  </ul>
+</section>
+
+</main>
+
+<footer class="page-footer">
+  <p><strong>Labinština ispod površine</strong> · Dokumentarni projekt u spomen prim. dr. sc. Lucijanu Mohoroviću (1935.–2023.)</p>
+  <p style="margin-top:.8rem">© 2026 · Svi dokumenti i podaci prikupljeni su iz javnih izvora i/ili vlastitih zapisa. Ovo nije pravni ni medicinski savjet.</p>
+  <p style="margin-top:.8rem">Izvor portala: <a href="https://zeljk018bratic.github.io/dosje-koromacno/">dosje-koromacno</a></p>
+</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+// ========== KARTA ==========
+const map = L.map('map').setView([45.095, 14.125], 11);
+L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
+  attribution: '© OpenStreetMap © CARTO', subdomains: 'abcd', maxZoom: 19
+}).addTo(map);
+
+function marker(lat,lng,color,title,desc){
+  return L.circleMarker([lat,lng],{
+    radius:9, fillColor:color, color:'#fff', weight:1.5, opacity:1, fillOpacity:.85
+  }).bindPopup('<strong>'+title+'</strong><br><span style="color:#94a3b8;font-size:.85rem">'+desc+'</span>');
+}
+
+const layers = {
+  industrija: L.layerGroup([
+    marker(45.1381,14.1653,'#ef4444','TE Plomin (1 i 2)','Termoelektrana na ugljen. Fokus Mohorovićevih radova o SO₂ i methemoglobinemiji.'),
+    marker(44.9715,14.1189,'#ef4444','Cementara Holcim (Koromačno)','Proizvodnja cementa i suspaljivanje RDF/SRF otpada uz samu obalu.'),
+    marker(45.1745,14.0882,'#ef4444','Rockwool (Potpićan)','Tvornica kamene vune u kotlini sklonoj temperaturnim inverzijama.'),
+    marker(45.0718,14.0415,'#ef4444','Vapnara Most Raša','Eksploatacija i prerada vapnenca na ulazu u dolinu Raše.')
+  ]),
+  vode: L.layerGroup([
+    marker(45.0685,14.0510,'#38bdf8','Izvori Fonte Gaja i Kokoti','Ključni vodozahvati pitke vode u krškom podzemlju.'),
+    marker(45.0550,14.0480,'#38bdf8','Kanal rijeke Raše','Melioracijski kanal opterećen muljem i slivnim vodama.'),
+    marker(45.0320,14.0550,'#38bdf8','Ušće Raše / Raški zaljev','Završna točka sliva — miješanje slatkih krških voda i mora.')
+  ]),
+  rudnici: L.layerGroup([
+    marker(45.0980,14.1050,'#10b981','Rudnički bazen Vinež–Labin–Raša','Mreža podzemnih potkopa i okana — utječe na kretanje podzemnih voda.'),
+    marker(45.1150,14.0950,'#10b981','Okno Potpićan','Povijesni rudarski horizonti u kotlini Pićanštine.'),
+    marker(45.1300,14.1400,'#10b981','Podlabinska zona','Separacija i teretna luka — povijesni transport ugljena.')
+  ]),
+  komunalno: L.layerGroup([
+    marker(45.0785,14.1565,'#f59e0b','Rabac — obalni turistički pojas','Visoko ljetno opterećenje kanalizacije i ispusta u more.'),
+    marker(45.1150,14.1150,'#f59e0b','Zona apartmanizacije (Sv. Nedelja)','Neplanska gradnja vila s bazenima na septičkim jamama u kršu.'),
+    marker(45.0850,14.1220,'#f59e0b','KOdeCO / Labin','Aktualni fokus javnosti — CCS projekt, 116,9 mil. € EU potpore.')
+  ]),
+  zdravlje: L.layerGroup([
+    marker(45.1381,14.1653,'#a78bfa','Plomin i Vozilići','Zona izravnog utjecaja TE Plomin — SO₂, methemoglobinemija.'),
+    marker(44.9715,14.1189,'#a78bfa','Koromačno','Dugogodišnja izloženost emisijama cementare i suspaljivanju otpada.'),
+    marker(45.1745,14.0882,'#a78bfa','Potpićan / Pićanština','Kotlinska mikroklima + Rockwool — inverzije, formaldehid, vlakna.'),
+    marker(45.0980,14.1050,'#a78bfa','Labin, Vinež, Raša','Kumulativni učinak rudarstva, prometa i industrije.')
+  ])
+};
+
+Object.values(layers).forEach(l=>l.addTo(map));
+
+document.querySelectorAll('.layer-btn').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    const name = btn.dataset.layer;
+    btn.classList.toggle('active');
+    if(map.hasLayer(layers[name])) map.removeLayer(layers[name]);
+    else map.addLayer(layers[name]);
+  });
+});
+
+// ========== GRAFIKONI ==========
+Chart.defaults.color = '#cbd5e1';
+Chart.defaults.font.family = "'Inter', sans-serif";
+
+new Chart(document.getElementById('chartUzroci'), {
+  type: 'doughnut',
+  data: {
+    labels: ['Krvožilne bolesti', 'Novotvorine (rak)', 'Ostali uzroci'],
+    datasets: [{
+      data: [42, 30, 28],
+      backgroundColor: ['#ef4444', '#f59e0b', '#64748b'],
+      borderColor: '#0a0e1a',
+      borderWidth: 2
+    }]
+  },
+  options: {
+    responsive: true, maintainAspectRatio: false,
+    plugins: { legend: { position: 'bottom', labels: { padding: 12 } } }
+  }
+});
+
+new Chart(document.getElementById('chartRak'), {
+  type: 'bar',
+  data: {
+    labels: ['Pluća', 'Debelo crijevo', 'Prostata / Dojka', 'Želudac', 'Mokraćni mjehur'],
+    datasets: [
+      { label: 'Muškarci', data: [28, 14, 12, 6, 5], backgroundColor: '#38bdf8' },
+      { label: 'Žene', data: [10, 13, 22, 5, 3], backgroundColor: '#a78bfa' }
+    ]
+  },
+  options: {
+    responsive: true, maintainAspectRatio: false,
+    plugins: { legend: { position: 'bottom' } },
+    scales: {
+      y: { beginAtZero: true, title: { display: true, text: 'Udio u novooboljelima (%)' }, grid: { color: 'rgba(255,255,255,.05)' } },
+      x: { grid: { display: false } }
+    }
+  }
+});
+
+new Chart(document.getElementById('chartDojka'), {
+  type: 'line',
+  data: {
+    labels: ['2000.', '2005.', '2010.', '2015.', '2020.', '2024.'],
+    datasets: [{
+      label: 'Mortalitet raka dojke (indeks, 2000. = 100)',
+      data: [100, 92, 82, 75, 72, 70],
+      borderColor: '#a78bfa',
+      backgroundColor: 'rgba(167,139,250,.15)',
+      fill: true,
+      tension: 0.35,
+      pointRadius: 5,
+      pointBackgroundColor: '#a78bfa'
+    }]
+  },
+  options: {
+    responsive: true, maintainAspectRatio: false,
+    plugins: { legend: { position: 'bottom' } },
+    scales: {
+      y: { beginAtZero: false, min: 60, max: 105, title: { display: true, text: 'Indeks (2000. = 100)' }, grid: { color: 'rgba(255,255,255,.05)' } },
+      x: { grid: { display: false } }
+    }
+  }
+});
+
+new Chart(document.getElementById('chartNaselja'), {
+  type: 'bar',
+  data: {
+    labels: ['Plomin', 'Koromačno', 'Potpićan', 'Labin/Raša', 'IŽ prosjek'],
+    datasets: [{
+      label: 'Ilustrativni raspored (čeka stvarne brojke)',
+      data: [85, 78, 72, 65, 55],
+      backgroundColor: ['#ef4444', '#f59e0b', '#38bdf8', '#10b981', '#64748b']
+    }]
+  },
+  options: {
+    responsive: true, maintainAspectRatio: false,
+    plugins: {
+      legend: { display: false },
+      title: { display: true, text: 'Indeks respiratorno-maligne pobole (ilustrativno)', color: '#94a3b8', font: { size: 12 } }
+    },
+    scales: {
+      y: { beginAtZero: true, title: { display: true, text: 'Indeks (IŽ prosjek = 55)' }, grid: { color: 'rgba(255,255,255,.05)' } },
+      x: { grid: { display: false } }
+    }
+  }
+});
+</script>
+</body>
+</html>

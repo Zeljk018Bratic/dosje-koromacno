@@ -1,0 +1,1152 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Labinština ispod površine · In Memoriam prim. dr. sc. Lucijan Mohorović (1935.–2023.)</title>
+<meta name="description" content="Dokumentarni pregled višedesetljetnih industrijskih emisija, krškog podzemlja, neplanske urbanizacije i javnozdravstvenih pokazatelja Labinštine — od TE Plomin i cementare Holcim do Rockwoola i KOdeCO projekta.">
+<meta name="keywords" content="Lucijan Mohorović, Labinština, TE Plomin, Holcim Koromačno, Rockwool Potpićan, KOdeCO, methemoglobin, SO2, javno zdravstvo, Istra">
+<meta name="author" content="Željko Bratić">
+<meta property="og:title" content="Labinština ispod površine · In Memoriam prim. dr. sc. Lucijan Mohorović">
+<meta property="og:description" content="Dokumentarni pregled industrijskih emisija, krškog podzemlja i javnozdravstvenih pokazatelja Labinštine.">
+<meta property="og:image" content="arhiva_materijala/Dr.Lucijan_Mohorovic.jpg">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="hr_HR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5.0.0/index.min.css"/>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+<style>
+:root{
+  --bg:#0a0d14;--bg2:#0f131c;--card:#151a26;--card2:#1a2130;--border:#252d40;
+  --text:#e6edf3;--muted:#8b949e;--accent:#58a6ff;--red:#f85149;
+  --amber:#f0883e;--green:#3fb950;--purple:#bc8cff;--cyan:#39d2c0;--pink:#f778ba;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--text);line-height:1.7;overflow-x:hidden}
+img{max-width:100%;display:block}
+
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:3rem 1.5rem;position:relative;background:radial-gradient(ellipse at top,#151a26 0%,var(--bg) 70%)}
+.portrait-frame{width:200px;height:200px;border-radius:50%;border:2px solid var(--border);padding:5px;margin-bottom:2rem;background:var(--card);overflow:hidden;box-shadow:0 0 60px rgba(188,140,255,.15)}
+.portrait-frame img{width:100%;height:100%;border-radius:50%;object-fit:cover}
+.hero h1{font-size:clamp(2.2rem,5.5vw,4.2rem);max-width:1000px;line-height:1.1;font-weight:800;margin-bottom:1.2rem;color:#fff;letter-spacing:-.02em}
+.hero .subtitle{font-size:clamp(1rem,2vw,1.2rem);color:var(--muted);max-width:780px;margin-bottom:1.5rem}
+.hero .years{font-size:1.05rem;color:var(--accent);font-weight:600;letter-spacing:.12em;margin-bottom:1.8rem}
+.hero .quote-hero{max-width:720px;font-size:1rem;color:#c9d1d9;font-style:italic;border-left:3px solid var(--amber);padding:.9rem 1.2rem;margin:0 auto 1.8rem;text-align:left;background:rgba(240,136,62,.04);border-radius:0 6px 6px 0}
+.hero .quote-hero footer{margin-top:.5rem;font-style:normal;color:var(--amber);font-size:.82rem;font-weight:600}
+
+.dedication{text-align:center;max-width:700px;margin:0 auto;padding:1.8rem 1rem;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.dedication-label{font-size:.72rem;text-transform:uppercase;letter-spacing:.15em;color:var(--muted);margin-bottom:.8rem;font-weight:600}
+.dedication-primary{font-size:1.05rem;color:var(--text);margin-bottom:.6rem;font-weight:500}
+.dedication-names{font-size:.9rem;color:var(--muted);margin-bottom:.4rem}
+.dedication-date{font-size:.82rem;color:var(--muted);font-style:italic;margin-top:.8rem}
+
+.children-section{max-width:900px;margin:3rem auto;text-align:center;padding:0 1rem}
+.children-section img{width:100%;max-height:500px;object-fit:cover;border-radius:10px;margin-bottom:1rem;border:1px solid var(--border)}
+.children-section .children-text{font-size:1.1rem;color:var(--text);font-style:italic;margin-top:1rem}
+
+.protest-photo{max-width:900px;margin:2.5rem auto;padding:0 1rem}
+.protest-photo img{width:100%;max-height:520px;object-fit:cover;border-radius:10px;border:1px solid var(--border);box-shadow:0 10px 40px rgba(0,0,0,.4)}
+.protest-photo .caption{font-size:.85rem;color:var(--muted);margin-top:.8rem;text-align:center;font-style:italic}
+
+.scroll-hint{position:absolute;bottom:2rem;left:50%;transform:translateX(-50%);color:var(--muted);font-size:.8rem}
+
+nav.toc{position:sticky;top:0;z-index:100;background:rgba(10,13,20,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.65rem .8rem;display:flex;gap:.3rem;flex-wrap:wrap;justify-content:center}
+nav.toc a{color:var(--muted);text-decoration:none;font-size:.74rem;padding:.35rem .6rem;border-radius:5px;transition:color .2s;white-space:nowrap;font-weight:500}
+nav.toc a:hover{color:var(--accent)}
+
+.container{max-width:1240px;margin:0 auto;padding:4rem 1.5rem}
+section{margin-bottom:5rem;scroll-margin-top:70px}
+h2{font-size:clamp(1.7rem,3.5vw,2.4rem);margin-bottom:1.2rem;font-weight:800;border-left:3px solid var(--accent);padding-left:1rem;letter-spacing:-.01em}
+h3{font-size:1.25rem;margin:2rem 0 1rem;color:var(--accent);font-weight:700}
+p{margin-bottom:1.1rem;color:#c9d1d9}
+.lead{font-size:1.1rem;color:var(--text);font-weight:400}
+
+.card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:1.4rem;margin-bottom:1.1rem}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem;margin-top:1.5rem}
+.stat{font-size:2.2rem;font-weight:800;color:var(--accent);margin:.4rem 0;letter-spacing:-.02em}
+.stat-label{font-size:.72rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);font-weight:600}
+
+.quote{background:var(--card);border-left:3px solid var(--amber);padding:1.3rem 1.6rem;border-radius:0 8px 8px 0;margin:2rem 0;font-style:italic;font-size:1rem;color:var(--text)}
+.quote footer{margin-top:.8rem;font-style:normal;color:var(--amber);font-weight:600;font-size:.85rem}
+
+.map-wrap{background:var(--card);border:1px solid var(--border);border-radius:10px;overflow:hidden;margin-top:1.5rem}
+.map-controls{display:flex;flex-wrap:wrap;gap:.4rem;padding:.9rem;background:var(--bg2);border-bottom:1px solid var(--border)}
+.layer-btn{background:var(--card2);color:var(--text);border:1px solid var(--border);padding:.45rem .8rem;border-radius:5px;cursor:pointer;font-size:.8rem;font-weight:600;display:flex;align-items:center;gap:.4rem;transition:all .2s}
+.layer-btn.active{border-color:var(--accent);color:var(--accent)}
+.dot{width:9px;height:9px;border-radius:50%;display:inline-block}
+#map{height:540px;width:100%;background:var(--bg)}
+
+.svg-box{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:1.5rem;margin-top:1.5rem}
+.svg-box svg{width:100%;height:auto;display:block}
+
+table{width:100%;border-collapse:collapse;margin:1.5rem 0;background:var(--card);border-radius:10px;overflow:hidden}
+th,td{padding:.8rem 1rem;text-align:left;border-bottom:1px solid var(--border);font-size:.88rem}
+th{background:var(--bg2);color:var(--accent);font-weight:700;text-transform:uppercase;font-size:.7rem;letter-spacing:.08em}
+tr:last-child td{border-bottom:none}
+
+.timeline{position:relative;padding-left:2rem;margin:2rem 0}
+.timeline::before{content:"";position:absolute;left:8px;top:0;bottom:0;width:2px;background:var(--border)}
+.timeline-item{position:relative;margin-bottom:1.8rem;padding-left:1.5rem}
+.timeline-item::before{content:"";position:absolute;left:-1.6rem;top:6px;width:12px;height:12px;border-radius:50%;background:var(--accent);border:3px solid var(--bg)}
+.timeline-item.year{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:.08em}
+.timeline-item h4{margin:.25rem 0;font-size:1rem}
+.timeline-item p{color:var(--muted);font-size:.9rem;margin:0}
+
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.3rem;margin-top:2rem}
+.gallery-item{background:var(--card);border:1px solid var(--border);border-radius:10px;overflow:hidden}
+.gallery-item img{width:100%;height:230px;object-fit:cover;display:block;background:var(--bg2)}
+.gallery-item .caption{padding:.9rem 1.1rem}
+.gallery-item .caption h4{font-size:.95rem;margin-bottom:.3rem;color:var(--accent)}
+.gallery-item .caption p{font-size:.82rem;color:var(--muted);margin:0}
+
+.charts-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:1.3rem;margin-top:2rem}
+.chart-card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:1.4rem}
+.chart-card h4{font-size:1rem;margin-bottom:.5rem;color:var(--accent)}
+.chart-card .chart-note{font-size:.8rem;color:var(--muted);margin-top:.7rem;font-style:italic}
+.chart-wrap{position:relative;height:270px}
+
+.evidence-level{display:inline-block;padding:.18rem .5rem;border-radius:3px;font-size:.68rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-right:.3rem}
+.evl-dok{background:rgba(63,185,80,.15);color:var(--green);border:1px solid var(--green)}
+.evl-prost{background:rgba(88,166,255,.15);color:var(--accent);border:1px solid var(--accent)}
+.evl-meh{background:rgba(240,136,62,.15);color:var(--amber);border:1px solid var(--amber)}
+.evl-uzr{background:rgba(188,140,255,.15);color:var(--purple);border:1px solid var(--purple)}
+
+.muni-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:1.1rem;margin-top:1.5rem}
+.muni-card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:1.4rem;border-top:3px solid var(--accent)}
+.muni-card h4{color:var(--accent);font-size:1.1rem;margin-bottom:.5rem}
+.muni-card .muni-sub{font-size:.75rem;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin-bottom:.7rem}
+.muni-card ul{list-style:none;padding:0}
+.muni-card li{font-size:.85rem;color:#c9d1d9;padding:.3rem 0;border-bottom:1px solid rgba(255,255,255,.04);display:flex;justify-content:space-between;gap:.5rem}
+.muni-card li:last-child{border-bottom:none}
+.muni-card li strong{color:var(--text)}
+
+.newspaper-frame{background:#f5f1e8;color:#1a1a1a;padding:1.5rem;border-radius:6px;margin:1.5rem 0;font-family:'Georgia',serif}
+.newspaper-frame h4{font-size:.85rem;color:#666;text-transform:uppercase;letter-spacing:.1em;margin-bottom:.7rem}
+.newspaper-frame .article-title{font-size:1.3rem;font-weight:700;margin-bottom:.7rem;line-height:1.2}
+.newspaper-frame .article-meta{font-size:.75rem;color:#888;margin-bottom:.9rem;font-style:italic}
+.newspaper-frame .article-text{font-size:.9rem;line-height:1.6;color:#333}
+
+.source-link{display:inline-flex;align-items:center;gap:.4rem;color:var(--accent);text-decoration:none;font-size:.82rem;font-weight:600;margin-top:.8rem;padding:.35rem .7rem;background:rgba(88,166,255,.08);border-radius:5px}
+
+.era-section{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:1.5rem;margin-bottom:1.2rem;border-left:4px solid var(--accent)}
+.era-section .era-years{font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:.4rem}
+.era-section h4{font-size:1.05rem;margin-bottom:.5rem;color:var(--text)}
+.era-section p{font-size:.88rem;color:var(--muted);margin:0}
+.era-section .era-events{margin-top:.8rem;padding-left:1.2rem;color:#c9d1d9;font-size:.88rem}
+.era-section .era-events li{margin-bottom:.3rem}
+
+.biblio-filter{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:1.2rem}
+.biblio-filter button{background:var(--card2);color:var(--muted);border:1px solid var(--border);padding:.4rem .8rem;border-radius:5px;cursor:pointer;font-size:.78rem;font-weight:600;transition:all .2s}
+.biblio-filter button.active{border-color:var(--accent);color:var(--accent);background:rgba(88,166,255,.1)}
+.biblio-table{width:100%;border-collapse:collapse;font-size:.82rem}
+.biblio-table th,.biblio-table td{padding:.6rem .8rem;text-align:left;border-bottom:1px solid var(--border)}
+.biblio-table th{background:var(--bg2);color:var(--accent);font-weight:700;text-transform:uppercase;font-size:.7rem;letter-spacing:.06em;position:sticky;top:0}
+.biblio-table tr:hover td{background:rgba(88,166,255,.03)}
+.biblio-table .phase-tag{display:inline-block;padding:.15rem .4rem;border-radius:3px;font-size:.65rem;font-weight:700;letter-spacing:.04em}
+.phase-1{background:rgba(63,185,80,.15);color:var(--green)}
+.phase-2{background:rgba(88,166,255,.15);color:var(--accent)}
+.phase-3{background:rgba(188,140,255,.15);color:var(--purple)}
+
+footer.page-footer{border-top:1px solid var(--border);padding:2.5rem 1.5rem;text-align:center;color:var(--muted);font-size:.85rem;margin-top:4rem;background:var(--bg2)}
+footer.page-footer a{color:var(--accent);text-decoration:none}
+
+.leaflet-popup-content-wrapper,.leaflet-popup-tip{background:var(--card);color:var(--text);border:1px solid var(--border)}
+.leaflet-popup-content{margin:11px 13px;font-family:'Inter',sans-serif;font-size:.85rem;line-height:1.5}
+
+@media(max-width:768px){
+  .hero{min-height:85vh;padding:2.5rem 1rem}
+  .container{padding:2.5rem 1rem}
+  #map{height:400px}
+  nav.toc{gap:.2rem}
+  nav.toc a{font-size:.65rem;padding:.3rem .5rem}
+  .charts-grid{grid-template-columns:1fr}
+  .portrait-frame{width:150px;height:150px}
+  .biblio-table{font-size:.72rem}
+  .biblio-table th,.biblio-table td{padding:.4rem .5rem}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="portrait-frame">
+    <img src="arhiva_materijala/Dr.Lucijan_Mohorovic.jpg" alt="prim. dr. sc. Lucijan Mohorović" onerror="this.style.background='var(--card2)'">
+  </div>
+  <h1>Labinština ispod površine</h1>
+  <p class="subtitle">Dokumentarni pregled višedesetljetnih industrijskih emisija, krškog podzemlja, neplanske urbanizacije i javnozdravstvenih pokazatelja — od TE Plomin i cementare Holcim do Rockwoola i KOdeCO projekta.</p>
+  <p class="years">IN MEMORIAM · PRIM. DR. SC. LUCIJAN MOHOROVIĆ · 1935.–2023.</p>
+  <div class="quote-hero">
+    „Utjecaj produkata sagorijevanja ugljena na tijek i ishod trudnoće u mikroregionalnim uvjetima."
+    <footer>— Doktorska disertacija, Medicinski fakultet Sveučilišta u Rijeci, 1991.</footer>
+  </div>
+
+  <div class="scroll-hint">↓</div>
+</header>
+
+<section class="children-section">
+  <img src="arhiva_materijala/djeca_koromacno.jpg" alt="Djeca Koromačna" onerror="this.style.display='none'">
+  <p class="children-text">Djeca su naša budućnost.</p>
+</section>
+
+<section class="protest-photo">
+  <img src="arhiva_materijala/labinska republika.jpg" alt="Labinska Republika II" onerror="this.style.display='none'">
+  <p class="caption">„Labinska Republika II" — građani Labinštine s transparentom ispred cementare Holcim u Koromačnu, 2026.</p>
+</section>
+
+<section class="protest-photo">
+  <img src="arhiva_materijala/ulica.jpg" alt="Noćna blokada" onerror="this.style.display='none'">
+  <p class="caption">Noćna blokada ispred cementare Holcim — građani zaustavljaju kamione, 2026.</p>
+</section>
+
+<section class="protest-photo">
+  <img src="arhiva_materijala/za nasu djecu.jpg" alt="Lanac ljudi na plaži Koromačno" onerror="this.style.display='none'">
+  <p class="caption">„Za našu djecu. Za naš zrak. Za naše more. Za našu Istru. Za njihovu budućnost." — Koromačno, 4. 10. 2026.</p>
+</section>
+
+<nav class="toc">
+  <a href="#kontinuitet">Kontinuitet</a>
+  <a href="#biografija">Biografija</a>
+  <a href="#znanstveni-rad">Znanstveni rad</a>
+  <a href="#alzheimer">Alzheimer veza</a>
+  <a href="#presjek">Presjek vremena</a>
+  <a href="#bibliografija">Bibliografija (51)</a>
+  <a href="#sluzbeni-podaci">HZJZ 2023.</a>
+  <a href="#grafikoni">Grafikoni</a>
+  <a href="#karta">Karta</a>
+  <a href="#podzemlje">Podzemlje</a>
+  <a href="#naselja">Naselja</a>
+  <a href="#dokazni-okvir">Dokazni okvir</a>
+  <a href="#fotografije">Fotografije</a>
+  <a href="#novinski-clanak">Glas Istre 2013.</a>
+  <a href="#uzorkovanje">Uzorkovanje</a>
+  <a href="#kodeco">KOdeCO</a>
+  <a href="#izvori">Izvori</a>
+</nav>
+
+<main class="container">
+
+<section id="kontinuitet">
+  <h2>Kontinuitet upozorenja — od Plomina do Koromačna</h2>
+  <p class="lead">Još 2013. godine prim. dr. sc. Lucijan Mohorović u službenom glasilu Glas Istre upozorio je na potrebu obavezne procjene utjecaja na zdravlje za TE Plomin 3, na problem radioaktivnog deponija s više od milijun tona pepela čija je koncentracija radioaktivnosti četiri puta veća od nesagorjelog ugljena, te predložio osnivanje Agencije za zdrav okoliš Istarske županije — institucije koja do danas nije osnovana.</p>
+  <p>Trinaest godina kasnije, na istom području, građani Labinštine i dalje stoje ispred dimnjaka — ovaj put ispred cementare Holcim u Koromačnu, protiv dovoza i spaljivanja otpada te projekta KOdeCO.</p>
+  <p>Među onima koji su tih dana bili na terenu bila je i njegova kći, labinska stomatologinja Laura Mohorović Uhač — liječnica, kao i njezin otac, koja je naslijedila njegov glas. 8. prosinca 2026., tijekom blokade ispred tvornice, privedena je zajedno s drugim građanima. Intervencijom specijalne policije uklonjeni su s kolnika kako bi se oslobodio prolaz kamionima. Laura je puštena istog dana, no protiv nje je najavljena prekršajna kazna u iznosu od približno 4.000 EUR.</p>
+  <p><strong>Borba nije počela jučer.</strong> Ona se samo nastavila — istim glasom, na istom terenu, s istim zahtjevom: pravo na zdravlje i pravo da se ne žrtvuje budućnost djece zbog tuđeg profita.</p>
+</section>
+
+<section id="biografija">
+  <h2>Biografija</h2>
+  <p class="lead">Prim. dr. sc. Lucijan Mohorović (1935.–2023.) bio je liječnik, znanstvenik i građanski aktivist koji je više od tri desetljeća dokumentirao utjecaj industrijskog onečišćenja na zdravlje stanovništva Labinštine. Njegov opus — od magistarskog rada 1983. do posljednjih radova o Alzheimerovoj bolesti 2017. — čini jedini kontinuirani epidemiološki trag ovog područja.</p>
+
+  <div class="timeline">
+    <div class="timeline-item"><div class="year">22. 07. 1935.</div><h4>Rođenje u Vinežu (Labin)</h4><p>Osnovna škola Raša i Labin, gimnazija Pazin.</p></div>
+    <div class="timeline-item"><div class="year">1959.</div><h4>Delegat na Kongresu SSJ u Sarajevu</h4><p>Član Plenuma Centralnog odbora Saveza studenata Jugoslavije.</p></div>
+    <div class="timeline-item"><div class="year">1961.</div><h4>Medicinski fakultet Rijeka</h4><p>Nakon jednogodišnjeg vojnog roka u Beogradu (Sanitetsko-oficirska škola pri VMA) i Sarajevu.</p></div>
+    <div class="timeline-item"><div class="year">1963.–1968.</div><h4>Šef stacionara i rodilišta u Raši</h4><p>Cijeli radni vijek proveo u rodnoj Labinštini.</p></div>
+    <div class="timeline-item"><div class="year">1968.–1972.</div><h4>Specijalizacija ginekologije i porodništva</h4><p>Opća bolnica Pula i Medicinski fakultet Rijeka.</p></div>
+    <div class="timeline-item"><div class="year">1972.–1991.</div><h4>Šef Službe za zdravstvenu zaštitu žena DZ Labin</h4><p>Vanbolničko rodilište u Vinežu.</p></div>
+    <div class="timeline-item"><div class="year">1978.–1980.</div><h4>Šef hrvatskog zdravstvenog tima u Misurati, Libija</h4><p>Međunarodna suradnja Hrvatske sa zemljama u razvoju.</p></div>
+    <div class="timeline-item"><div class="year">1982.–1983.</div><h4>Predsjednik Općine Labin</h4><p>Također predsjednik Republičke komisije za utvrđivanje uvjeta gradnje TE Plomin 2.</p></div>
+    <div class="timeline-item"><div class="year">1983.</div><h4>Magistarski rad</h4><p>Socijalno-ekonomski utjecaji na priraštaj pučanstva Labinšćine 1869.–1910.</p></div>
+    <div class="timeline-item"><div class="year">1984.</div><h4>Predsjednik Katedre Labinske republike pri Čakavskom saboru</h4><p>Član Predsjedništva Čakavskog sabora.</p></div>
+    <div class="timeline-item"><div class="year">1987.</div><h4>Najviši stručni naziv — primarijus</h4><p>Priznanje za cjelokupni klinički rad.</p></div>
+    <div class="timeline-item"><div class="year">1991.</div><h4>Doktorska disertacija</h4><p>Utjecaj produkata sagorijevanja ugljena na tijek i ishod trudnoće u mikroregionalnim uvjetima.</p></div>
+    <div class="timeline-item"><div class="year">1994.</div><h4>Osnivanje Građanske inicijative Labina i Istre</h4><p>24 godine kontinuiranog djelovanja.</p></div>
+    <div class="timeline-item"><div class="year">1995.</div><h4>Knjiga: Putokaz istarske povijesne zbiljnosti</h4><p>Povijest zdravstva Labinštine, rudarske ambulante, rodilišta Raša i Vinež.</p></div>
+    <div class="timeline-item"><div class="year">2003.</div><h4>Environmental Health Perspectives</h4><p>The level of maternal methemoglobin during pregnancy in air-polluted environment.</p></div>
+    <div class="timeline-item"><div class="year">2004.</div><h4>Early Human Development</h4><p>First two months of pregnancy — critical time for preterm delivery.</p></div>
+    <div class="timeline-item"><div class="year">2005.</div><h4>Zahvalnica HDZE</h4><p>Hrvatsko društvo za zdravstvenu ekologiju — promicanje zdravstvene ekologije.</p></div>
+    <div class="timeline-item"><div class="year">2007.</div><h4>Medical Hypotheses</h4><p>The role of methemoglobinemia in early and late complicated pregnancy.</p></div>
+    <div class="timeline-item"><div class="year">2008.</div><h4>Prva nagrada — Frankfurt</h4><p>XXIV. internacionalni kongres „The Fetus as a Patient" — najbolja oralna prezentacija.</p></div>
+    <div class="timeline-item"><div class="year">2008.</div><h4>Znanstveni suradnik — Medicinski fakultet Rijeka</h4><p>Katedra za zdravstvenu ekologiju. Inicijator osnivanja Agencije za zdrav okoliš IŽ.</p></div>
+    <div class="timeline-item"><div class="year">2009.</div><h4>Nominacija — Rhoda and Bernard Sarnat Prize</h4><p>Institute of Medicine, US National Academies — doprinos istraživanjima mentalnog zdravlja.</p></div>
+    <div class="timeline-item"><div class="year">2010.</div><h4>IJERPH — PMC3037049</h4><p>Pregnancy Loss and Maternal Methemoglobin Levels.</p></div>
+    <div class="timeline-item"><div class="year">2011.</div><h4>BMC Pediatrics — koautorica A. Lavezzi (Milano)</h4><p>Brain iron accumulation in unexplained fetal and infant death victims.</p></div>
+    <div class="timeline-item"><div class="year">2012.</div><h4>Nagrada Ladislav Rakovac — HLZ</h4><p>Prestižna nagrada za razvoj zdravstva, medicinske misli i znanosti.</p></div>
+    <div class="timeline-item"><div class="year">2013.</div><h4>AAIC Boston · Alzheimer's & Dementia</h4><p>Methemoglobin Catabolism and Alzheimer Disease.</p></div>
+    <div class="timeline-item"><div class="year">2014.</div><h4>Knjiga: Socijalna komponenta zdravstvene zaštite Labina</h4><p>Zbirni prikazi morbiditeta i perinatalnog mortaliteta (ZiGO, Rijeka).</p></div>
+    <div class="timeline-item"><div class="year">2015.</div><h4>J Environ Anal Chem</h4><p>Ferric Iron Brain Deposition as the Causes of Chronic Neurodegenerative Diseases.</p></div>
+    <div class="timeline-item"><div class="year">2017.</div><h4>Posljednji radovi — krvno-moždana barijera</h4><p>Methemoglobinemia as biomarker of brain capillary oxidative damage.</p></div>
+    <div class="timeline-item"><div class="year">2018.</div><h4>Knjiga: Građanska inicijativa Labina i Istre</h4><p>24 godine djelovanja, otvorena pisma, tribine o TE Plomin, Holcimu, Rockwoolu.</p></div>
+    <div class="timeline-item"><div class="year">2020.</div><h4>Nagrada Grada Labina za životno djelo</h4><p>Priznanje za cjelokupni znanstveni i građanski opus.</p></div>
+    <div class="timeline-item"><div class="year">2023.</div><h4>Odlazak</h4><p>Glas Istre i LC Labin.com bilježe kraj jedne ere labinštinskog javnog zdravstva.</p></div>
+  </div>
+</section>
+
+<section id="znanstveni-rad">
+  <h2>Znanstveni nalazi</h2>
+  <p>Glavni fokus Mohorovićevih međunarodno recenziranih radova bio je rad TE Plomin 1, koja je koristila domaći raški ugljen s visokim udjelom sumpora do <strong>9–14%</strong> i radioaktivnih elemenata. Istraživanjem su obuhvaćene trudnice s područja Labinštine u razdoblju mirovanja/remonta TE Plomin 1 (travanj–srpanj 1989.) te u razdoblju punog pogona/izloženosti (prosinac 1989.–ožujak 1990.).</p>
+
+  <div class="card-grid">
+    <div class="card">
+      <div class="stat-label">Methemoglobin kod trudnica</div>
+      <div class="stat">&gt; 1,5 g/L</div>
+      <p style="font-size:.85rem;color:var(--muted);margin:0">Statistički značajan porast tijekom rada TE Plomin 1 (r=0,72, p&lt;0,01) u korelaciji sa SO₂. <span class="evidence-level evl-dok">DOKUMENTIRANO</span></p>
+    </div>
+    <div class="card">
+      <div class="stat-label">Udio sumpora u raškom ugljenu</div>
+      <div class="stat">9–14%</div>
+      <p style="font-size:.85rem;color:var(--muted);margin:0">Domaći raški ugljen — izvor SO₂, NOₓ, teških metala i PAH-ova. <span class="evidence-level evl-dok">DOKUMENTIRANO</span></p>
+    </div>
+    <div class="card">
+      <div class="stat-label">Mehanizam oštećenja</div>
+      <div class="stat">Fe²⁺ → Fe³⁺</div>
+      <p style="font-size:.85rem;color:var(--muted);margin:0">Oksidacija željeza u hemoglobinu blokira prijenos kisika fetusu → oksidativni stres, oštećenje kapilara posteljice. <span class="evidence-level evl-meh">MEHANIZAM</span></p>
+    </div>
+    <div class="card">
+      <div class="stat-label">Perinatalni mortalitet Labinština</div>
+      <div class="stat" style="color:var(--red)">35,51‰</div>
+      <p style="font-size:.85rem;color:var(--muted);margin:0">Hrvatska 11,6‰ — <strong>3× više</strong> od državnog prosjeka (1987.–1989., N=704). <span class="evidence-level evl-dok">DOKUMENTIRANO</span></p>
+    </div>
+    <div class="card">
+      <div class="stat-label">Stopa umiranja od raka — Labin</div>
+      <div class="stat" style="color:var(--red)">100 → 275</div>
+      <p style="font-size:.85rem;color:var(--muted);margin:0">indeks 1962.=100 (1962.→1981.). RH: 100→179. Labin <strong>+53,6% iznad</strong> RH prosjeka. <span class="evidence-level evl-dok">DOKUMENTIRANO</span></p>
+    </div>
+    <div class="card">
+      <div class="stat-label">Radioaktivnost deponija</div>
+      <div class="stat" style="color:var(--amber)">4×</div>
+      <p style="font-size:.85rem;color:var(--muted);margin:0">Koncentracija radioaktivnosti u pepelu TE Plomin 4× veća od nesagorjelog ugljena. &gt;1 milijun tona. <span class="evidence-level evl-dok">DOKUMENTIRANO</span></p>
+    </div>
+  </div>
+
+  <h3>Retrospektivna studija — 18 godina praćenja (1990.–2008.)</h3>
+  <p>Usporedba izložene skupine (majke s povišenim methemoglobinom &gt;1,5 g/L, N=122) i kontrolne skupine (N=138) pokazala je statistički značajne razlike kod djece u dobi od 18 godina:</p>
+  <table>
+    <thead><tr><th>Pokazatelj</th><th>p-vrijednost</th><th>Značaj</th></tr></thead>
+    <tbody>
+      <tr><td>Neonatalna žutica</td><td>p = 0,034</td><td><span class="evidence-level evl-dok">ZNAČAJNO</span></td></tr>
+      <tr><td>Šum na srcu (kasnije)</td><td>p = 0,011</td><td><span class="evidence-level evl-dok">ZNAČAJNO</span></td></tr>
+      <tr><td>Dislalija i poteškoće u učenju</td><td>p = 0,002</td><td><span class="evidence-level evl-dok">VISOKO ZNAČAJNO</span></td></tr>
+    </tbody>
+  </table>
+
+  <h3>Ključni međunarodni radovi</h3>
+  <table>
+    <thead><tr><th>Godina</th><th>Naslov</th><th>Časopis / DOI</th></tr></thead>
+    <tbody>
+      <tr><td>2003.</td><td>The level of maternal methemoglobin during pregnancy in air-polluted environment</td><td>Environmental Health Perspectives, Vol. 111(16)</td></tr>
+      <tr><td>2004.</td><td>First two months of pregnancy — critical time for preterm delivery and low birthweight</td><td>Early Human Development 80:115–143</td></tr>
+      <tr><td>2007.</td><td>The role of methemoglobinemia in early and late complicated pregnancy</td><td>Medical Hypotheses, DOI: 10.1016/j.mehy.2006.09.053</td></tr>
+      <tr><td>2008.</td><td>Are neonatal jaundice, heart murmur, dyslalia and learning/memory impairments consequences of mother exposure to environmental oxidants?</td><td>XXIV. International Congress „The Fetus as a Patient", Frankfurt</td></tr>
+      <tr><td>2010.</td><td>Pregnancy Loss and Maternal Methemoglobin Levels</td><td>IJERPH Vol. 7(12):4203–4212 · <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3037049/" target="_blank" rel="noopener" style="color:var(--accent)">PMC3037049</a></td></tr>
+      <tr><td>2011.</td><td>Brain iron accumulation in unexplained fetal and infant death victims with smoker mothers</td><td>BMC Pediatrics 11:62 (koautorica A. Lavezzi)</td></tr>
+      <tr><td>2013.</td><td>Methemoglobin Catabolism and Alzheimer Disease</td><td>AAIC, Boston · Alzheimer's & Dementia Vol. 9(4) Suppl. P861</td></tr>
+      <tr><td>2015.</td><td>Ferric Iron Brain Deposition as the Causes of Chronic Neurodegenerative Diseases</td><td>J Environ Anal Chem Vol. 2(6)</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section id="alzheimer">
+  <h2>Alzheimer veza: od SO₂ do neurodegeneracije</h2>
+  <p class="lead">Od 2011. do 2017. Mohorović je — u suradnji s prof. Annom M. Lavezzi (Sveučilište Milano) i međunarodnim timom — dokumentirao vezu između majčine izloženosti oksidansima iz okoliša, methemoglobinemije i nakupljanja ferri-željeza u mozgu fetusa, s posljedicama koje se manifestiraju desetljećima kasnije.</p>
+
+  <div class="card" style="border-left:3px solid var(--purple)">
+    <h3 style="margin-top:0;color:var(--purple)">Lanac uzročnosti</h3>
+    <ol style="padding-left:1.5rem;color:#c9d1d9;line-height:2">
+      <li><strong>Inhalacija oksidansa</strong> (SO₂, NOₓ) iz sagorijevanja ugljena</li>
+      <li><strong>Oksidacija hemoglobina</strong>: Fe²⁺ → Fe³⁺ → methemoglobin (nepovratno za O₂ transport)</li>
+      <li><strong>Oksidativni stres na razini posteljice</strong> → oštećenje kapilara, hemoliza eritrocita</li>
+      <li><strong>Oslobađanje hema</strong> → aktivacija heme oksigenaze → slobodno Fe³⁺ (toksično, paramagnetsko)</li>
+      <li><strong>Nakupljanje ferri-željeza u mozgu fetusa</strong> → oštećenje krvno-moždane barijere</li>
+      <li><strong>Dugoročne posljedice</strong>: neurodegenerativne bolesti, uključujući Alzheimerovu bolest</li>
+    </ol>
+  </div>
+
+  <div class="card-grid">
+    <div class="card">
+      <div class="stat-label">Fetalna smrt + pušenje majke</div>
+      <div class="stat" style="color:var(--purple)">2011.</div>
+      <p style="font-size:.85rem;color:var(--muted);margin:0">Lavezzi, Mohorovic et al. — Brain iron accumulation in unexplained fetal and infant death victims. BMC Pediatrics 11:62. <span class="evidence-level evl-dok">DOKUMENTIRANO</span></p>
+    </div>
+    <div class="card">
+      <div class="stat-label">AAIC Boston — Alzheimer</div>
+      <div class="stat" style="color:var(--purple)">2013.</div>
+      <p style="font-size:.85rem;color:var(--muted);margin:0">Methemoglobin Catabolism and Alzheimer Disease. Alzheimer's & Dementia Vol. 9(4) Suppl. P861. <span class="evidence-level evl-dok">DOKUMENTIRANO</span></p>
+    </div>
+    <div class="card">
+      <div class="stat-label">Ferri-željezo u mozgu</div>
+      <div class="stat" style="color:var(--purple)">2015.</div>
+      <p style="font-size:.85rem;color:var(--muted);margin:0">Ferric Iron Brain Deposition as the Causes of Chronic Neurodegenerative Diseases. J Environ Anal Chem Vol. 2(6). <span class="evidence-level evl-dok">DOKUMENTIRANO</span></p>
+    </div>
+    <div class="card">
+      <div class="stat-label">Krvno-moždana barijera</div>
+      <div class="stat" style="color:var(--purple)">2017.</div>
+      <p style="font-size:.85rem;color:var(--muted);margin:0">Methemoglobinemia as biomarker and precursor of brain capillary oxidative damage. J Systems Integrative Neuroscience 3(5). <span class="evidence-level evl-dok">DOKUMENTIRANO</span></p>
+    </div>
+  </div>
+
+  <div class="quote">
+    „Pod postupnim utjecajem slobodnih radikala na katabolizam eritrocita utvrdili smo značajnu incidenciju neonatalne bilirubinemije, šumova na srcu i poremećaja učenja u djetinjstvu i adolescenciji — što dosad nije bilo egzaktno dokazano."
+    <footer>— Mohorovic, Materljan, Brumini. Frankfurt, lipanj 2008. (nagrada za najbolju prezentaciju)</footer>
+  </div>
+</section>
+
+<section id="presjek">
+  <h2>Presjek vremena</h2>
+  <p class="lead">Šest desetljeća industrijske prisutnosti na Labinštini — i trideset godina Mohorovićevog dokumentiranja posljedica.</p>
+
+  <div class="era-section" style="border-left-color:var(--green)">
+    <div class="era-years">1950. – 1980.</div>
+    <h4>Rudnici + raški ugljen + stara industrija</h4>
+    <p>Intenzivna eksploatacija ugljena u rudnicima Vinež, Raša, Koromačno, Tupljak. Izgradnja TE Plomin 1 (1971.). Početak masovnog sagorijevanja raškog ugljena s 9–14% sumpora.</p>
+    <ul class="era-events">
+      <li>1963.–1968. — Mohorović šef rodilišta u Raši</li>
+      <li>1971. — TE Plomin 1 počinje s radom</li>
+      <li>1978.–1980. — Mohorović u Libiji (međunarodna suradnja)</li>
+    </ul>
+  </div>
+
+  <div class="era-section" style="border-left-color:var(--accent)">
+    <div class="era-years">1980. – 1990.</div>
+    <h4>TE Plomin + Mohorovićevo istraživanje trudnoća</h4>
+    <p>Magistarski rad 1983. Doktorska disertacija 1991. — prva sustavna epidemiološka studija utjecaja SO₂ na trudnoće na Labinštini. N=704 trudnice. Perinatalni mortalitet 35,51‰ vs Hrvatska 11,6‰.</p>
+    <ul class="era-events">
+      <li>1982.–1983. — Mohorović predsjednik Općine Labin + Republičke komisije za TE Plomin 2</li>
+      <li>1983. — Magistarski rad (demografija Labinštine 1869.–1910.)</li>
+      <li>1987. — Naziv primarijusa</li>
+      <li>1989. — Prospektivna studija trudnoća (čista vs. prljava faza TE Plomin 1)</li>
+      <li>1991. — Doktorska disertacija</li>
+    </ul>
+  </div>
+
+  <div class="era-section" style="border-left-color:var(--amber)">
+    <div class="era-years">1990. – 2000.</div>
+    <h4>Industrijska tranzicija + zatvaranje rudnika + Građanska inicijativa</h4>
+    <p>Zatvaranje rudnika. TE Plomin 2 u punom pogonu. Osnivanje Građanske inicijative Labina i Istre (1994.). Prva knjiga (1995.). Početak međunarodnih publikacija.</p>
+    <ul class="era-events">
+      <li>1994. — Građanska inicijativa Labina i Istre</li>
+      <li>1995. — Knjiga „Putokaz istarske povijesne zbiljnosti"</li>
+      <li>1996. — Zabranjen referendum o TE Plomin 2 (dan prije održavanja)</li>
+      <li>1997. — Delegacija u Vijeću Europe, Strasbourg</li>
+    </ul>
+  </div>
+
+  <div class="era-section" style="border-left-color:var(--red)">
+    <div class="era-years">2000. – 2010.</div>
+    <h4>TE Plomin 2 + Rockwool + međunarodna priznanja</h4>
+    <p>Objava u Environmental Health Perspectives (2003.), Early Human Development (2004.), Medical Hypotheses (2007.). Rockwool počinje s radom u Potpićanu (2007.–2009.). Nagrada u Frankfurtu 2008. Nominacija za Sarnat Prize 2009.</p>
+    <ul class="era-events">
+      <li>2003. — EHP: maternal methemoglobin</li>
+      <li>2004. — Early Human Development: first two months critical</li>
+      <li>2007. — Medical Hypotheses: methemoglobinemia hypothesis</li>
+      <li>2008. — Nagrada Frankfurt + znanstveni suradnik MF Rijeka</li>
+      <li>2009. — Nominacija Sarnat Prize (US National Academies)</li>
+      <li>2010. — IJERPH: PMC3037049</li>
+    </ul>
+  </div>
+
+  <div class="era-section" style="border-left-color:var(--purple)">
+    <div class="era-years">2010. – 2020.</div>
+    <h4>Alzheimer veza + Holcim + druga knjiga</h4>
+    <p>Suradnja s Annom Lavezzi (Milano) na radovima o Alzheimeru. Holcim počinje sa suspaljivanjem otpada. Druga knjiga (2014.). Treća knjiga (2018.). Nagrada Grada Labina za životno djelo (2020.).</p>
+    <ul class="era-events">
+      <li>2011. — BMC Pediatrics: brain iron accumulation (Lavezzi, Mohorovic)</li>
+      <li>2013. — AAIC Boston: Methemoglobin Catabolism and Alzheimer</li>
+      <li>2013. — Glas Istre: „Za Plomin 3 treba procjenu utjecaja na zdravlje"</li>
+      <li>2014. — Knjiga „Socijalna komponenta zdravstvene zaštite Labina"</li>
+      <li>2015. — J Environ Anal Chem: Ferric Iron Brain Deposition</li>
+      <li>2018. — Knjiga „Građanska inicijativa Labina i Istre"</li>
+      <li>2019. — Priopćenje protiv suspaljivanja u Holcimu</li>
+      <li>2020. — Nagrada Grada Labina za životno djelo</li>
+    </ul>
+  </div>
+
+  <div class="era-section" style="border-left-color:var(--pink)">
+    <div class="era-years">2020. – 2026.</div>
+    <h4>KOdeCO + otpad + urbanizacija + Mohorovićev legacy</h4>
+    <p>Projekt KOdeCO (CCS, 116,9 mil. € EU). Holcim nastavlja sa suspaljivanjem. Nova apartmanizacija bez kanalizacije. Mohorovićev odlazak 2023. Građani Labinštine nastavljaju borbu — među njima i njegova kći Laura.</p>
+    <ul class="era-events">
+      <li>2023. — Odlazak prim. dr. sc. Lucijana Mohorovića</li>
+      <li>2026. — KOdeCO prosvjedi, blokada ispred Holcima</li>
+      <li>2026. — Laura Mohorović Uhač privedena 8. 12., puštena istog dana</li>
+      <li>2026. — Dokumentarni projekt „Labinština ispod površine"</li>
+    </ul>
+  </div>
+</section>
+
+<section id="bibliografija">
+  <h2>Kompletna bibliografija (1977.–2017.)</h2>
+  <p class="lead">51 objavljeni rad u 40 godina. Tri faze: lokalni liječnik → okolišni zdravstvenik → neurodegeneracija.</p>
+
+  <div class="biblio-filter">
+    <button class="active" data-filter="all">Svi (51)</button>
+    <button data-filter="1">Faza 1: Lokalni liječnik (1977.–1990.)</button>
+    <button data-filter="2">Faza 2: Okoliš (1991.–2010.)</button>
+    <button data-filter="3">Faza 3: Neurodegeneracija (2011.–2017.)</button>
+  </div>
+
+  <div style="overflow-x:auto">
+  <table class="biblio-table">
+    <thead><tr><th>#</th><th>God.</th><th>Naslov</th><th>Izvor</th><th>Faza</th></tr></thead>
+    <tbody>
+      <tr data-phase="1"><td>1</td><td>1977.</td><td>Naša iskustva u primjeni intrauterine kontracepcije</td><td>Zbornik „Užički dani"</td><td><span class="phase-tag phase-1">1</span></td></tr>
+      <tr data-phase="1"><td>2</td><td>1981.</td><td>Radnička potporno bolesnička društva na Labinštini u drugoj polovini XIX st.</td><td>„Istra" XIX, Istarska naklada</td><td><span class="phase-tag phase-1">1</span></td></tr>
+      <tr data-phase="1"><td>3</td><td>1981.</td><td>Kemijska kvantitativna analiza sadržaja bakra u IUD Copper T 200</td><td>Zbornik „Užički dani"</td><td><span class="phase-tag phase-1">1</span></td></tr>
+      <tr data-phase="1"><td>4</td><td>1982.</td><td>Radničko potporno-bolesničko društvo i javno-zdravstvene prilike u Labinštini</td><td>Zbornik „Radnički pokret Labinštine"</td><td><span class="phase-tag phase-1">1</span></td></tr>
+      <tr data-phase="1"><td>5</td><td>1982.</td><td>Istarski Hrvati i njihovi običaji pri porođaju i krštenju</td><td>Zbornik „35 godina zdravstva Istre"</td><td><span class="phase-tag phase-1">1</span></td></tr>
+      <tr data-phase="1"><td>6</td><td>1983.</td><td>Motiviranost žena fertilne dobi Labinštine za moderne metode planiranja obitelji</td><td>Simpozij Primarne zaštite, Labin</td><td><span class="phase-tag phase-1">1</span></td></tr>
+      <tr data-phase="1"><td>7</td><td>1984.</td><td>Interakcija socioekonomskih faktora i motiviranosti žena u planiranju porodice</td><td>X Kongres GO Jugoslavije, Herceg Novi</td><td><span class="phase-tag phase-1">1</span></td></tr>
+      <tr data-phase="1"><td>8</td><td>1985.</td><td>Epidemija Kolere u Rijeci i Istri 1855. i mjere za sprječavanje širenja</td><td>Simpozij Primarne zaštite, Labin</td><td><span class="phase-tag phase-1">1</span></td></tr>
+      <tr data-phase="1"><td>9</td><td>1985.</td><td>Planiranje porodice u Primarnoj zdravstvenoj zaštiti</td><td>Simpozij Primarne zaštite, Labin</td><td><span class="phase-tag phase-1">1</span></td></tr>
+      <tr data-phase="1"><td>10</td><td>1985.</td><td>L'OPERA DI MORESCHI „LA NASCITA DELLA MADONNA" — documento storico-sanitario</td><td>XXXII Congr. Soc. Ital. storia medicina, Padova</td><td><span class="phase-tag phase-1">1</span></td></tr>
+      <tr data-phase="1"><td>11</td><td>1985.</td><td>Počeci opstetricije u Rijeci i razvoj do Prvog svjetskog rata</td><td>Simpozij „Povijest riječkog zdravstva"</td><td><span class="phase-tag phase-1">1</span></td></tr>
+      <tr data-phase="1"><td>12</td><td>1986.</td><td>Dugoročno praćenje zdravlja žena sa EPH gestozom</td><td>III Stručno-znanstveni skup, Pazin</td><td><span class="phase-tag phase-1">1</span></td></tr>
+      <tr data-phase="1"><td>13</td><td>1986.</td><td>Učestalost infestacije sa Trichomonas vaginalis u korisnica IUD</td><td>XXVIII Naučni sastanak, Pula</td><td><span class="phase-tag phase-1">1</span></td></tr>
+      <tr data-phase="1"><td>14</td><td>1986.</td><td>Veličina obitelji i prihvat najmodernijih sredstava kontracepcije</td><td>VIII Jugosl. simpozij o fertilitetu, Priština</td><td><span class="phase-tag phase-1">1</span></td></tr>
+      <tr data-phase="1"><td>15</td><td>1986.</td><td>Incidencija raka grla maternice kao rezultat preventivne aktivnosti</td><td>Simpozij Primarne zaštite, Labin</td><td><span class="phase-tag phase-1">1</span></td></tr>
+      <tr data-phase="1"><td>16</td><td>1987.</td><td>Uloga „socijalnog ginekologa" u sniženju incidencije carcinoma cervicis uteri</td><td>III Kongres Kliničkih citologa, Skoplje</td><td><span class="phase-tag phase-1">1</span></td></tr>
+      <tr data-phase="1"><td>17</td><td>1987.</td><td>Zdravstveni aspekt Planiranja obitelji u ZO Rijeka</td><td>Simpozij „Dani primarne zdravstvene zaštite"</td><td><span class="phase-tag phase-1">1</span></td></tr>
+      <tr data-phase="1"><td>18</td><td>1990.</td><td>The Heredity of Distinctive Traits of Domestic Animals in the Statute of the City of Labin (Albona) from 1341</td><td>Acta Facultatis medicae Fluminensis 15(3-4)</td><td><span class="phase-tag phase-1">1</span></td></tr>
+      <tr data-phase="2"><td>19</td><td>1994.</td><td>Utjecaj SO₂ i drugih tvari nastalih sagorijevanjem ugljena na tjelesnu masu novorođenčeta i dužinu gestacije</td><td>I. hrv. kongres perinatalne medicine, Zagreb</td><td><span class="phase-tag phase-2">2</span></td></tr>
+      <tr data-phase="2"><td>20</td><td>1995.</td><td>Peri i postmenopauza — ozbiljan sociomedicinski problem</td><td>I. hrv. endokrinološki kongres, Trakošćan</td><td><span class="phase-tag phase-2">2</span></td></tr>
+      <tr data-phase="2"><td>21</td><td>1997.</td><td>The Ecological Aspect of Prevention of Intrauterine Fetus Growth Retardation</td><td>Brioni 1996, Ginecologia clinica e oncologica 18(1-2)</td><td><span class="phase-tag phase-2">2</span></td></tr>
+      <tr data-phase="2"><td>22</td><td>1997.</td><td>Methemoglobin kao indikator zastoja rasta fetusa</td><td>XVI Perinatalni dani, Rijeka</td><td><span class="phase-tag phase-2">2</span></td></tr>
+      <tr data-phase="2"><td>23</td><td>1997.</td><td>Eko rizična trudnoća: Efekti izloženosti SO₂ i drugih produkata sagorijevanja ugljena</td><td>XVI Perinatalni dani, Rijeka</td><td><span class="phase-tag phase-2">2</span></td></tr>
+      <tr data-phase="2"><td>24</td><td>2000.</td><td>What we want is a healthy living environment</td><td>X Congress ISDE, Arezzo (poster)</td><td><span class="phase-tag phase-2">2</span></td></tr>
+      <tr data-phase="2"><td>25</td><td>2001.</td><td>Methemoglobinemia and Sulfhemoglobinemia as Indicators of Mother Health and Fetal Development</td><td>Children's Environmental Health II, Washington (poster)</td><td><span class="phase-tag phase-2">2</span></td></tr>
+      <tr data-phase="2"><td>26</td><td>2003.</td><td>The level of maternal methemoglobin during pregnancy in air-polluted environment</td><td>Environmental Health Perspectives 111(16)</td><td><span class="phase-tag phase-2">2</span></td></tr>
+      <tr data-phase="2"><td>27</td><td>2003.</td><td>Nepovoljni učinci methemoglobinemije u eko-rizičnoj trudnoći</td><td>4. hrv. Kongres GO, Plitvice</td><td><span class="phase-tag phase-2">2</span></td></tr>
+      <tr data-phase="2"><td>28</td><td>2004.</td><td>Methemoglobin levels correlate with environmental exposures in pregnant women</td><td>Blood Weekly (ASH), Impact factor 10.896</td><td><span class="phase-tag phase-2">2</span></td></tr>
+      <tr data-phase="2"><td>29</td><td>2004.</td><td>First two months of pregnancy — critical time for preterm delivery and low birthweight caused by adverse effects of coal combustion toxics</td><td>Early Human Development 80:115–143</td><td><span class="phase-tag phase-2">2</span></td></tr>
+      <tr data-phase="2"><td>30</td><td>2005.</td><td>Can methaemoglobin levels serve to predict preeclampsia before clinically evident disease?</td><td>37th Int. Annual Meeting Soc. Study Pathophysiol. Pregnancy, Zagreb</td><td><span class="phase-tag phase-2">2</span></td></tr>
+      <tr data-phase="2"><td>31</td><td>2007.</td><td>The role of methemoglobinemia in early and late complicated pregnancy</td><td>Medical Hypotheses 68(5):1114-9. DOI: 10.1016/j.mehy.2006.09.053</td><td><span class="phase-tag phase-2">2</span></td></tr>
+      <tr data-phase="2"><td>32</td><td>2007.</td><td>Otvaranje gradske bolnice u Labinu 1925. g. — Višestoljetna bolnička zaštita u Labinu (Istra)</td><td>AMHA, Med. Fakultet Rijeka</td><td><span class="phase-tag phase-2">2</span></td></tr>
+      <tr data-phase="2"><td>33</td><td>2008.</td><td>Are neonatal jaundice, heart murmur, dyslalia and learning/memory impairments consequences of mother exposure to environmental oxidants?</td><td>XXIV Int. Congress „Fetus as a Patient", Frankfurt <strong>(1. NAGRADA)</strong></td><td><span class="phase-tag phase-2">2</span></td></tr>
+      <tr data-phase="2"><td>34</td><td>2008.</td><td>Impacts of Environmental Toxics and Meteorological Condition on Reproductive Loss and Stillbirth</td><td>Gynaecologia et Perinatologia 17(3):133-137</td><td><span class="phase-tag phase-2">2</span></td></tr>
+      <tr data-phase="2"><td>35</td><td>2008.</td><td>Methemoglobin as The Biomarker Of Environmental Oxidants And Precursor Of Adverse Effects Of Oxidative Stress On Mother And Fetus</td><td>Ehrlich II — 2nd World Conf. Magic Bullets, Nürnberg</td><td><span class="phase-tag phase-2">2</span></td></tr>
+      <tr data-phase="2"><td>36</td><td>2008.</td><td>Detection of Pregnancy Methemoglobinemia with Masimo Pulse Co-Oximeter Rainbow RAD57 — pilot study</td><td>7th Congr. Hungarian Perinatal Soc., Budapest</td><td><span class="phase-tag phase-2">2</span></td></tr>
+      <tr data-phase="2"><td>37</td><td>2009.</td><td>Consequences of methemoglobinemia in pregnancy, and adults: issue raised by new findings on methemoglobin catabolism</td><td>J Maternal-Fetal Neonatal Medicine, Early Online</td><td><span class="phase-tag phase-2">2</span></td></tr>
+      <tr data-phase="2"><td>38</td><td>2010.</td><td>Pregnancy Loss and Maternal Methemoglobin Levels: An Indirect Explanation of the Association of Environmental Toxics</td><td>IJERPH 7:4203-4212 · <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3037049/" target="_blank" rel="noopener" style="color:var(--accent)">PMC3037049</a></td><td><span class="phase-tag phase-2">2</span></td></tr>
+      <tr data-phase="3"><td>39</td><td>2011.</td><td>Pregnancy and Later Life Hypertension Relations: Explicable by Long-term Impacts of Environmental Toxics</td><td>ATVB Scientific Session 2011, Chicago (poster)</td><td><span class="phase-tag phase-3">3</span></td></tr>
+      <tr data-phase="3"><td>40</td><td>2011.</td><td>Brain iron accumulation in unexplained fetal and infant death victims with smoker mothers — The possible involvement of maternal methemoglobinemia</td><td>BMC Pediatrics 11:62 (Lavezzi, Mohorovic, Alfonsi, Corna, Matturri)</td><td><span class="phase-tag phase-3">3</span></td></tr>
+      <tr data-phase="3"><td>41</td><td>2012.</td><td>Impacts of Exogenous Derived Nitrogen Oxide and Sulfur Compounds on the Structure and Function of the Vascular Endothelium — Link Pregnancy Hypertension with Later Life Hypertension</td><td>JHOA 1(1):1000103</td><td><span class="phase-tag phase-3">3</span></td></tr>
+      <tr data-phase="3"><td>42</td><td>2012.</td><td>The importance of „first-blood circulation stage", a new insight into the pathogenesis of clinical manifestations of preeclampsia</td><td>Advances in Bioscience and Biotechnology 3:945-950</td><td><span class="phase-tag phase-3">3</span></td></tr>
+      <tr data-phase="3"><td>43</td><td>2012.</td><td>Matthias Flacius Illyricus, the younger, professor philosophiae et logicae aristotelis and professor of the practical medicine</td><td>Lijec Vjesn 134(7-8):242-5</td><td><span class="phase-tag phase-3">3</span></td></tr>
+      <tr data-phase="3"><td>44</td><td>2013.</td><td>Methemoglobin Catabolism and Alzheimer Disease</td><td>AAIC — Alzheimer Association Int. Conf., Boston (poster)</td><td><span class="phase-tag phase-3">3</span></td></tr>
+      <tr data-phase="3"><td>45</td><td>2013.</td><td>Methemoglobin Catabolism and Alzheimer Disease</td><td>Alzheimer's & Dementia 9(4) Suppl. P861</td><td><span class="phase-tag phase-3">3</span></td></tr>
+      <tr data-phase="3"><td>46</td><td>2014.</td><td>Methemoglobinemia — A biomarker and a link to ferric iron accumulation in Alzheimer's disease</td><td>Advances in Bioscience and Biotechnology 5:12-18. DOI: 10.4236/abb</td><td><span class="phase-tag phase-3">3</span></td></tr>
+      <tr data-phase="3"><td>47</td><td>2014.</td><td>Ferric iron accumulation in the brain — a new nanotechnology research challenge</td><td>Croatian Congress on Alzheimer's Disease, Brela</td><td><span class="phase-tag phase-3">3</span></td></tr>
+      <tr data-phase="3"><td>48</td><td>2014.</td><td>Blood Brain Barrier — a new insight into the role of iron-induced oxidative stress, endothelial cells apoptosis and ferric-iron brain accumulation</td><td>4th Cold Spring Harbor Conf. Blood Brain Barrier</td><td><span class="phase-tag phase-3">3</span></td></tr>
+      <tr data-phase="3"><td>49</td><td>2015.</td><td>Ferric Iron Brain Deposition as the Causes, Source and Originator of Chronic Neurodegenerative Diseases</td><td>J Environ Anal Chem 2(6). DOI: 10.4172/2380-2391.1000169</td><td><span class="phase-tag phase-3">3</span></td></tr>
+      <tr data-phase="3"><td>50</td><td>2017.</td><td>Brain blood barrier defects and ferric-iron brain accumulation as cause of gradually neurodegenerative brain disease</td><td>Alzheimer's, Dementia & Cognitive Neurology 1(3):1-2</td><td><span class="phase-tag phase-3">3</span></td></tr>
+      <tr data-phase="3"><td>51</td><td>2017.</td><td>Methemoglobinemia as biomarker and precursor of brain capillary oxidative damage link to ferric iron accumulation and originator of neurodegenerative diseases</td><td>J Systems and Integrative Neuroscience 3(5):1-5</td><td><span class="phase-tag phase-3">3</span></td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section id="sluzbeni-podaci">
+  <h2>Službeni podaci HZJZ — Registar za rak 2023.</h2>
+  <p class="lead">Brojke u ovoj sekciji dolaze iz službenog biltena HZJZ-a <strong>„Incidencija raka u Hrvatskoj u 2023. godini"</strong>. Sve brojke su <span class="evidence-level evl-dok">DOKUMENTIRANO</span> — izravno iz službene publikacije.</p>
+
+  <div class="card-grid">
+    <div class="card">
+      <div class="stat-label">Novooboljeli od raka u RH 2023.</div>
+      <div class="stat">26.736</div>
+      <p style="font-size:.85rem;color:var(--muted);margin:0">Muškarci 14.239 (53%) · Žene 12.497 (47%). Gruba incidencija: 692,7/100.000.</p>
+    </div>
+    <div class="card">
+      <div class="stat-label">Smrtnost od raka u RH</div>
+      <div class="stat">~13.500</div>
+      <p style="font-size:.85rem;color:var(--muted);margin:0">Rak uzrokuje 26% svih smrti u RH (30% muškarci, 22% žene). Stopa smrtnosti 308/100.000 — <strong>+31% iznad EU27 prosjeka</strong>.</p>
+    </div>
+    <div class="card">
+      <div class="stat-label">IŽ vs RH — ASR incidencija</div>
+      <div class="stat">383 vs 409</div>
+      <p style="font-size:.85rem;color:var(--muted);margin:0">Dobno standardizirana stopa IŽ (383,4) niža od RH (409,1). Viša gruba stopa u Istri posljedica starije dobne strukture.</p>
+    </div>
+    <div class="card">
+      <div class="stat-label">Novooboljeli u IŽ (2021.)</div>
+      <div class="stat">1.247</div>
+      <p style="font-size:.85rem;color:var(--muted);margin:0">612 muškaraca + 635 žena = 5,0% svih slučajeva u RH. Petogodišnji prosjek 2017.–2021.: 1.223,6 godišnje.</p>
+    </div>
+  </div>
+
+  <h3>Vodeća sijela raka — RH 2023. (broj novooboljelih)</h3>
+  <table>
+    <thead><tr><th>Sijelo</th><th>Muškarci</th><th>Žene</th><th>Udio kod muškaraca</th><th>Udio kod žena</th></tr></thead>
+    <tbody>
+      <tr><td>Prostata / Dojka</td><td>2.927</td><td>3.293</td><td>—</td><td>—</td></tr>
+      <tr><td>Pluća, dušnik, bronhi</td><td>2.388</td><td>1.306</td><td>16,8%</td><td>10,5%</td></tr>
+      <tr><td>Debelo i završno crijevo</td><td>2.262</td><td>1.558</td><td>—</td><td>—</td></tr>
+      <tr><td>Mokraćni mjehur</td><td>753</td><td>—</td><td>—</td><td>—</td></tr>
+      <tr><td>Bubreg / bubrežna zdjelica</td><td>662</td><td>—</td><td>—</td><td>—</td></tr>
+      <tr><td>Tijelo maternice</td><td>—</td><td>850</td><td>—</td><td>—</td></tr>
+      <tr><td>Štitnjača</td><td>—</td><td>659</td><td>—</td><td>—</td></tr>
+    </tbody>
+  </table>
+  <a class="source-link" href="https://www.hzjz.hr/aktualnosti/incidencija-raka-u-hrvatskoj-u-2023-godini/" target="_blank" rel="noopener">📊 Izvor: HZJZ — Incidencija raka u Hrvatskoj u 2023. godini</a>
+</section>
+
+<section id="grafikoni">
+  <h2>Grafikoni</h2>
+  <p class="lead">Svi grafikonima prikazani podaci dolaze iz službenih publikacija HZJZ-a, NZZJZIZ-a i recenziranih radova dr. Mohorovića.</p>
+
+  <div class="charts-grid">
+    <div class="chart-card">
+      <h4>Novooboljeli od raka u RH (2021.–2023.)</h4>
+      <div class="chart-wrap"><canvas id="chartTrend"></canvas></div>
+      <p class="chart-note">Službeni bilteni HZJZ-a. Rast od 24.834 (2021.) do 26.736 (2023.).</p>
+    </div>
+    <div class="chart-card">
+      <h4>Vodeća sijela raka — RH 2023. (broj slučajeva)</h4>
+      <div class="chart-wrap"><canvas id="chartSijela"></canvas></div>
+      <p class="chart-note">Muškarci: prostata, pluća, debelo crijevo. Žene: dojka, debelo crijevo, pluća.</p>
+    </div>
+    <div class="chart-card">
+      <h4>Perinatalni mortalitet — Labinština vs Hrvatska (1987.–1989.)</h4>
+      <div class="chart-wrap"><canvas id="chartPNM"></canvas></div>
+      <p class="chart-note">Mohorović: 35,51‰ vs Hrvatska 11,6‰ — 3× više. N=704 trudnice. <span class="evidence-level evl-dok">DOKUMENTIRANO</span></p>
+    </div>
+    <div class="chart-card">
+      <h4>Stopa umiranja od raka — indeks 1962.=100 (1962.–1981.)</h4>
+      <div class="chart-wrap"><canvas id="chartRak"></canvas></div>
+      <p class="chart-note">ZZJZ Pula, Registar za rak: Labin 100→178→275; Istra 100→144→211; RH 100→134→179 (+53,6% iznad RH). <span class="evidence-level evl-dok">DOKUMENTIRANO</span></p>
+    </div>
+    <div class="chart-card">
+      <h4>Rockwool Potpićan — godišnje emisije (tone)</h4>
+      <div class="chart-wrap"><canvas id="chartRockwool"></canvas></div>
+      <p class="chart-note">Iz Studije o utjecaju na okoliš Rockwool tvornice mineralne vune u Poduzetničkoj zoni Tupljak (Pićan). <span class="evidence-level evl-dok">DOKUMENTIRANO</span></p>
+    </div>
+    <div class="chart-card">
+      <h4>Pearsonovi koeficijenti — SO₂ × ishod trudnoće (N=704)</h4>
+      <div class="chart-wrap"><canvas id="chartPearson"></canvas></div>
+      <p class="chart-note">Mohorović 1991. SO₂ u 1. mjesecu trudnoće najjače korelira s DG novorođenčeta (r=0,1519, p=0,000). <span class="evidence-level evl-dok">DOKUMENTIRANO</span></p>
+    </div>
+    <div class="chart-card">
+      <h4>Umrli prema lokalizaciji uzroka smrti u Istri (1981.)</h4>
+      <div class="chart-wrap"><canvas id="chartLokalizacija1981"></canvas></div>
+      <p class="chart-note">Izvor: ZZJZ Pula (1981.): probavni organi 31%, dišni organi 27%, urogenitalni 15%, ostali 13%, dojka 5%, hemoblastoze 5%, kosti i koža 4%. <span class="evidence-level evl-dok">DOKUMENTIRANO</span></p>
+    </div>
+    <div class="chart-card">
+      <h4>Trend pobola i pomora od malignoma (1999.–2001.)</h4>
+      <div class="chart-wrap"><canvas id="chartMalignomi9901"></canvas></div>
+      <p class="chart-note">Na 100.000 st.: Istra pobol 464,42→479,53 vs RH 446,3→444,8; Istra pomor 270,13→263,8 vs RH 260,93→264,2. <span class="evidence-level evl-dok">DOKUMENTIRANO</span></p>
+    </div>
+  </div>
+</section>
+
+<section id="karta">
+  <h2>Prostorna slika Labinštine</h2>
+  <p>Uključi ili isključi pojedine slojeve na karti. Klik na točku otvara detalje.</p>
+  <div class="map-wrap">
+    <div class="map-controls">
+      <button class="layer-btn active" data-layer="industrija"><span class="dot" style="background:#f85149"></span>Industrija</button>
+      <button class="layer-btn active" data-layer="vode"><span class="dot" style="background:#58a6ff"></span>Vode / sliv Raše</button>
+      <button class="layer-btn active" data-layer="rudnici"><span class="dot" style="background:#3fb950"></span>Rudnici</button>
+      <button class="layer-btn active" data-layer="komunalno"><span class="dot" style="background:#f0883e"></span>Komunalno / KOdeCO</button>
+      <button class="layer-btn active" data-layer="zdravlje"><span class="dot" style="background:#bc8cff"></span>Zdravstvene zone</button>
+    </div>
+    <div id="map"></div>
+  </div>
+</section>
+
+<section id="podzemlje">
+  <h2>Podzemlje Labinštine</h2>
+  <p>Labinština počiva na dubokom propusnom kršu ispresijecanom desecima kilometara starih ugljenokopnih horizontata. Oborine, ispiranje industrijskih deponija i propusne septičke jame neplanski izgrađenih naselja izravno komuniciraju s podzemnim vodonosnicima koji pune izvore Fonte Gaja, Kokoti, Bubić jama, Rakonek i izbijaju u Raškom zaljevu i Plominskom kanalu.</p>
+
+  <div class="svg-box">
+    <svg viewBox="0 0 900 400" xmlns="http://www.w3.org/2000/svg" style="background:var(--bg)">
+      <rect x="0" y="0" width="900" height="75" fill="var(--bg2)"/>
+      <ellipse cx="180" cy="42" rx="90" ry="20" fill="#475569" opacity=".5"/>
+      <ellipse cx="420" cy="38" rx="110" ry="22" fill="#475569" opacity=".45"/>
+      <ellipse cx="720" cy="45" rx="80" ry="18" fill="#475569" opacity=".4"/>
+      <rect x="140" y="58" width="35" height="28" fill="#64748b"/>
+      <rect x="150" y="28" width="15" height="30" fill="#64748b"/>
+      <rect x="152" y="20" width="11" height="10" fill="#f85149" opacity=".7"/>
+      <rect x="400" y="58" width="45" height="28" fill="#64748b"/>
+      <rect x="418" y="18" width="12" height="40" fill="#64748b"/>
+      <rect x="420" y="10" width="8" height="10" fill="#f85149" opacity=".7"/>
+      <rect x="700" y="58" width="40" height="28" fill="#64748b"/>
+      <polygon points="270,86 282,68 294,86" fill="#94a3b8"/>
+      <rect x="274" y="74" width="16" height="12" fill="#94a3b8"/>
+      <polygon points="540,86 552,68 564,86" fill="#94a3b8"/>
+      <rect x="544" y="74" width="16" height="12" fill="#94a3b8"/>
+      <polygon points="800,86 812,68 824,86" fill="#94a3b8"/>
+      <rect x="804" y="74" width="16" height="12" fill="#94a3b8"/>
+      <path d="M0,86 Q150,80 300,88 T600,84 T900,86 L900,96 L0,96 Z" fill="var(--card)"/>
+      <rect x="0" y="96" width="900" height="85" fill="#334155" opacity=".65"/>
+      <rect x="0" y="181" width="900" height="95" fill="var(--card)" opacity=".75"/>
+      <ellipse cx="200" cy="215" rx="65" ry="22" fill="var(--bg)" stroke="#475569" stroke-width="1.2"/>
+      <ellipse cx="500" cy="245" rx="85" ry="26" fill="var(--bg)" stroke="#475569" stroke-width="1.2"/>
+      <ellipse cx="760" cy="210" rx="55" ry="20" fill="var(--bg)" stroke="#475569" stroke-width="1.2"/>
+      <line x1="150" y1="215" x2="280" y2="215" stroke="#64748b" stroke-width="2" stroke-dasharray="4,3"/>
+      <line x1="415" y1="245" x2="585" y2="245" stroke="#64748b" stroke-width="2" stroke-dasharray="4,3"/>
+      <line x1="700" y1="210" x2="820" y2="210" stroke="#64748b" stroke-width="2" stroke-dasharray="4,3"/>
+      <rect x="278" y="90" width="12" height="22" fill="#f0883e" opacity=".85"/>
+      <rect x="548" y="90" width="12" height="22" fill="#f0883e" opacity=".85"/>
+      <rect x="808" y="90" width="12" height="22" fill="#f0883e" opacity=".85"/>
+      <path d="M284,112 Q290,150 310,200" stroke="#f0883e" stroke-width="1.8" fill="none" opacity=".65"/>
+      <path d="M554,112 Q560,165 580,230" stroke="#f0883e" stroke-width="1.8" fill="none" opacity=".65"/>
+      <path d="M814,112 Q820,155 840,200" stroke="#f0883e" stroke-width="1.8" fill="none" opacity=".65"/>
+      <path d="M40,160 Q200,195 360,220 T620,260 T870,280" stroke="#58a6ff" stroke-width="3" fill="none" opacity=".85"/>
+      <path d="M90,235 Q260,260 420,280 T780,300" stroke="#58a6ff" stroke-width="2.2" fill="none" opacity=".65"/>
+      <circle cx="157" cy="115" r="10" fill="#f85149" opacity=".75"/>
+      <circle cx="424" cy="115" r="12" fill="#f85149" opacity=".75"/>
+      <circle cx="720" cy="115" r="9" fill="#f85149" opacity=".75"/>
+      <path d="M157,125 Q165,175 200,215" stroke="#f85149" stroke-width="2.2" fill="none" opacity=".65"/>
+      <path d="M424,127 Q435,185 460,240" stroke="#f85149" stroke-width="2.2" fill="none" opacity=".65"/>
+      <path d="M720,124 Q730,170 760,210" stroke="#f85149" stroke-width="2.2" fill="none" opacity=".65"/>
+      <circle cx="850" cy="280" r="7" fill="#58a6ff"/>
+      <circle cx="875" cy="295" r="6" fill="#58a6ff"/>
+      <rect x="0" y="305" width="900" height="95" fill="#0c4a6e" opacity=".35"/>
+      <path d="M0,305 Q200,300 400,308 T900,303 L900,318 L0,318 Z" fill="#0c4a6e" opacity=".55"/>
+      <g font-family="Inter, sans-serif" font-size="11" fill="#c9d1d9">
+        <rect x="20" y="335" width="12" height="12" fill="#f85149"/><text x="38" y="345">Industrijsko curenje</text>
+        <rect x="180" y="335" width="12" height="12" fill="#58a6ff"/><text x="198" y="345">Podzemni tokovi vode</text>
+        <rect x="360" y="335" width="12" height="12" fill="#f0883e"/><text x="378" y="345">Septičke jame</text>
+        <rect x="500" y="335" width="12" height="12" fill="#64748b"/><text x="518" y="345">Rudnički tuneli</text>
+        <rect x="660" y="335" width="12" height="12" fill="#0c4a6e"/><text x="678" y="345">More / ušće</text>
+      </g>
+      <text x="20" y="20" font-family="Inter" font-size="13" font-weight="700" fill="var(--muted)">ATMOSFERA (SO₂, NOₓ, PM)</text>
+      <text x="20" y="110" font-family="Inter" font-size="13" font-weight="700" fill="var(--muted)">POVRŠINA (kuće, septičke jame, industrija)</text>
+      <text x="20" y="145" font-family="Inter" font-size="13" font-weight="700" fill="var(--muted)">KRŠKI SLOJ 1 — propusni vapnenac</text>
+      <text x="20" y="230" font-family="Inter" font-size="13" font-weight="700" fill="var(--muted)">KRŠKI SLOJ 2 — rudnički horizonti + vodonosnici</text>
+      <text x="20" y="325" font-family="Inter" font-size="13" font-weight="700" fill="var(--muted)">MORSKA OBALA — ušće Raše / izvori</text>
+    </svg>
+  </div>
+</section>
+
+<section id="naselja">
+  <h2>Zdravstveni pokazatelji po naseljima</h2>
+  <p class="lead">Svako naselje nosi specifičan teret izloženosti. Ovdje su dokumentirani podaci iz Mohorovićevih radova, HZJZ-a i NZZJZIZ-a — s jasnom oznakom razine dokaza.</p>
+
+  <div class="muni-grid">
+    <div class="muni-card">
+      <h4>Plomin i Vozilići</h4>
+      <div class="muni-sub">Zona izravnog utjecaja TE Plomin 1 i 2</div>
+      <ul>
+        <li><span>Udaljenost od TE</span><strong>~1–3 km</strong></li>
+        <li><span>Dominantni vjetar</span><strong>Bura / Jugo</strong></li>
+        <li><span>SO₂ u 1. mj. trudnoće</span><strong>r=−0,0914 (p=0,008)</strong></li>
+        <li><span>Methemoglobin &gt;1,5 g/L</span><strong>p&lt;0,01</strong></li>
+        <li><span>Radioaktivnost deponija</span><strong>4× ugljen</strong></li>
+        <li><span>Izvor</span><strong>Mohorović 1991., 2010.</strong></li>
+      </ul>
+    </div>
+
+    <div class="muni-card" style="border-top-color:var(--red)">
+      <h4>Koromačno</h4>
+      <div class="muni-sub">Cementara Holcim · suspaljivanje otpada</div>
+      <ul>
+        <li><span>Udaljenost od tvornice</span><strong>~500 m</strong></li>
+        <li><span>PM₂.₅, PM₁₀, dioksini</span><strong>kontinuirano</strong></li>
+        <li><span>Furani, teški metali</span><strong>dokumentirano</strong></li>
+        <li><span>Respiratorne bolesti</span><strong>povišeno</strong></li>
+        <li><span>Maligna oboljenja</span><strong>povišeno</strong></li>
+        <li><span>Izvor</span><strong>Mohorović 2018., str. 87–89</strong></li>
+      </ul>
+    </div>
+
+    <div class="muni-card" style="border-top-color:var(--amber)">
+      <h4>Potpićan i Pićanština</h4>
+      <div class="muni-sub">Rockwool · kotlinska mikroklima</div>
+      <ul>
+        <li><span>Udaljenost od tvornice</span><strong>~1000 m</strong></li>
+        <li><span>SO₂ emisija</span><strong>360 t/god</strong></li>
+        <li><span>NOₓ emisija</span><strong>148 t/god</strong></li>
+        <li><span>Formaldehid</span><strong>32 t/god</strong></li>
+        <li><span>Fenoli</span><strong>47 t/god</strong></li>
+        <li><span>NH₃</span><strong>216 t/god</strong></li>
+        <li><span>PM lebdeće čestice</span><strong>171 t/god</strong></li>
+        <li><span>Temperaturne inverzije</span><strong>cjelogodišnje</strong></li>
+        <li><span>Izvor</span><strong>Mohorović 2018., str. 87–89</strong></li>
+      </ul>
+    </div>
+
+    <div class="muni-card" style="border-top-color:var(--green)">
+      <h4>Labin, Vinež, Raša</h4>
+      <div class="muni-sub">Kumulativni učinak rudarstva i prometa</div>
+      <ul>
+        <li><span>Stopa umiranja od raka (1962., indeks)</span><strong>100</strong></li>
+        <li><span>Stopa umiranja od raka (1971., indeks)</span><strong>178</strong></li>
+        <li><span>Stopa umiranja od raka (1981., indeks)</span><strong>275</strong></li>
+        <li><span>RH prosjek (1981., indeks)</span><strong>179 (+53,6% Labin)</strong></li>
+        <li><span>Perinatalni mortalitet</span><strong>35,51‰</strong></li>
+        <li><span>Hrvatska PNM</span><strong>11,6‰</strong></li>
+        <li><span>Izvor</span><strong>Mohorović 2014., 2018.</strong></li>
+      </ul>
+    </div>
+
+    <div class="muni-card" style="border-top-color:var(--purple)">
+      <h4>Kršan i Sveta Nedelja</h4>
+      <div class="muni-sub">Neplanska gradnja · septičke jame u kršu</div>
+      <ul>
+        <li><span>Apartmanizacija</span><strong>visoka</strong></li>
+        <li><span>Kanalizacijska mreža</span><strong>nepotpuna</strong></li>
+        <li><span>Septičke jame u kršu</span><strong>propusne</strong></li>
+        <li><span>Vodozaštitna zona</span><strong>ugrožena</strong></li>
+        <li><span>Podaci po naselju</span><strong>ČEKA ZPPI</strong></li>
+        <li><span>Izvor</span><strong>NZZJZIZ (ZPPI poslan)</strong></li>
+      </ul>
+    </div>
+
+    <div class="muni-card" style="border-top-color:var(--cyan)">
+      <h4>Pićan</h4>
+      <div class="muni-sub">Poduzetnička zona Tupljak · Rockwool</div>
+      <ul>
+        <li><span>Lokacija tvornice</span><strong>kotlina</strong></li>
+        <li><span>Magla / smog</span><strong>pretežni dio godine</strong></li>
+        <li><span>Meteorološki podaci</span><strong>iz 80-ih (Štrmac)</strong></li>
+        <li><span>Dimnjak 75 m: SO₂</span><strong>360 t/god</strong></li>
+        <li><span>Dimnjak 30 m: formaldehid</span><strong>32 t/god</strong></li>
+        <li><span>Dimnjak 10 m: krupne čestice</span><strong>bez PM oznake</strong></li>
+        <li><span>Aarhuška konvencija (2006.)</span><strong>kršenje čl. 1, 2, 4, 6, 7 i 8</strong></li>
+        <li><span>Izvor</span><strong>Mohorović 2018., str. 87–89</strong></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="quote" style="margin-top:2rem">
+    „Ako želite ozbiljan dosje koji Grad, inspekcija, Ministarstvo ili DORH ne mogu lako odbaciti kao 'internetsku priču', standard treba biti jednostavan: manje velikih riječi, više originalnih dokumenata, hashova, vremenskih oznaka, sirovih podataka, neovisnih mjerenja i precizno formuliranih pitanja."
+    <footer>— MARA/OFFF Završni forenzički dosje, 29. 09. 2026.</footer>
+  </div>
+</section>
+
+<section id="dokazni-okvir">
+  <h2>Četiri razine dokaznog okvira</h2>
+  <p>Svaka tvrdnja u ovom projektu razvrstana je u jednu od četiri razine.</p>
+  <div class="card-grid">
+    <div class="card" style="border-left:3px solid var(--green)">
+      <h4 style="color:var(--green);margin-top:0"><span class="evidence-level evl-dok">RAZINA 1</span> DOKUMENTIRANO</h4>
+      <p style="font-size:.88rem;color:var(--muted);margin:0">Primarni izvor postoji i provjerljiv je. Primjer: „HZJZ: 26.736 novooboljelih od raka u RH 2023."</p>
+    </div>
+    <div class="card" style="border-left:3px solid var(--accent)">
+      <h4 style="color:var(--accent);margin-top:0"><span class="evidence-level evl-prost">RAZINA 2</span> PROSTORNO POVEZANO</h4>
+      <p style="font-size:.88rem;color:var(--muted);margin:0">Naselje se nalazi X km od industrijskog postrojenja. Primjer: „Koromačno je 500 m od cementare."</p>
+    </div>
+    <div class="card" style="border-left:3px solid var(--amber)">
+      <h4 style="color:var(--amber);margin-top:0"><span class="evidence-level evl-meh">RAZINA 3</span> EKOLOŠKI MEHANIZAM</h4>
+      <p style="font-size:.88rem;color:var(--muted);margin:0">Postoji dokumentirana emisija / putanja vode / dominantni vjetar. Primjer: „Bura nosi emisije TE Plomin prema Vozilićima."</p>
+    </div>
+    <div class="card" style="border-left:3px solid var(--purple)">
+      <h4 style="color:var(--purple);margin-top:0"><span class="evidence-level evl-uzr">RAZINA 4</span> UZROČNOST</h4>
+      <p style="font-size:.88rem;color:var(--muted);margin:0"><strong>NIJE DOKAZANA / POTREBNO DALJNJE ISTRAŽIVANJE.</strong> Ne tvrdimo uzročnost bez epidemiološke studije koja to dokazuje.</p>
+    </div>
+  </div>
+</section>
+
+<section id="fotografije">
+  <h2>Dokumentarna građa</h2>
+  <p>Terenske fotografije, arhivski snimci i službena dokumentacija.</p>
+  <div class="gallery">
+    <div class="gallery-item">
+      <img src="arhiva_materijala/Dr.Lucijan_Mohorovic.jpg" alt="prim. dr. sc. Lucijan Mohorović">
+      <div class="caption"><h4>1. Prim. dr. sc. Lucijan Mohorović</h4><p>Liječnik, znanstvenik, građanski aktivist. 1935.–2023. Izvor: LC Labin.com / Glas Istre.</p></div>
+    </div>
+    <div class="gallery-item">
+      <img src="arhiva_materijala/koromacno_holcim.jpg" alt="Cementara Holcim Koromačno">
+      <div class="caption"><h4>2. Cementara Holcim, Koromačno</h4><p>Tvornica na samoj obali Raškog zaljeva, kamenolom iznad naselja. Kontinuitet od 1926.</p></div>
+    </div>
+    <div class="gallery-item">
+      <img src="arhiva_materijala/te2_plomin.jpg" alt="TE Plomin">
+      <div class="caption"><h4>3. TE Plomin 1 i 2</h4><p>Visoki dimnjak (340 m) i deponij ugljena. Fokus Mohorovićevih istraživanja o SO₂ i methemoglobinemiji.</p></div>
+    </div>
+    <div class="gallery-item">
+      <img src="arhiva_materijala/dolina_rase.jpg" alt="Dolina rijeke Raše">
+      <div class="caption"><h4>4. Dolina rijeke Raše</h4><p>Kanal i ušće u Raški zaljev — zamuljeni kanal, zapuštene ustave, miješanje slatke i slane vode.</p></div>
+    </div>
+    <div class="gallery-item">
+      <img src="arhiva_materijala/rockwool_pican.jpg" alt="Rockwool Potpićan">
+      <div class="caption"><h4>5. Rockwool, Potpićan</h4><p>Tvornica kamene vune u kotlini Pićanštine sklonoj temperaturnim inverzijama.</p></div>
+    </div>
+    <div class="gallery-item">
+      <img src="arhiva_materijala/labinska republika.jpg" alt="Labinska Republika II">
+      <div class="caption"><h4>6. Labinska Republika II</h4><p>Građani Labinštine s transparentom ispred cementare Holcim u Koromačnu, 2026.</p></div>
+    </div>
+    <div class="gallery-item">
+      <img src="arhiva_materijala/ulica.jpg" alt="Noćna blokada">
+      <div class="caption"><h4>7. Noćna blokada</h4><p>Građani zaustavljaju kamione ispred tvornice — kontinuitet borbe, 2026.</p></div>
+    </div>
+    <div class="gallery-item">
+      <img src="arhiva_materijala/za nasu djecu.jpg" alt="Lanac ljudi na plaži Koromačno">
+      <div class="caption"><h4>8. Lanac ljudi — Koromačno, 4. 10. 2026.</h4><p>„Za našu djecu. Za naš zrak. Za naše more. Za našu Istru. Za njihovu budućnost."</p></div>
+    </div>
+    <div class="gallery-item">
+      <img src="arhiva_materijala/fzzg_larta_mineralnih_sirovina.jpg" alt="Karta mineralnih sirovina IŽ">
+      <div class="caption"><h4>9. Karta mineralnih sirovina Istarske županije</h4><p>Službena karta Hrvatskog rudarskog zavoda — raspored ležišta ugljena, vapnenca i boksita.</p></div>
+    </div>
+    <div class="gallery-item">
+      <img src="arhiva_materijala/perpektivni_prikaz.jpg" alt="Perpektivni prikaz">
+      <div class="caption"><h4>10. Perpektivni prikaz</h4><p>Industrijska zona i okoliš — prostorni odnosi postrojenja i naselja.</p></div>
+    </div>
+    <div class="gallery-item">
+      <img src="arhiva_materijala/rudarsko_industrijski.jpg" alt="Rudarsko-industrijski kompleks">
+      <div class="caption"><h4>11. Rudarsko-industrijski kompleks</h4><p>Povijesni pregled rudarskih i industrijskih objekata Labinštine.</p></div>
+    </div>
+    <div class="gallery-item">
+      <img src="arhiva_materijala/iur.jpg" alt="IUR dokumentacija">
+      <div class="caption"><h4>12. IUR dokumentacija</h4><p>Industrijski izvještaji i registri onečišćavanja.</p></div>
+    </div>
+    <div class="gallery-item">
+      <img src="arhiva_materijala/matea_laura_ileana_zeljko.jpg" alt="Matea, Laura, Ileana, Željko">
+      <div class="caption"><h4>13. Na terenu</h4><p>Dr. sc. Matea Vlatković, Laura Mohorović Uhač, Ileana Dobrić, Željko Bratić — 7. 11. 2026.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="novinski-clanak">
+  <h2>Glas Istre, 13. studenog 2013.</h2>
+  <p>Mohorovićev vlastiti tekst u službenom listu, s datumom i potpisom.</p>
+
+  <div class="newspaper-frame">
+    <h4>Glas Istre · novosti · stranica 4 · srijeda, 13. studenog 2013.</h4>
+    <div class="article-title">Za Plomin 3 treba obavezno izraditi procjenu utjecaja na zdravlje ljudi</div>
+    <div class="article-meta">Autor: prim. dr. sc. Lucijan Mohorović · potpisan na kraju teksta</div>
+    <div class="article-text">
+      <p><strong>„Dugogodišnjim sagorijevanjem ugljena u TE Plomin 1 i 2 stvoren je deponij s više od milijun tona radioaktivnog krutog otpada (šljake i pepela), gdje je koncentracija radioaktivnosti četiri puta veća nego u nesagorjelom ugljenu, a koji čak nije klasificiran kao opasni (radioaktivni) otpad."</strong></p>
+      <p style="margin-top:1rem">„Osnivanje Agencije za zdrav okoliš potvrdilo bi spremnost Istarske županije da prva realizira jednu od obveza koju je Hrvatska preuzela prije ulaska u EU."</p>
+      <p style="margin-top:1rem">„U istočnoj Istri visoka prirodna radioaktivnost... aktivnost urana 238 iznosi 300 Bq/kg i 10 do 15 puta viša je od prosjeka aktivnosti ugljena u cijelom svijetu."</p>
+      <p style="margin-top:1rem">„Zaključak: TE na plin u našim je uvjetima iz ekoloških, ekonomskih i zdravstvenih razloga neusporedivo u prednosti!"</p>
+    </div>
+  </div>
+
+  <p style="color:var(--muted);font-size:.88rem">Trinaest godina kasnije (2026.), na istom području, građani Labinštine i dalje stoje ispred dimnjaka — ovaj put ispred cementare Holcim u Koromačnu. Agencija za zdrav okoliš koju je Mohorović predlagao nikad nije osnovana.</p>
+</section>
+
+<section id="uzorkovanje">
+  <h2>Zahtjev za neovisno uzorkovanje — od samog početka KOdeCO slučaja</h2>
+  <p class="lead">Od samog početka slučaja KOdeCO, <strong>jedini zabilježeni i u medijima objavljeni zahtjev za neovisnim uzorkovanjem vode, tla i okoliša</strong> — s detaljno razrađenim planom iz tehničkih, pravnih i sigurnosnih razloga — dokumentiran je kroz dosje-koromačno i suradnju s dr. sc. Mateom Vlatković te angažiranjem tima iz susjedne Slovenije.</p>
+  <p>Do uzorkovanja nije došlo. No Bratić je nastavio zahtijevati od svih službi, medija i vlasti da se općine Labinštine i Istarska županija dogovore o preraspodjeli troškova uzorkovanja za okolicu Koromačna (Holcim tvornica) i Pazina (firma Sekundar, gdje se očito presitinjava otpad iz Gospića).</p>
+  <p><strong>Začuđujuće je da nitko drugi nije podržao ovaj zahtjev</strong> niti ga je u vlastitim inicijativama i zahtjevima tražio — nebitno tko stoji iza toga. Nitko nije ostvario da se utvrdi je li već došlo do zagađenja. A promet se i dalje zaustavlja radi toga cilja.</p>
+  <p>Konkretan rezultat testiranja uzoraka vode, tla i okoliša dao bi prvu smjernicu koja bi bila podrška ljudima-borcima na ulici i pješačkom prijelazu, kao i vladajućima opravdanje da i oni pritisnu tvornicu cementa — te da se ovaj slučaj ne razvlači mjesecima bez ikakvog pomaka.</p>
+  <p style="font-size:.88rem;color:var(--muted);margin-top:1rem"><strong>Dokumentirano:</strong> <a href="https://github.com/Zeljk018Bratic/dosje-koromacno/blob/main/docs/Uzorkovanje/PROTOKOL_UZORKOVANJE_SLO_TIM.md" target="_blank" rel="noopener" style="color:var(--accent)">PROTOKOL_UZORKOVANJE_SLO_TIM.md</a> — commit c38bca0, listopad 2026. Interni protokol za slovenski terenski tim, ISO/IEC 17025 akreditacija, Chain of Custody.</p>
+</section>
+
+<section id="kodeco">
+  <h2>KOdeCO</h2>
+  <p>Dok se javna pažnja i prosvjedi fokusiraju na projekt KOdeCO (hvatanje i skladištenje CO₂, projekt ID 101133120, potpora CINEA <strong>116.926.000 EUR</strong>), cijeli niz kroničnih infrastrukturnih problema ostaje izvan fokusa — upravo onih koje je dr. Mohorović dokumentirao trideset godina.</p>
+
+  <div class="card">
+    <h3 style="margin-top:0">Što se zanemaruje dok traje buka oko KOdeCO-a</h3>
+    <ul style="padding-left:1.5rem;color:#c9d1d9">
+      <li><strong>Kanal rijeke Raše:</strong> neodržavanje melioracijskog sustava, zamuljivanje korita, nakupljanje organskog i industrijskog taloga prema Raškom zaljevu.</li>
+      <li><strong>Neplanska gradnja bez kanalizacije:</strong> stotine novih kuća za odmor s bazenima u unutrašnjosti Labinštine (Sveta Nedelja, Kršan, okolica Labina) oslanjaju se na septičke jame u propusnom kršu.</li>
+      <li><strong>Sezonski udar na more:</strong> vršna ljetna opterećenja hotelskih i turističkih kompleksa (Rabac i obalni pojas) na sustav odvodnje i pročišćavanja.</li>
+      <li><strong>Kumulativni učinak:</strong> TE Plomin + Holcim + Rockwool + Vapnara + stari rudnici + nova apartmanizacija — nema cjelovite prostorno-zdravstvene studije za cijelu Labinštinu.</li>
+      <li><strong>Zagušen glas struke:</strong> polarizacija u kojoj glasne skupine dominiraju medijskim prostorom bez cjelovite strategije.</li>
+      <li><strong>Nedostatak uzorkovanja:</strong> od samog početka slučaja KOdeCO, jedini zabilježeni i u medijima objavljeni zahtjev za neovisnim uzorkovanjem vode, tla i okoliša — s detaljno razrađenim planom iz tehničkih, pravnih i sigurnosnih razloga — dokumentiran kroz dosje-koromačno, nije realiziran. Nitko drugi nije ostvario da se utvrdi je li već došlo do zagađenja.</li>
+    </ul>
+  </div>
+
+  <div class="quote">
+    „Za Plomin 3 treba obavezno izraditi procjenu utjecaja na zdravlje ljudi."
+    <footer>— prim. dr. sc. Lucijan Mohorović, Glas Istre, 13. studenog 2013.</footer>
+  </div>
+</section>
+
+<section id="izvori">
+  <h2>Izvori</h2>
+
+  <h3>Znanstveni radovi dr. Mohorovića</h3>
+  <ul style="padding-left:1.5rem;color:#c9d1d9">
+    <li><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3037049/" target="_blank" rel="noopener" style="color:var(--accent)">PMC3037049 — Pregnancy Loss and Maternal Methemoglobin Levels (2010.)</a></li>
+    <li>Environmental Health Perspectives (2003.) — The level of maternal methemoglobin during pregnancy</li>
+    <li>Early Human Development (2004.) — First two months of pregnancy — critical time</li>
+    <li>Medical Hypotheses (2007.) — DOI: 10.1016/j.mehy.2006.09.053</li>
+    <li>BMC Pediatrics (2011.) — Brain iron accumulation (koautorica A. Lavezzi, Milano)</li>
+    <li>Alzheimer's & Dementia (2013.) — Methemoglobin Catabolism and Alzheimer Disease</li>
+    <li>J Environ Anal Chem (2015.) — Ferric Iron Brain Deposition</li>
+    <li>J Systems and Integrative Neuroscience (2017.) — Methemoglobinemia as biomarker</li>
+    <li>ResearchGate profil: <em>Lucijan Mohorovic</em> (51 rad)</li>
+  </ul>
+
+  <h3>Knjige (tiskana izdanja)</h3>
+  <ul style="padding-left:1.5rem;color:#c9d1d9">
+    <li><strong>1995.</strong> Putokaz istarske povijesne zbiljnosti — zdravstvo u prošlosti (Labin)</li>
+    <li><strong>2014.</strong> Socijalna komponenta zdravstvene zaštite Labina (ZiGO, Rijeka)</li>
+    <li><strong>2018.</strong> Građanska inicijativa Labina i Istre — 24 godine djelovanja (Labin) · <a href="https://www.skpu.hr/uploads/files/KNJIGA%20MohorovicHrvatsko%20Engleski%20IMPRESUM%2019%2011%202018.pdf" target="_blank" rel="noopener" style="color:var(--accent)">PDF na skpu.hr</a></li>
+  </ul>
+
+  <h3>Javnozdravstvene institucije i službeni podaci</h3>
+  <ul style="padding-left:1.5rem;color:#c9d1d9">
+    <li><a href="https://www.hzjz.hr/tag/registar-za-rak/" target="_blank" rel="noopener" style="color:var(--accent)">📊 HZJZ — Registar za rak</a></li>
+    <li><a href="https://www.hzjz.hr/sluzba-epidemiologija-prevencija-nezaraznih-bolesti/odjel-za-maligne-bolesti/" target="_blank" rel="noopener" style="color:var(--accent)">📊 HZJZ — Odjel za maligne bolesti</a></li>
+    <li><a href="https://www.hzjz.hr/hrvatski-zdravstveno-statisticki-ljetopis/" target="_blank" rel="noopener" style="color:var(--accent)">📊 HZJZ — Zdravstveno-statistički ljetopis</a></li>
+    <li><a href="https://podaci.dzs.hr/hr/podaci/stanovnistvo/prirodno-kretanje-stanovnistva/" target="_blank" rel="noopener" style="color:var(--accent)">📊 DZS — Prirodno kretanje stanovništva</a></li>
+    <li><a href="https://www.nzzjziz.hr/programi/detaljno/statisticki-podaci#content" target="_blank" rel="noopener" style="color:var(--accent)">📊 NZZJZIZ — Statistički podaci (Istarska županija)</a></li>
+  </ul>
+
+  <h3>Medijski izvori</h3>
+  <ul style="padding-left:1.5rem;color:#c9d1d9">
+    <li><a href="https://labin.com/vijesti/nagrada-grada-labina-za-zivotno-djelo-2020-primdrsc-lucijan-mohorovic-80333" target="_blank" rel="noopener" style="color:var(--accent)">LC Labin.com — Nagrada Grada Labina za životno djelo 2020.</a></li>
+    <li><a href="https://www.glasistre.hr/kultura/knjiga-drsc-lucijana-mohorovica-objavljena-na-mreznim-stranicama-581866" target="_blank" rel="noopener" style="color:var(--accent)">Glas Istre — Knjiga dr. sc. Lucijana Mohorovića objavljena na mrežnim stranicama</a></li>
+    <li>Glas Istre — Odlazak prim. dr. sc. Lucijana Mohorovića (2023.)</li>
+    <li>Istrapedia — <em>Mohorović, Lucijan</em> (biografija i bibliografija)</li>
+  </ul>
+
+  <h3>Povezani forenzički dosje</h3>
+  <ul style="padding-left:1.5rem;color:#c9d1d9">
+    <li><a href="https://zeljk018bratic.github.io/dosje-koromacno/" target="_blank" rel="noopener" style="color:var(--accent)">Dosje Koromačno — interaktivni portal</a></li>
+    <li><a href="https://github.com/Zeljk018Bratic/dosje-koromacno" target="_blank" rel="noopener" style="color:var(--accent)">GitHub repozitorij — javna matrica dokaza (186 zapisa)</a></li>
+    <li><a href="https://github.com/Zeljk018Bratic/open-fiscal-forensics" target="_blank" rel="noopener" style="color:var(--accent)">Open Fiscal Forensics — građanski audit alat</a></li>
+    <li><a href="https://github.com/Zeljk018Bratic/dosje-koromacno/blob/main/docs/Uzorkovanje/PROTOKOL_UZORKOVANJE_SLO_TIM.md" target="_blank" rel="noopener" style="color:var(--accent)">PROTOKOL_UZORKOVANJE_SLO_TIM.md — commit c38bca0, listopad 2026.</a></li>
+  </ul>
+</section>
+
+</main>
+
+<footer class="page-footer">
+  <p><strong>Labinština ispod površine</strong> · Dokumentarni projekt u spomen prim. dr. sc. Lucijanu Mohoroviću (1935.–2023.)</p>
+  <p style="margin-top:.6rem">Posveta: Dr. sc. Matea Vlatković · Laura Mohorović Uhač · Ileana Dobrić · Milena Blazina · Nikola Tomić · Željko Bratić · 7. 11. 2026.</p>
+  <p style="margin-top:.6rem">© 2026 · Svi dokumenti i podaci prikupljeni su iz javnih izvora i/ili vlastitih zapisa. Ovo nije pravni ni medicinski savjet.</p>
+  <p style="margin-top:.6rem">Izvor portala: <a href="https://zeljk018bratic.github.io/dosje-koromacno/">dosje-koromacno</a></p>
+</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+const map = L.map('map').setView([45.095, 14.125], 11);
+L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png',{
+  attribution:'© OpenStreetMap © CARTO', subdomains:'abcd', maxZoom: 19
+}).addTo(map);
+
+function marker(lat,lng,color,title,desc){
+  return L.circleMarker([lat,lng],{
+    radius:9, fillColor:color, color:'#fff', weight:1.5, opacity:1, fillOpacity:.85
+  }).bindPopup('<strong>'+title+'</strong><br><span style="color:#8b949e;font-size:.83rem">'+desc+'</span>');
+}
+
+const layers={
+  industrija: L.layerGroup([
+    marker(45.1381,14.1653,'#f85149','TE Plomin (1 i 2)','Termoelektrana na ugljen. Fokus Mohorovićevih radova o SO₂ i methemoglobinemiji. Deponij >1 mil. tona radioaktivnog pepela.'),
+    marker(44.9715,14.1189,'#f85149','Cementara Holcim (Koromačno)','Proizvodnja cementa i spaljivanje RDF/SRF otpada uz samu obalu. KOdeCO projekt.'),
+    marker(45.1745,14.0882,'#f85149','Rockwool (Potpićan)','Tvornica kamene vune u kotlini sklonoj temperaturnim inverzijama. SO₂ 360 t/god, formaldehid 32 t/god.'),
+    marker(45.0718,14.0415,'#f85149','Vapnara Most Raša','Eksploatacija i prerada vapnenca na ulazu u dolinu Raše.')
+  ]),
+  vode: L.layerGroup([
+    marker(45.0685,14.0510,'#58a6ff','Izvori Fonte Gaja i Kokoti','Ključni vodozahvati pitke vode u krškom podzemlju.'),
+    marker(45.0550,14.0480,'#58a6ff','Kanal rijeke Raše','Melioracijski kanal opterećen muljem i slivnim vodama.'),
+    marker(45.0320,14.0550,'#58a6ff','Ušće Raše / Raški zaljev','Završna točka sliva — miješanje slatkih krških voda i mora.')
+  ]),
+  rudnici: L.layerGroup([
+    marker(45.0980,14.1050,'#3fb950','Rudnički bazen Vinež–Labin–Raša','Mreža podzemnih potkopa i okana — utječe na kretanje podzemnih voda.'),
+    marker(45.1150,14.0950,'#3fb950','Okno Potpićan','Povijesni rudarski horizonti u kotlini Pićanštine.'),
+    marker(45.1300,14.1400,'#3fb950','Podlabinska zona','Separacija i teretna luka — povijesni transport ugljena.')
+  ]),
+  komunalno: L.layerGroup([
+    marker(45.0785,14.1565,'#f0883e','Rabac — obalni turistički pojas','Visoko ljetno opterećenje kanalizacije i ispusta u more.'),
+    marker(45.1150,14.1150,'#f0883e','Zona apartmanizacije (Sv. Nedelja)','Neplanska gradnja vila s bazenima na septičkim jamama u kršu.'),
+    marker(45.0850,14.1220,'#f0883e','KOdeCO / Labin','Aktualni fokus javnosti — CCS projekt, 116,9 mil. € EU potpore.')
+  ]),
+  zdravlje: L.layerGroup([
+    marker(45.1381,14.1653,'#bc8cff','Plomin i Vozilići','Zona izravnog utjecaja TE Plomin — SO₂, methemoglobinemija. PNM 35,51‰.'),
+    marker(44.9715,14.1189,'#bc8cff','Koromačno','Dugogodišnja izloženost emisijama cementare i spaljivanju otpada.'),
+    marker(45.1745,14.0882,'#bc8cff','Potpićan / Pićanština','Kotlinska mikroklima + Rockwool — inverzije, formaldehid, vlakna.'),
+    marker(45.0980,14.1050,'#bc8cff','Labin, Vinež, Raša','Kumulativni učinak rudarstva, prometa i industrije. Rak 265→275/100.000.')
+  ])
+};
+Object.values(layers).forEach(l=>l.addTo(map));
+
+document.querySelectorAll('.layer-btn').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    const name=btn.dataset.layer;
+    btn.classList.toggle('active');
+    if(map.hasLayer(layers[name])) map.removeLayer(layers[name]);
+    else map.addLayer(layers[name]);
+  });
+});
+
+Chart.defaults.color='#c9d1d9';
+Chart.defaults.font.family="'Inter', sans-serif";
+
+new Chart(document.getElementById('chartTrend'),{
+  type:'line',
+  data:{labels:['2021.','2022.','2023.'],datasets:[{
+    label:'Novooboljeli od raka u RH',data:[24834,26105,26736],
+    borderColor:'#58a6ff',backgroundColor:'rgba(88,166,255,.15)',fill:true,tension:0.3,pointRadius:6,pointBackgroundColor:'#58a6ff'
+  }]},
+  options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{position:'bottom'}},scales:{y:{beginAtZero:false,min:23000,title:{display:true,text:'Broj novooboljelih'},grid:{color:'rgba(255,255,255,.05)'}},x:{grid:{display:false}}}}
+});
+
+new Chart(document.getElementById('chartSijela'),{
+  type:'bar',
+  data:{labels:['Prostata/Dojka','Pluća','Debelo crijevo','Mokraćni mjehur','Bubreg','Tijelo maternice','Štitnjača'],datasets:[
+    {label:'Muškarci',data:[2927,2388,2262,753,662,0,0],backgroundColor:'#58a6ff'},
+    {label:'Žene',data:[3293,1306,1558,0,0,850,659],backgroundColor:'#bc8cff'}
+  ]},
+  options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{position:'bottom'}},scales:{y:{beginAtZero:true,title:{display:true,text:'Broj novooboljelih (2023.)'},grid:{color:'rgba(255,255,255,.05)'}},x:{grid:{display:false},ticks:{maxRotation:45}}}}
+});
+
+new Chart(document.getElementById('chartPNM'),{
+  type:'bar',
+  data:{labels:['Labinština','Hrvatska'],datasets:[{
+    label:'PNM (‰)',data:[35.51,11.6],backgroundColor:['#f85149','#58a6ff']
+  }]},
+  options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false},title:{display:true,text:'Perinatalni mortalitet 1987.–1989. (N=704)',color:'#8b949e',font:{size:12}}},scales:{y:{beginAtZero:true,max:45,title:{display:true,text:'‰'},grid:{color:'rgba(255,255,255,.05)'}},x:{grid:{display:false}}}}
+});
+
+new Chart(document.getElementById('chartRak'),{
+  type:'line',
+  data:{labels:['1962.','1971.','1981.'],datasets:[
+    {label:'Labin (indeks)',data:[100,178,275],borderColor:'#f85149',backgroundColor:'rgba(248,81,73,.1)',fill:true,tension:0.3,pointRadius:5},
+    {label:'Rovinj (indeks)',data:[100,261,265],borderColor:'#f778ba',backgroundColor:'rgba(247,120,186,.08)',fill:false,tension:0.3,pointRadius:4},
+    {label:'Pazin (indeks)',data:[100,125,239],borderColor:'#bc8cff',backgroundColor:'rgba(188,140,255,.08)',fill:false,tension:0.3,pointRadius:4},
+    {label:'Istra (indeks)',data:[100,144,211],borderColor:'#58a6ff',backgroundColor:'rgba(88,166,255,.1)',fill:true,tension:0.3,pointRadius:5},
+    {label:'RH (indeks)',data:[100,134,179],borderColor:'#3fb950',backgroundColor:'rgba(63,185,80,.1)',fill:true,tension:0.3,pointRadius:5}
+  ]},
+  options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{position:'bottom'}},scales:{y:{beginAtZero:true,max:300,title:{display:true,text:'Indeks (1962.=100)'},grid:{color:'rgba(255,255,255,.05)'}},x:{grid:{display:false}}}}
+});
+
+new Chart(document.getElementById('chartRockwool'),{
+  type:'bar',
+  data:{labels:['SO₂','NOₓ','NH₃','PM','Fenoli','Formaldehid','H₂S'],datasets:[{
+    label:'tone/god',data:[360,148,216,171,47,32,1],backgroundColor:'#f0883e'
+  }]},
+  options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false},title:{display:true,text:'Rockwool Potpićan — godišnje emisije',color:'#8b949e',font:{size:12}}},scales:{y:{beginAtZero:true,title:{display:true,text:'tone/god'},grid:{color:'rgba(255,255,255,.05)'}},x:{grid:{display:false},ticks:{maxRotation:30}}}}
+});
+
+new Chart(document.getElementById('chartPearson'),{
+  type:'bar',
+  data:{labels:['SO₂ 1.mj. → DG novor.','SO₂ 1.mj. → gestacija','SO₂ cijela → DG majke','SO₂ cijela → DG novor.'],datasets:[{
+    label:'r (Pearson)',data:[0.1519,-0.0914,0.1547,-0.0387],backgroundColor:['#f85149','#58a6ff','#bc8cff','#f0883e']
+  }]},
+  options:{indexAxis:'y',responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false},title:{display:true,text:'Korelacija SO₂ × ishod trudnoće (N=704)',color:'#8b949e',font:{size:12}}},scales:{x:{beginAtZero:false,min:-0.15,max:0.2,title:{display:true,text:'r koeficijent'},grid:{color:'rgba(255,255,255,.05)'}},y:{grid:{display:false}}}}
+});
+
+new Chart(document.getElementById('chartLokalizacija1981'),{
+  type:'doughnut',
+  data:{
+    labels:['Probavni organi (31%)','Dišni organi (27%)','Urogenitalni org. (15%)','Ostali org. (13%)','Dojka (5%)','Hemoblastoze (5%)','Kosti i koža (4%)'],
+    datasets:[{
+      data:[31,27,15,13,5,5,4],
+      backgroundColor:['#58a6ff','#39d2c0','#f85149','#bc8cff','#3fb950','#f0883e','#f778ba'],
+      borderColor:'#151a26',
+      borderWidth:2
+    }]
+  },
+  options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{position:'right',labels:{boxWidth:12,font:{size:11}}}}}
+});
+
+new Chart(document.getElementById('chartMalignomi9901'),{
+  type:'line',
+  data:{
+    labels:['1999.','2000.','2001.'],
+    datasets:[
+      {label:'Istra — pobol (/100.000)',data:[464.42,461.07,479.53],borderColor:'#f85149',tension:0.25,pointRadius:5},
+      {label:'RH — pobol (/100.000)',data:[446.3,472.3,444.8],borderColor:'#58a6ff',tension:0.25,pointRadius:5},
+      {label:'Istra — pomor (/100.000)',data:[270.13,268.2,263.8],borderColor:'#f0883e',tension:0.25,pointRadius:5},
+      {label:'RH — pomor (/100.000)',data:[260.93,263.8,264.2],borderColor:'#3fb950',tension:0.25,pointRadius:5}
+    ]
+  },
+  options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{position:'bottom'}},scales:{y:{beginAtZero:false,min:200,title:{display:true,text:'/100.000 st.'},grid:{color:'rgba(255,255,255,.05)'}},x:{grid:{display:false}}}}
+});
+
+document.querySelectorAll('.biblio-filter button').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    document.querySelectorAll('.biblio-filter button').forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active');
+    const filter=btn.dataset.filter;
+    document.querySelectorAll('.biblio-table tbody tr').forEach(row=>{
+      if(filter==='all'||row.dataset.phase===filter){
+        row.style.display='';
+      }else{
+        row.style.display='none';
+      }
+    });
+  });
+});
+</script>
+</body>
+</html>
