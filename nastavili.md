@@ -1,4 +1,4 @@
-# DOSJE KOROMAČNO — MASTER INDEX
+﻿# DOSJE KOROMAČNO — MASTER INDEX
 
 **Stanje presjeka:** 02.12.2026.
 **Repozitorij:** [Zeljk018Bratic/dosje-koromacno](https://github.com/Zeljk018Bratic/dosje-koromacno)
@@ -17,6 +17,7 @@ Ovaj indeks sažima glavne pravne, forenzičke, mjerne i arhivske niti te upuću
 | **DIRH** | Prijava/ZPPI 08.10.2026.; dopune 09.–10.10.; poseban zahtjev o vozilima 10.10.2026. | Podnesci i SHA-256 potvrde slanja postoje. U starijoj evidenciji rok za obavijest o utvrđenom stanju bio je 07.11.2026.; u novijim zahtjevima dostupnost zapisnika i laboratorijskih nalaza ostaje otvorena. E-135 bilježi odbijanje uvida u laboratorijske nalaze; HZ-2026-012 čeka odgovor nakon preciziranja 13.11. | `docs/Slanje_Dokaza_08-10-2026/`; `docs/Slanje_Dokaza_09_10_2026/`; `docs/pravni-akti/2026-10-10_HITNA_PRIJAVA_DIRH_EVIDENCIJA_VOZILA.md`; Excel evidencija ZPPI |
 | **SOA** | Prijava ugroze nacionalne sigurnosti 09.10.2026. (E-027), tema Sr-90 / Gospić | Slanje i hash podneska zabilježeni. U dostupnom registru nema potvrde primitka ni odgovora. Ne zaključivati o postupanju ili šutnji bez akta. | `docs/Slanje_Dokaza_09_10_2026/README.md`; `docs/evidence/Evidence_Matrix_CANON_v2.csv` |
 | **FZOEU / MZOZT — sanacija Gospić** | Odluka Vlade 10.09.2026., KLASA `022-03/26-04/400`, URBROJ u aktu naveden kao `50301-05/31-26-3` (na dnu dokumenta zabilježena je razlika `...-2`); produljenje 22.10. do 24.11.2026. | E-165 bilježi da je rok istekao, a izvršenje čišćenja nije potvrđeno u evidenciji do 29.11. Potrebna je nova provjera izvornim odgovorom / zapisnikom. | `docs/zppi_fzoeu/`; E-164–E-172 u CANON v2 |
+| **ZPPI-28 / ZPPI-29 / ZPPI-30 (civilna zastita)** | ZPPI-28 odgovor 14.12.2026. (E-187); ZPPI-29/30 podneseni 16.12.2026. (E-192-E-197) | GRESKA U SLANJU ZPPI-29: izvorni (E-192) upucen Opcini Rasi umjesto IZ; naknadni dopis (E-193/E-194) nalaze prosljedivanje po cl. 23. st. 5. ZPPI, rok 24.12.2026. Izravni zahtjev IZ: prostorno@zpuiz.hr (E-196) + sluzbeni kanal pristupinfo@istra-istria.hr / denis.stipanov@vziz.hr / pug@istra-istria.hr (E-195). ZPPI-30 (Procjena rizika Rasa) E-197. Kljucni trag (E-187 t.4): Vanjski plan usvojila IZ, provedbu vodi Rasa, Labin samo izvor interventnih snaga; Denis Stipanov (voditelj Sluzbe CZ IZ) bio clan radne skupine Labina. | `docs/ZPPI-28/`; `docs/ZPPI-29/`; `docs/ZPPI-30/`; E-187 kao pravni temelj |
 
 ### Relevantne pravne oznake iz postojećih podnesaka
 
