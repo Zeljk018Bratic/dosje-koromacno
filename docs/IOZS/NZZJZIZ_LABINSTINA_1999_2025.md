@@ -1,0 +1,3006 @@
+# NZZJZIŽ Godišnjaci (1999.–2025.) — Izvadak za Ispostavu Labin i Labinštinu
+
+## Godina: 1999 — `Izvješća_o_zdravstvenom_stanju_1999\1999_1.pdf`
+- Str. 9: `Labin 25 500 25 983 26 369`
+## Godina: 1999 — `Izvješća_o_zdravstvenom_stanju_1999\1999_2.pdf`
+- Str. 11: `bolesnika (Opća bolnica Pula, stacionar Doma zdravlja Labin i Pazin) u 1999.`
+- Str. 11: `DZ Labin`
+- Str. 11: `X Bolesti dišnog sustava 2 007 16 52 2 075 9,6`
+- Str. 11: `u perinatalnom razdoblju`
+- Str. 14: `2.12. Pobol evidentiran u stacionaru Doma zdravlja Labin u 1999. godini`
+- Str. 14: `X Bolesti dišnog sustava 16 9,7 234`
+- Str. 14: `XVI Određena stanja nastala u perinatalnom razdoblju -- -`
+## Godina: 1999 — `Izvješća_o_zdravstvenom_stanju_1999\1999_3.pdf`
+- Str. 3: `BUJE BUZET LABIN PAZIN PORE Č PULA ROVINJ`
+- Str. 6: `Labin -1`
+- Str. 7: `UKUPNO RESPIRATORNA`
+- Str. 7: `Labin 7 26,5 7 26,5 - -`
+## Godina: 1999 — `Izvješća_o_zdravstvenom_stanju_1999\1999_4.pdf`
+- Str. 3: `DOM ZDRAVLJA LABIN Labin Sv. Mikule 2`
+- Str. 3: `LJEKARNA “KAŠTEL” PAZIN Pazin Šetalište pazinske gimnazije bb`
+- Str. 3: `LJEKARNA “PULA” PULA Pula Matka Laginje 1`
+- Str. 3: `LJEKARNA “UMAG” UMAG Buje Partizanska bb`
+- Str. 3: `Labin Kature II 7/7`
+- Str. 3: `LJEKARNE TRIPOLSKI OSIJEK Ljekarna Pula Pula Skopljanska 28`
+- Str. 3: `LJEKARNIČKA JEDINICA I LJEKARNE “KIRINČIĆ -`
+- Str. 3: `LJEKARNA “ŠKOKO” UMAG Umag Trgova čka 11`
+- Str. 3: `LJEKARNIČKA JEDINICA I LJEKARNE "GHETALDUS-O“`
+- Str. 6: `županija Ukupno Buje Buzet Labin Novigrad Pazin Pore č Pula Rovinj Umag ukupno`
+- Str. 6: `Ukupno Buje Buzet Labin Novigrad Pazin Pore č Pula Rovinj Umag ukupno`
+- Str. 7: `Ukupno Buje Buzet Labin Novigrad Pazin Pore č Pula Rovinj Umag Ukupno`
+- Str. 7: `LJEKARNE 19 14- 1 2- 11 7 11 5`
+- Str. 7: `Ukupno Buje Buzet Labin Novigrad Pazin Pore č Pula Rovinj Umag Ukupno`
+- Str. 7: `LJEKARNE 42 - 11 - - --- - 2`
+- Str. 8: `Dom zdravlja Labin 107 72 166 1 2 9 38 - 7 28`
+- Str. 8: `Ljekarna “Kaštel”`
+- Str. 8: `Ljekarna “Pula” a 44 28 - - 17- 29 - 106`
+- Str. 8: `Ljekarna “Umag”`
+- Str. 8: `kući "Kature" Labin`
+- Str. 8: `Ljekarna Pula`
+- Str. 8: `Ljekarna Tripolski`
+- Str. 8: `Ljekarnička jedinica`
+- Str. 8: `i Ljekarna “Kirinčić-`
+- Str. 8: `Ljekarna "Škoko"`
+- Str. 8: `Ljekarnička jedinica`
+- Str. 8: `i Ljekarne`
+- Str. 10: `BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG ŽELJEZN.`
+- Str. 12: `Labin`
+- Str. 12: `Ljekarna`
+- Str. 12: `Ljekarn. jedinica`
+- Str. 12: `i Ljekarna`
+- Str. 12: `Ljekarna`
+- Str. 12: `Ljekarnička`
+- Str. 13: `DJELATNICI Sprema UKUPNO BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG ŽELJEZN.`
+- Str. 14: `BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG ŽELJEZN.`
+- Str. 14: `Dom zdravlja Labin 11 --`
+- Str. 14: `Ljekarna "Kaštel" Pazin 3 3 - -`
+- Str. 14: `Ljekarna "Pula" Pula 17 17- -`
+- Str. 14: `Ljekarna "Umag" Umag 8 8 - -`
+## Godina: 1999 — `Izvješća_o_zdravstvenom_stanju_1999\1999_5.pdf`
+- Str. 4: `Labin 8 1 1 - 7 6`
+- Str. 4: `Kršan 3 - - - 1 -`
+- Str. 4: `Raša 1 - - - 1 -`
+- Str. 4: `Labinci`
+- Str. 8: `LABIN 8 831 5 5 975 5`
+- Str. 11: `LABIN 12 754 59 8 773 59`
+- Str. 12: `LABIN 72 524 493 42 411 493`
+- Str. 13: `LABIN 23 531 726 10 142 725`
+- Str. 14: `Labin 11 208 174 5 775`
+- Str. 14: `BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG ŽMINJ`
+- Str. 14: `BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 15: `BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG ŽMINJ`
+- Str. 15: `Labin 10,6 19,9 20,6 22,5 20,0 46,5`
+- Str. 18: `Labin 470 120 189 32 4`
+- Str. 18: `Labin 4 573 740 2 180 395 11 80`
+- Str. 19: `Labin 12 522 1 698 5 073 1 168 599 2 085`
+- Str. 19: `Labin 1 809 237 276 334 263 305`
+- Str. 20: `Novorođenčetu Dojen četu Kroni čnom`
+- Str. 20: `Labin 6 823 137 408 47 616 144 5 380 91`
+- Str. 20: `BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 21: `Labin 187 171 11 16 5 - - 1 067 26`
+## Godina: 1999 — `Izvješća_o_zdravstvenom_stanju_1999\1999_6.pdf`
+- Str. 5: `Ukupno Opća bolnicaPula StacionarLabin StacionarPazin Bolnica "Prim. dr. M.Horvat" Rovinj`
+- Str. 5: `godišnja 268 310 311 307 315 172`
+- Str. 6: `Dnevna Godišnja LIJE ČENJA`
+- Str. 6: `DZ LABIN OB PULA DZ UMAG*`
+- Str. 6: `Izračunato: Labin-6 radnih dana tjedno, 2 dijalize po aparatu dnevno (maksimalni mogući broj hemodijaliza`
+- Str. 6: `godišnje - 4 368); Pula-6 radnih dana tjedno, 3 dijalize po aparatu dnevno (maksimalni mogući broj hemodijaliza`
+- Str. 6: `godišnje - 24 024); Umag-maksimalni mogući broj hemodijaliza godišnje-4600 .`
+## Godina: 2000 — `Izvješća_o_zdravstvenom_stanju_2000\2000_1.pdf`
+- Str. 9: `Labin 25 500 25 983 264 18`
+- Str. 10: `b.o.Labin-uk 173 322 -149 53,7% 177,7 311,0 -133,3 57,6%`
+- Str. 10: `grad Labin 97 148 -51 65,5% 107,7 142,3 -34,7 76,0%`
+- Str. 10: `Kršan 27 39 -12 69,2% 25,3 39,3 -14,0 63,7%`
+- Str. 10: `Pićan 22 31 -9 71,0% 16,0 24,3 -8,3 64,7%`
+- Str. 10: `Raša 16 61 -45 26,2% 17,3 57,7 -40,7 30,3%`
+- Str. 10: `Kaštelir -Labinci 9 16 -7 56,3% 8,7 14,7 -6,0 65,0%`
+## Godina: 2000 — `Izvješća_o_zdravstvenom_stanju_2000\2000_3.pdf`
+- Str. 3: `BUJE BUZET LABIN PAZIN PORE Č PULA ROVINJ`
+- Str. 6: `Labin -1`
+- Str. 7: `UKUPNO RESPIRATORNA`
+- Str. 7: `Labin 5 18,9 4 15,1 1 3,8`
+## Godina: 2000 — `Izvješća_o_zdravstvenom_stanju_2000\2000_4.pdf`
+- Str. 3: `DOM ZDRAVLJA LABIN Labin Sv. Mikule 2`
+- Str. 3: `LJEKARNA “KAŠTEL” PAZIN Pazin Šetalište pazinske gimnazije bb`
+- Str. 3: `LJEKARNA “PULA” PULA Pula Matka Laginje 1`
+- Str. 3: `LJEKARNA “UMAG” UMAG Buje Partizanska bb`
+- Str. 3: `Labin Kature II 7/7`
+- Str. 3: `LJEKARNIČKA JEDINICA I LJEKARNE “KIRINČIĆ -`
+- Str. 3: `LJEKARNA “ŠKOKO” UMAG Umag Trgova čka 11`
+- Str. 3: `LJEKARNIČKA JEDINICA I LJEKARNE "GHETALDUS-O“`
+- Str. 6: `županija Ukupno Buje Buzet Labin Novigrad Pazin Pore č Pula Rovinj Umag ukupno`
+- Str. 6: `Ukupno Buje Buzet Labin Novigrad Pazin Pore č Pula Rovinj Umag ukupno`
+- Str. 7: `Ukupno Buje Buzet Labin Novigrad Pazin Pore č Pula Rovinj Umag Ukupno`
+- Str. 7: `LJEKARNE 20 14 - 1 2 - 1 1 7 1 1 6`
+- Str. 7: `Ukupno Buje Buzet Labin Novigrad Pazin Pore č Pula Rovinj Umag Ukupno`
+- Str. 7: `LJEKARNE 4 2 -1 1 - - --- - 2`
+- Str. 8: `Dom zdravlja Labin 102 70 16 5 1 2 9 37 - 6 26`
+- Str. 8: `Ljekarna “Kaštel”`
+- Str. 8: `Ljekarna “Pula” a 43 28 - - 17 - 2 9 - 7 8`
+- Str. 8: `Ljekarna “Umag”`
+- Str. 8: `kući "Kature" Labin`
+- Str. 8: `Ljekarnička jedinica`
+- Str. 8: `i Ljekarna “Kirinčić-`
+- Str. 8: `Ljekarna "Škoko"`
+- Str. 8: `Ljekarnička jedinica`
+- Str. 8: `i Ljekarne`
+- Str. 10: `LJEKARNE`
+- Str. 10: `LABIN`
+- Str. 13: `Labin`
+- Str. 13: `Ljekarna`
+- Str. 13: `Ljekarn. jedinica`
+- Str. 13: `i Ljekarna`
+- Str. 13: `Ljekarna`
+- Str. 13: `Ljekarnička`
+- Str. 14: `ŽUPANIJA BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 16: `županija Ukupno Buje Buzet Labin Novigrad Pazin Pore č Pula Rovinj Umag Ukupno`
+- Str. 17: `županija Ukupno Buje Buzet Labin Novigrad Pazin Pore č Pula Rovinj Umag Ukupno`
+- Str. 19: `SPECIJALNOST županija Ukupno Buzet Labin Pazin Pore č Pula Rovinj Umag ukupno`
+- Str. 19: `SPECIJALNOST županija Ukupno Buzet Labin Pazin Pore č Pula Rovinj Umag ukupno`
+- Str. 20: `SPECIJALNOST županija Ukupno Buzet Labin Pazin Pore č Pula Rovinj Umag ukupno`
+## Godina: 2000 — `Izvješća_o_zdravstvenom_stanju_2000\2000_5.pdf`
+- Str. 4: `Labin 10 1 1 6 5`
+- Str. 4: `Kršan 3 2`
+- Str. 4: `Raša 1 1`
+- Str. 4: `Labinci`
+- Str. 8: `LABIN 9 580 6 6 169 6`
+- Str. 11: `LABIN 11 238 26 7 186 26`
+- Str. 12: `LABIN 71 160 425 38 670 425`
+- Str. 13: `LABIN 71 160 425 38 670 425`
+- Str. 14: `BUZET LABIN PAZIN PORE Č PULA ROVINJ`
+- Str. 14: `BUZET LABIN PAZIN PORE Č PULA ROVINJ`
+- Str. 14: `BUZET LABIN PAZIN PORE Č PULA ROVINJ`
+- Str. 15: `Labin 5 753 11,1 16,8 19,5 20,8 19,1 41,8`
+- Str. 18: `Labin 600 280 190 52 1`
+- Str. 18: `Labin 4 480 943 2 170 353 4 105`
+- Str. 19: `Labin 12 840 1 933 5 138 1 338 736 2 432`
+- Str. 19: `Labin 1 898 255 320 354 356 364`
+- Str. 20: `DZ Labin 5 6 005 126 410 26 630 197 4489 127`
+- Str. 20: `novorođenčad`
+- Str. 21: `ŽUPANIJA BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 22: `Labin 642 634 36 8 2 - - 1 296 -`
+## Godina: 2000 — `Izvješća_o_zdravstvenom_stanju_2000\2000_6.pdf`
+- Str. 5: `DZ LABIN OB PULA DZ UMAG*`
+- Str. 5: `Izračunato: Labin-6 radnih dana tjedno, 2 dijalize po aparatu dnevno (maksimalni mogući broj hemodijaliza`
+- Str. 5: `godišnje - 4 368); Pula-6 radnih dana tjedno, 3 dijalize po aparatu dnevno (maksimalni mogući broj hemodijaliza`
+- Str. 5: `godišnje - 24 024); Umag-maksimalni mogući broj hemodijaliza godišnje-4600 .`
+- Str. 6: `Ukupno Opća bolnicaPula StacionarLabin StacionarPazin Bolnica "Prim. dr. M.Horvat" Rovinj`
+- Str. 6: `GODIŠNJA`
+- Str. 6: `Dnevna Godišnja LIJE ČENJA`
+## Godina: 2000 — `Izvješća_o_zdravstvenom_stanju_2000\2001_2.pdf`
+- Str. 10: `bolesnika (Opća bolnica Pula, stacionar Doma zdravlja Labin i Pazin) u 2001.`
+- Str. 10: `DZ Labin`
+- Str. 10: `X Bolesti dišnog sustava 1 858 32 56 1 946 9,4`
+- Str. 10: `u perinatalnom razdoblju`
+- Str. 13: `2.10. Pobol evidentiran u stacionaru Doma zdravlja Labin u 2001. godini`
+- Str. 13: `X Bolesti dišnog sustava 32 6,9 437`
+- Str. 13: `XVI Određena stanja nastala u perinatalnom razdoblju -- -`
+## Godina: 2001 — `Izvješća_o_zdravstvenom_stanju_2001\2001_1.pdf`
+- Str. 9: `Labin 25 500 25 983 24 131`
+- Str. 11: `b.o.Labin-uk 172 289 -117 59,5 183,2 307,8 -124,6 59,8%`
+- Str. 11: `grad Labin 94 129 -35 72,9 109,2 138,4 -29,2 79,2%`
+- Str. 11: `Kršan 25 44 -19 56,8 25,2 39 -13,8 64,7%`
+- Str. 11: `Pićan 20 28 -8 71,4 17,2 25 -7,8 68,1%`
+- Str. 11: `Raša 19 48 -29 39,6 18,6 55,4 -37 33,9%`
+- Str. 11: `Kaštelir -Labinci 9 10 -1 90,0 8,8 15,2 -6,4 65,2%`
+## Godina: 2001 — `Izvješća_o_zdravstvenom_stanju_2001\2001_2.pdf`
+- Str. 10: `bolesnika (Opća bolnica Pula, stacionar Doma zdravlja Labin i Pazin) u 2001.`
+- Str. 10: `DZ Labin`
+- Str. 10: `X Bolesti dišnog sustava 1 858 32 56 1 946 9,4`
+- Str. 10: `u perinatalnom razdoblju`
+- Str. 13: `2.10. Pobol evidentiran u stacionaru Doma zdravlja Labin u 2001. godini`
+- Str. 13: `X Bolesti dišnog sustava 32 6,9 437`
+- Str. 13: `XVI Određena stanja nastala u perinatalnom razdoblju -- -`
+## Godina: 2001 — `Izvješća_o_zdravstvenom_stanju_2001\2001_3.pdf`
+- Str. 3: `BUJE BUZET LABIN PAZIN PORE Č PULA ROVINJ`
+- Str. 6: `Labin -1`
+- Str. 7: `GODINA UKUPNO BUJE BUZET LABIN PAZIN PORE Č PULA ROVINJ`
+## Godina: 2001 — `Izvješća_o_zdravstvenom_stanju_2001\2001_4.pdf`
+- Str. 3: `DOM ZDRAVLJA LABIN Labin Sv. Mikule 2`
+- Str. 3: `LJEKARNA “KAŠTEL” PAZIN Pazin Šetalište pazinske gimnazije bb`
+- Str. 3: `LJEKARNA “PULA” PULA Pula Matka Laginje 1`
+- Str. 3: `LJEKARNA “UMAG” UMAG Buje Partizanska bb`
+- Str. 3: `Labin Kature II 7/7`
+- Str. 3: `LJEKARNIČKA JEDINICA I LJEKARNA “Popadić-Blitva” Rovinj`
+- Str. 3: `LJEKARNIČKA JEDINICA I LJEKARNE “KIRINČIĆ -`
+- Str. 3: `LJEKARNA “ŠKOKO” UMAG Umag Trgova čka 11`
+- Str. 7: `županija Ukupno Buje Buzet Labin Novigrad Pazin Pore č Pula Rovinj Umag ukupno`
+- Str. 7: `Ukupno Buje Buzet Labin Novigrad Pazin Pore č Pula Rovinj Umag ukupno`
+- Str. 8: `Ukupno Buje Buzet Labin Novigrad Pazin Pore č Pula Rovinj Umag Ukupno`
+- Str. 8: `LJEKARNE 19 14- 1 2- 11 8- 1 5`
+- Str. 8: `Ukupno Buje Buzet Labin Novigrad Pazin Pore č Pula Rovinj Umag Ukupno`
+- Str. 8: `LJEKARNE 42 - 11 - - --- - 2`
+- Str. 9: `Dom zdravlja Labin 93 6 11 34 1 2 103 1 -6 2 6`
+- Str. 9: `Ljekarna “Kaštel”`
+- Str. 9: `Ljekarna “Pula” a 42 27 - - 16- 29 - 7 8`
+- Str. 9: `Ljekarna “Umag”`
+- Str. 9: `kući "Kature" Labin`
+- Str. 9: `Ljekarnička jedinica`
+- Str. 9: `i ljekarna “Popadić-`
+- Str. 9: `Ljekarnička jedinica`
+- Str. 9: `i Ljekarna “Kirinčić-`
+- Str. 11: `SPECIJALNOST UKUPNO DOMOVI ZDRAVLJA LJEKARNE`
+- Str. 11: `LABIN`
+- Str. 13: `Labin`
+- Str. 13: `Ljekarnička`
+- Str. 13: `ljekarna`
+- Str. 13: `Ljekarn. jedinica`
+- Str. 13: `i Ljekarna`
+- Str. 13: `Ljekarna`
+- Str. 13: `Ljekarnička`
+- Str. 14: `ŽUPANIJA BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 16: `županija Ukupno Buje Buzet Labin Novigrad Pazin Pore č Pula Rovinj Umag Ukupno`
+- Str. 17: `županija Ukupno Buje Buzet Labin Novigrad Pazin Pore č Pula Rovinj Umag Ukupno`
+- Str. 19: `SPECIJALNOST županija Ukupno Buzet Labin Pazin Pore č Pula Rovinj Umag ukupno`
+- Str. 20: `SPECIJALNOST županija Ukupno Buzet Labin Pazin Pore č Pula Rovinj Umag ukupno`
+## Godina: 2001 — `Izvješća_o_zdravstvenom_stanju_2001\2001_5.pdf`
+- Str. 7: `LABIN 9 269 6 5 679 6`
+- Str. 10: `LABIN 10 658 39 8 054 39`
+- Str. 11: `LABIN 70 485 645 46 291 645`
+- Str. 12: `LABIN 24 098 1 149 11 830 1 149`
+- Str. 13: `BUZET LABIN PAZIN PORE Č PULA ROVINJ`
+- Str. 13: `BUZET LABIN PAZIN PORE Č PULA ROVINJ`
+- Str. 13: `BUZET LABIN PAZIN PORE Č PULA ROVINJ`
+- Str. 14: `Labin 5 883 11,4 19,8 24,4 25,0 23,2 49,6`
+- Str. 17: `Labin 547 141 219 42 6`
+- Str. 17: `Labin 3 776 522 1 926 327 4 112`
+- Str. 18: `Labin 12 726 2 036 5 477 1 436 782 2 315`
+- Str. 18: `Labin 2 179 350 395 424 397 2 784`
+- Str. 19: `DZ Labin 5 7 201 205 476 66 704 335 5 286 129`
+- Str. 20: `ŽUPANIJA BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 21: `Labin 566 563 50 3 - - - 1 093 16`
+## Godina: 2001 — `Izvješća_o_zdravstvenom_stanju_2001\2001_6.pdf`
+- Str. 5: `DZ LABIN OB PULA DZ UMAG*`
+- Str. 5: `Izračunato: Labin-6 radnih dana tjedno, 2 dijalize po aparatu dnevno (maksimalni mogući broj hemodijaliza`
+- Str. 5: `godišnje - 4 368); Pula-6 radnih dana tjedno, 3 dijalize po aparatu dnevno (maksimalni mogući broj hemodijaliza`
+- Str. 5: `godišnje - 24 024); Umag-maksimalni mogući broj hemodijaliza godišnje-4600 .`
+- Str. 6: `Ukupno Opća bolnicaPula StacionarLabin StacionarPazin Bolnica "Prim. dr. M.Horvat" Rovinj`
+- Str. 6: `GODIŠNJA`
+- Str. 6: `Dnevna Godišnja LIJE ČENJA`
+## Godina: 2002 — `Izvješća_o_zdravstvenom_stanju_2002\2002_1.pdf`
+- Str. 9: `Labin 25 500 25 983 24131`
+- Str. 11: `b.o.Labin-uk 166 275 -109 60,4% 174,2 299,4 -125,2 58,5%`
+- Str. 11: `grad Labin-uk 91 133 -42 68,4% 101,6 137,8 -36,2 73,9%`
+- Str. 11: `Kršan-uk 23 37 -14 62,2% 24,8 39,8 -15 62,0%`
+- Str. 11: `Pican-uk 13 23 -10 56,5% 16,2 24,8 -8,6 64,4%`
+- Str. 11: `Raša-uk 29 41 -12 70,7% 20 52,4 -32,6 40,2%`
+- Str. 11: `Kaštelir -Labinci 16 14 2 114,3% 10,2 13,6 -3,4 79,9%`
+## Godina: 2002 — `Izvješća_o_zdravstvenom_stanju_2002\2002_2.pdf`
+- Str. 12: `bolnica Pula, stacionar Doma zdravlja Labin i Pazin) u 2002. godini`
+- Str. 12: `DZ Labin`
+- Str. 12: `X Bolesti dišnog sustava 1 857 43 60 1 960 9,5`
+- Str. 12: `u perinatalnom razdoblju`
+- Str. 15: `2.10. Pobol evidentiran u stacionaru Doma zdravlja Labin u 2002. godini`
+- Str. 15: `X Bolesti dišnog sustava 43 8,8 544 12,7`
+- Str. 15: `XVI Odredena stanja nastala u perinatalnom razdoblju - - - -`
+## Godina: 2002 — `Izvješća_o_zdravstvenom_stanju_2002\2002_3.pdf`
+- Str. 4: `BUJE BUZET LABIN PAZIN POREC PULA ROVINJ`
+- Str. 8: `Labin - 1`
+- Str. 9: `Izvor: Godišnje izvješce o izvršenim imunizacijama (UT-III/6-84)`
+- Str. 9: `GODINA UKUPNO BUJE BUZET LABIN PAZIN POREC PULA ROVINJ`
+## Godina: 2002 — `Izvješća_o_zdravstvenom_stanju_2002\2002_4.pdf`
+- Str. 3: `DOM ZDRAVLJA LABIN Labin Sv. Mikule 2`
+- Str. 3: `LJEKARNA “KAŠTEL” PAZIN Pazin Šetalište pazinske gimnazije`
+- Str. 3: `LJEKARNA “PULA” PULA Pula Matka Laginje 1`
+- Str. 3: `LJEKARNA “UMAG” UMAG Buje Partizanska bb`
+- Str. 3: `USTANOVA ZA ZDRAVSTVENU NJEGU U KUCI "KATURE" Labin Kature II 7/7`
+- Str. 3: `LJEKARNICKA JEDINICA I,II LJEKARNE “VALUN” PULA Pula Zagrebacka 29; Kamenjak 3`
+- Str. 3: `LJEKARNICKA JEDINICA I LJEKARNA “Popadic-Blitva” Rovinj Karera 22 e, Valbruna 2`
+- Str. 3: `LJEKARNICKA JEDINICA I LJEKARNE “KIRINCIC -`
+- Str. 3: `LJEKARNA “ŠKOKO” UMAG Umag Trgovacka 11`
+- Str. 3: `LJEKARNICKA JEDINICA I LJEKARNE "GHETALDUS-O“ UMAG Umag Jadranska cesta 22`
+- Str. 6: `Buzet Labin Novigra`
+- Str. 6: `Labin Novigra`
+- Str. 7: `Buzet Labin Novigra`
+- Str. 7: `LJEKARNE 20 14 - 1 2 - 1 1 8 - 1 6`
+- Str. 7: `Buzet Labin Novigra`
+- Str. 7: `LJEKARNE 6 3 - 1 1 - - - 1 - - 3`
+- Str. 8: `Dom zdravlja Labin 85 56 13 3 - 2 9 29 - 6 23`
+- Str. 8: `Ljekarna “Kaštel”`
+- Str. 8: `Ljekarna “Pula” 38 24 - - 15 - 1 8 - 7 7`
+- Str. 8: `Ljekarna “Umag” 11 8 - - 8 - - - - 1 2`
+- Str. 16: `SPECIJALNOST UKUPNO DOMOVI ZDRAVLJA LJEKARNE`
+- Str. 16: `LABIN`
+- Str. 20: `ŽUPANIJA BUZET LABIN PAZIN POREC PULA ROVINJ UMAG`
+## Godina: 2002 — `Izvješća_o_zdravstvenom_stanju_2002\2002_5.pdf`
+- Str. 7: `LABIN 9 780 9 5 165 9`
+- Str. 12: `LABIN 9 972 26 7 279 26`
+- Str. 13: `LABIN 127 612 488 39 768 488`
+- Str. 14: `LABIN 31 025 1 063 16 296 1 063`
+- Str. 17: `BUZET LABIN PAZIN POREC PULA ROVIN`
+- Str. 17: `BUZET LABIN PAZIN POREC PULA ROVINJ`
+- Str. 17: `BUZET LABIN PAZIN POREC PULA ROVIN`
+- Str. 18: `Labin 5 883 11,2 17,3 27,8 27,7 24,7 52,0`
+- Str. 21: `Labin 476 122 129 56 8`
+- Str. 22: `Labin 3 414 621 1 741 321 4 99`
+- Str. 23: `Labin 13 051 1 944 5 720 1 416 693 2 562`
+- Str. 24: `Labin 2 208 299 359 422 399 378`
+- Str. 25: `DZ Labin 5 7 492 172 453 65 737 295 5 673 97`
+- Str. 26: `ŽUPANIJA BUZET LABIN PAZIN PORE`
+- Str. 27: `Labin 817 812 67 5 0 0 0 957 35`
+## Godina: 2002 — `Izvješća_o_zdravstvenom_stanju_2002\2002_6.pdf`
+- Str. 5: `DZ LABIN OB PULA DZ UMAG*`
+- Str. 5: `Izvor: Opca bolnica Pula, Dom zdravlja Labin i Umag`
+- Str. 6: `Labin`
+- Str. 6: `GODIŠNJA`
+- Str. 6: `*1 od 01.07.2002. g. smanjen je broj kreveta (Pula s 574 na 523, Labin s 20 na 12, Pazin s 18 na 12)`
+- Str. 6: `*2 Godišnja zauzetost = b.o. dani / broj kreveta`
+- Str. 6: `Dnevna Godišnja LIJECENJA`
+## Godina: 2003 — `Izvješća_o_zdravstvenom_stanju_2003\2003_1.pdf`
+- Str. 9: `Labin 25 500 25 983 24 131`
+- Str. 11: `b.o.Labin-uk 146 268 -122 54,5% 161,2 294,6 -133,4 55,0%`
+- Str. 11: `grad Labin-uk 82 132 -50 62,1% 91,4 136,8 -45,4 66,9%`
+- Str. 11: `Kršan-uk 20 38 -18 52,6% 22,2 39,0 -16,8 56,8%`
+- Str. 11: `Pican-uk 13 16 -3 81,3% 15,8 23,6 -7,8 67,0%`
+- Str. 11: `Raša-uk 15 46 -31 32,6% 19,4 51,2 -31,8 39,8%`
+- Str. 11: `Kaštelir -Labinci 13 14 -1 92,9% 11,4 12,8 -1,4 90,7%`
+## Godina: 2003 — `Izvješća_o_zdravstvenom_stanju_2003\2003_2.pdf`
+- Str. 9: `bolnica Pula, stacionar Doma zdravlja Labin i Pazin) u 2003. godini`
+- Str. 9: `DZ Labin`
+- Str. 9: `X Bolesti dišnog sustava 1 796 38 51 1 885 9,1`
+- Str. 9: `u perinatalnom razdoblju`
+- Str. 12: `2.10. Pobol evidentiran u stacionaru Doma zdravlja Labin u 2003. godini`
+- Str. 12: `X Bolesti dišnog sustava 38 8,3 453 11,9`
+- Str. 12: `XVI Odredena stanja nastala u perinatalnom razdoblju 0 0 0 0`
+## Godina: 2003 — `Izvješća_o_zdravstvenom_stanju_2003\2003_3.pdf`
+- Str. 2: `BUJE BUZET LABIN PAZIN POREC PULA ROVINJ`
+- Str. 5: `Labin - 1`
+- Str. 6: `Izvor: Godišnje izvješce o izvršenim imunizacijama (UT-III/6-84)`
+- Str. 6: `GODINA UKUPNO BUJE BUZET LABIN PAZIN POREC PULA ROVINJ`
+## Godina: 2003 — `Izvješća_o_zdravstvenom_stanju_2003\2003_4.pdf`
+- Str. 2: `DOM ZDRAVLJA LABIN Labin Sv. Mikule 2`
+- Str. 2: `LJEKARNA “KAŠTEL” PAZIN Pazin Šetalište pazinske gimnazije`
+- Str. 2: `LJEKARNA “PULA” PULA Pula Matka Laginje 1`
+- Str. 2: `LJEKARNA “UMAG” UMAG Buje Partizanska bb`
+- Str. 2: `USTANOVA ZA ZDRAVSTVENU NJEGU U KUCI "KATURE" Labin Kature II 7/7`
+- Str. 2: `LJEKARNICKA JEDINICA I,II LJEKARNE “VALUN” PULA Pula Zagrebacka 29; Kamenjak 3`
+- Str. 2: `LJEKARNICKA JEDINICA I LJEKARNA “Popadic-Blitva” Rovinj Karera 22 e, Valbruna 2`
+- Str. 2: `LJEKARNICKA JEDINICA I LJEKARNE “KIRINCIC -`
+- Str. 2: `LJEKARNA “ŠKOKO” UMAG Umag Trgovacka 11`
+- Str. 2: `LJEKARNICKA JEDINICA I LJEKARNE "VAŠE ZDRAVLJE“ UMAG Umag Jadranska cesta 22`
+- Str. 5: `Buzet Labin Novigra`
+- Str. 5: `Labin Novigra`
+- Str. 6: `Buzet Labin Novigra`
+- Str. 6: `LJEKARNE 22 16 - 1 2 - 1 2 8 1 1 6`
+- Str. 6: `Buzet Labin Novigra`
+- Str. 6: `LJEKARNE 8 5 - 1 1 - - 1 1 1 - 3`
+- Str. 7: `Dom zdravlja Labin 82 51 13 2 - 2 9 25 - 6 25`
+- Str. 7: `Ljekarna “Kaštel”`
+- Str. 7: `Ljekarna “Pula” 36 21 - - 13 - 1 7 - 7 8`
+- Str. 7: `Ljekarna “Umag” 12 9 - - 8 - - 1 - 1 2`
+- Str. 15: `SPECIJALNOST UKUPNO DOMOVI ZDRAVLJA LJEKARNE`
+- Str. 15: `LABIN`
+- Str. 23: `ŽUPANIJA BUZET LABIN PAZIN POREC PULA ROVINJ UMAG`
+## Godina: 2003 — `Izvješća_o_zdravstvenom_stanju_2003\2003_5.pdf`
+- Str. 6: `LABIN 8 419 8 4 920 8`
+- Str. 10: `LABIN 8 419 17 6 705 17`
+- Str. 11: `LABIN 65 338 467 43 021 467`
+- Str. 13: `LABIN 28 809 1 143 20 092 1 143`
+- Str. 15: `BUZET LABIN PAZIN POREC PULA ROVIN`
+- Str. 15: `BUZET LABIN PAZIN POREC PULA ROVINJ`
+- Str. 15: `BUZET LABIN PAZIN POREC PULA ROVIN`
+- Str. 16: `Labin 5 883 9,8 19,1 29,1 29,2 26,5 53,8`
+- Str. 19: `Labin 357 99 114 35 12`
+- Str. 20: `Labin 3 388 650 1 738 272 2 187`
+- Str. 21: `Labin 10 954 1 966 5 190 1 121 329 2 225`
+- Str. 22: `Labin 2 198 320 439 391 269 300`
+- Str. 23: `DZ Labin 5 6 957 199 453 54 675 214 5 220 139`
+- Str. 25: `ŽUPANIJA BUZET LABIN PAZIN PORE`
+- Str. 26: `Labin 786 782 66 4 1 0 0 932 4`
+## Godina: 2003 — `Izvješća_o_zdravstvenom_stanju_2003\2003_6.pdf`
+- Str. 4: `DZ LABIN OB PULA DZ UMAG*`
+- Str. 4: `Izvor: Opca bolnica Pula, Dom zdravlja Labin i Umag`
+- Str. 5: `Labin`
+- Str. 5: `GODIŠNJA`
+- Str. 5: `*1 Godišnja zauzetost = b.o. dani / broj kreveta`
+- Str. 5: `Dnevna Godišnja LIJECENJA`
+## Godina: 2004 — `Izvješća_o_zdravstvenom_stanju_2004\2004_1.pdf`
+- Str. 11: `Labin 25 500 25 983 24 131`
+- Str. 13: `b.o.Labin 139 309 -170 45,0% 159,2 292,6 -133,4 54,6%`
+- Str. 13: `grad Labin 72 130 -58 55,4% 87,2 134,4 -47,2 64,9%`
+- Str. 13: `Kršan 20 53 -33 37,7% 23 42,2 -19,2 55,7%`
+- Str. 13: `Pićan 16 31 -15 51,6% 16,8 25,8 -9,0 66,4%`
+- Str. 13: `Raša 17 55 -38 30,9% 19,2 50,2 -31,0 40,0%`
+- Str. 13: `Kaštelir -Labinci 12 15 -3 80,0% 11,8 13,8 -2,0 86,7%`
+## Godina: 2004 — `Izvješća_o_zdravstvenom_stanju_2004\2004_2.pdf`
+- Str. 10: `bolnica Pula, stacionar Doma zdravlja Labin i Pazin) u 2004. godini`
+- Str. 10: `DZ Labin`
+- Str. 10: `X Bolesti dišnog sustava 1 705 38 36 1 779 8,6`
+- Str. 10: `u perinatalnom razdoblju`
+- Str. 13: `2.10. Pobol evidentiran u stacionaru Doma zdravlja Labin u 2004. godini`
+- Str. 13: `X Bolesti dišnog sustava 38 10,0 381 10,0`
+## Godina: 2004 — `Izvješća_o_zdravstvenom_stanju_2004\2004_3.pdf`
+- Str. 3: `BUJE BUZET LABIN PAZIN POREČ PULA ROVINJ`
+- Str. 6: `Labin - 1`
+- Str. 7: `Izvor: Godišnje izvješće o izvršenim imunizacijama (UT-III/6-84)`
+- Str. 7: `GODINA UKUPNO BUJE BUZET LABIN PAZIN POREČ PULA R OVIN`
+## Godina: 2004 — `Izvješća_o_zdravstvenom_stanju_2004\2004_4.pdf`
+- Str. 3: `ISTARSKE LJEKARNE PULA Pula Laginje Matka 1`
+- Str. 3: `USTANOVA ZA ZDRAVSTVENU NJEGU U KUĆI "KATURE" Labin Kature II 7/7`
+- Str. 3: `LJEKARNIČKA JEDINICA II LJEKARNA BOBANOVIĆ-VUJNOVIĆ`
+- Str. 3: `LJEKARNIČKA JEDINICA I,II LJEKARNE “VALUN” PULA Pul a Zagrebačka 29; Kamenjak 3`
+- Str. 3: `LJEKARNIČKA JEDINICA I LJEKARNA BOBANOVIĆ-VUJNOVIĆ`
+- Str. 3: `LJEKARNIČKA JEDINICA I LJEKARNA “Popadić-Blitva” R ovinj Karera 22 e, Valbruna 2`
+- Str. 3: `LJEKARNIČKA JEDINICA I LJEKARNE “KIRINČIĆ - MIHOVILOVIĆ”`
+- Str. 3: `LJEKARNA “ŠKOKO” UMAG Umag Trgovačka 11`
+- Str. 3: `LJEKARNIČKA JEDINICA I LJEKARNE "VAŠE ZDRAVLJE“ UMAG Umag Jadranska cesta 22`
+- Str. 6: `županija Ukupno Buje Buzet Labin Novigrad Pazin Por eč Pula Rovinj Umag ukupno`
+- Str. 6: `županija Ukupno Buje Buzet Labin Novigrad Pazin Por eč Pula Rovinj Umag ukupno`
+- Str. 7: `županija Ukupno Buje Buzet Labin Novigrad Pazin Por eč Pula Rovinj Umag Ukupno`
+- Str. 7: `LJEKARNE 22 16 - 1 2 - 1 2 8 1 1 6`
+- Str. 7: `županija Ukupno Buje Buzet Labin Novigrad Pazin Por eč Pula Rovinj Umag Ukupno`
+- Str. 7: `LJEKARNE 8 5 - 1 1 - - 1 1 1 - 3`
+- Str. 8: `IDZ ispostava Labin 71 45 11 1 - 2 8 23 - 3 23`
+- Str. 8: `I. ljekarne Pazin 8 5 - - 4 - - 1 - 1 2`
+- Str. 8: `I. ljekarne Pula 37 21 - - 13 - 1 7 - 9 7`
+- Str. 8: `I. ljekarne`
+- Str. 8: `Ljekarna “Valun” I,II 7 7 - - 3 - - 4 - - -`
+- Str. 8: `Ljekarna “Popadić-Blitva”`
+- Str. 8: `Ljekarna “Kirinčić-`
+- Str. 8: `Ljekarna "Škoko" 4 4 - - 1 - - 3 - - -`
+- Str. 8: `Ljekarna "Vaše zdravlje" 2 2 - - 2 - - - - - -`
+- Str. 8: `Ljekarna „Bobanović-`
+- Str. 9: `županija Ukupno Buje Buzet Labin Novigrad Pazin Po reč Pula Rovinj Umag Ukupno`
+- Str. 10: `županija Ukupno Buje Buzet Labin Novigrad Pazin Po reč Pula Rovinj Umag Ukupno`
+- Str. 15: `ISTARSKE LJEKARNE`
+- Str. 15: `LABIN`
+- Str. 21: `SPECIJALNOST županija Ukupno Buzet Labin Novi`
+- Str. 22: `SPECIJALNOST županija Ukupno Buzet Labin Pazin Pore č Pula Rovinj Umag ukupno`
+- Str. 22: `SPECIJALNOST županija Ukupno Buzet Labin Pazin Pore č Pula Rovinj Umag ukupno`
+- Str. 23: `LABIN`
+## Godina: 2004 — `Izvješća_o_zdravstvenom_stanju_2004\2004_5.pdf`
+- Str. 8: `LABIN 8 285 7 4 721 7`
+- Str. 12: `LABIN 10 480 19 7 407 19`
+- Str. 12: `LABIN 67 042 539 40 690 539`
+- Str. 14: `LABIN 32 870 1 184 17 494 1 184`
+- Str. 16: `BUZET LABIN PAZIN POREČ PULA ROVINJ`
+- Str. 16: `BUZET LABIN PAZIN POREČ PULA ROVINJ`
+- Str. 17: `BUZET LABIN PAZIN POREČ PULA ROVINJ`
+- Str. 17: `BUZET LABIN PAZIN POREČ PULA ROVINJ`
+- Str. 18: `Labin 5 923 12,0 16,98 34,2 32,8 30,9 64,8`
+- Str. 22: `Labin 357 101 176 27 3`
+- Str. 23: `Labin 2 524 470 1 653 234 11 112`
+- Str. 24: `Labin 10 977 1 940 5 186 1 152 408 1 717`
+- Str. 25: `Labin 2 660 462 724 692 393 390`
+- Str. 26: `Labin`
+- Str. 28: `ŽUPANIJA BUZET LABIN PAZIN POREČ PULA ROVINJ UMAG`
+- Str. 29: `Labin 1 056 1 044 104 12 4 0 0 765 4`
+## Godina: 2004 — `Izvješća_o_zdravstvenom_stanju_2004\2004_6.pdf`
+- Str. 5: `UKUPNO DZ LABIN OB PULA DZ UMAG`
+- Str. 6: `Ukupno Opća bolnica Pula Stacionar Labin Stacionar Pazin Bolnica "Prim. dr. M. Horvat" Rovinj`
+- Str. 6: `GODIŠNJA`
+- Str. 6: `*1 Godišnja zauzetost = b.o. dani / broj kreveta`
+- Str. 6: `Dnevna Godišnja LIJEČENJA`
+## Godina: 2005 — `Izvješća_o_zdravstvenom_stanju_2005\2005_1.pdf`
+- Str. 9: `Labin 25 500 25 983 24 131`
+- Str. 11: `b.o.Labin 175 298 -123 58,7% 159,6 287,8 -128,2 55,6%`
+- Str. 11: `grad Labin 82 141 -59 58,2% 84,2 133,0 -48,8 63,4%`
+- Str. 11: `Kršan 31 42 -11 73,8% 23,8 42,8 -19,0 56,6%`
+- Str. 11: `Pićan 22 26 -4 84,6% 16,8 24,8 -8,0 69,1%`
+- Str. 11: `Raša 22 49 -27 44,9% 20,4 47,8 -27,4 43,7%`
+- Str. 11: `Kaštelir -Labinci 9 16 -7 56,3% 11,8 13,8 -2,0 86,7%`
+## Godina: 2005 — `Izvješća_o_zdravstvenom_stanju_2005\2005_2.pdf`
+- Str. 10: `bolnica Pula, stacionar Doma zdravlja Labin i Pazin) u 2005. godini`
+- Str. 10: `Labin`
+- Str. 10: `X Bolesti dišnog sustava 2 042 30 39 2 111 10,2`
+- Str. 10: `perinatalnom razdoblju`
+- Str. 13: `2.10. Pobol evidentiran u stacionaru Doma zdravlja Labin u 2005. godini`
+- Str. 13: `X Bolesti dišnog sustava 30 8,3 388 12,9`
+- Str. 18: `Labin 62 47 51 62 8,9`
+- Str. 19: `Labin 10 5,6 4 4,0`
+- Str. 20: `Labin 112 8,0 125 8,1 135 7,9 68 6,9 78 7,3 82 7,0`
+## Godina: 2005 — `Izvješća_o_zdravstvenom_stanju_2005\2005_3.pdf`
+- Str. 3: `BUJE BUZET LABIN PAZIN POREČ PULA ROVINJ`
+- Str. 6: `Labin - 1`
+- Str. 8: `Izvor: Godišnje izvješće o izvršenim imunizacijama (UT-III/6-84)`
+- Str. 8: `GODINA UKUPNO BUJE BUZET LABIN PAZIN POREČ PULA ROVINJ`
+## Godina: 2005 — `Izvješća_o_zdravstvenom_stanju_2005\2005_4.pdf`
+- Str. 3: `ISTARSKE LJEKARNE PULA Pula Laginje Matka 1`
+- Str. 3: `USTANOVA ZA ZDRAVSTVENU NJEGU U KUĆI "KATURE" Labin Kature II 7/7`
+- Str. 3: `LJEKARNIČKA JEDINICA II LJEKARNA BOBANOVIĆ-VUJNOVIĆ`
+- Str. 3: `LJEKARNIČKA JEDINICA I,II LJEKARNE “VALUN” PULA Pula Zagrebačka 29; Kamenjak 3`
+- Str. 3: `LJEKARNIČKA JEDINICA I LJEKARNA BOBANOVIĆ-VUJNOVIĆ`
+- Str. 3: `LJEKARNIČKA JEDINICA I LJEKARNA “Popadić-Blitva” Rovinj Karera 22 e, Valbruna 2`
+- Str. 3: `LJEKARNIČKA JEDINICA I LJEKARNE “ MIHOVILOVIĆ-`
+- Str. 3: `LJEKARNA “ŠKOKO” UMAG Umag Trgovačka 11`
+- Str. 3: `LJEKARNIČKA JEDINICA I LJEKARNE "VAŠE ZDRAVLJE“ UMAG Umag Jadranska cesta 22`
+- Str. 6: `županija Ukupno Buje Buzet Labin Novigra`
+- Str. 6: `županija Ukupno Buje Buzet Labin Novigra`
+- Str. 7: `županija Ukupno Buje Buzet Labin Novigra`
+- Str. 7: `LJEKARNE 22 16 - 1 2 - 1 2 8 1 1 6`
+- Str. 7: `županija Ukupno Buje Buzet Labin Novigra`
+- Str. 7: `LJEKARNE 9 6 - 1 1 - - 2 1 1 - 3`
+- Str. 8: `IDZ ispostava Labin 81 55 13 2 - 2 9 29 - 3 23`
+- Str. 8: `I. ljekarne Pazin 8 5 - - 4 - - 1 - 1 2`
+- Str. 8: `I. ljekarne Pula 36 21 - - 13 - 1 7 - 7 8`
+- Str. 8: `I. ljekarne`
+- Str. 8: `Ljekarna “Valun” I,II 7 3 - - 3 - - 4 -`
+- Str. 8: `Ljekarna “Blitva” I, II 3 - - - - - - 3 -`
+- Str. 8: `Ljekarna “Mihovilović-`
+- Str. 8: `Ljekarna "Škoko" 4 1 - - 1 - - 3 -`
+- Str. 8: `Ljekarna "Vaše zdravlje" 2 2 - - 2 - - - -`
+- Str. 8: `Ljekarna „Bobanović-`
+- Str. 9: `županija Ukupno Buje Buzet Labin Novigra`
+- Str. 10: `županija Ukupno Buje Buzet Labin Novigra`
+- Str. 15: `SPECIJALNOST UKUPNO ISTARSKI DOMOVI ZDRAVLJA ISTARSKE LJEKARNE`
+- Str. 15: `Ispostava LABIN`
+- Str. 21: `SPECIJALNOST županija Ukupno Buzet Labin Novi`
+- Str. 22: `SPECIJALNOST županija Ukupno Buzet Labin Pazin Poreč Pula Rovinj Umag ukupno`
+- Str. 22: `SPECIJALNOST županija Ukupno Buzet Labin Pazin Poreč Pula Rovinj Umag ukupno`
+## Godina: 2005 — `Izvješća_o_zdravstvenom_stanju_2005\2005_5.pdf`
+- Str. 8: `LABIN 9 132 5 5 336 5`
+- Str. 12: `LABIN 9 132 32 7 287 32`
+- Str. 12: `LABIN 62 141 503 36 874 503`
+- Str. 14: `LABIN 33 024 1 118 17 483 1 118`
+- Str. 16: `BUZET LABIN PAZIN POREČ PULA ROVINJ`
+- Str. 16: `BUZET LABIN PAZIN POREČ PULA ROVINJ`
+- Str. 17: `BUZET LABIN PAZIN POREČ PULA ROVINJ`
+- Str. 17: `BUZET LABIN PAZIN POREČ PULA ROVINJ`
+- Str. 18: `Labin 6 045 9,3 15,95 34,6 33,5 31,2 60,0`
+- Str. 22: `Labin 199 44 1 350 10 5`
+- Str. 22: `Labin 2 782 527 1 350 251 5 240`
+- Str. 23: `Labin 10 662 1 821 5 496 1 190 302 3 251`
+- Str. 23: `Labin 2 965 606 989 439 341 686`
+- Str. 26: `Labin`
+- Str. 28: `ŽUPANIJA BUZET LABIN PAZIN POREČ PULA ROVINJ UMAG`
+- Str. 28: `ŽUPANIJA BUZET LABIN PAZIN POREČ PULA ROVINJ UMAG`
+- Str. 29: `Labin 1 120 1 111 63 9 4 - 4 734 7`
+## Godina: 2005 — `Izvješća_o_zdravstvenom_stanju_2005\2005_6.pdf`
+- Str. 5: `UKUPNO DZ LABIN OB PULA DZ UMAG`
+- Str. 5: `Izvor: Opća bolnica Pula, Dom zdravlja Labin i Umag`
+- Str. 6: `Labin`
+- Str. 6: `LIJEČENJA 8,1 7,2 7,1 11,7 9,7 18,1GODIŠNJA`
+- Str. 6: `*1 Godišnja zauzetost = b.o. dani / broj kreveta`
+- Str. 6: `Dnevna Godišnja LIJEČENJA`
+- Str. 7: `6.8. Ispisani bolesnici i bolnički dani u Općoj bolnici Pula i IDZ –stacionarima Labin i Pazin`
+## Godina: 2006 — `Izvješća_o_zdravstvenom_stanju_2006\2006_1.pdf`
+- Str. 10: `Labin 25 500 25 983 24 131`
+- Str. 12: `b.o.Labin 157 295 -138 53,2% 157 289 -132 54,4%`
+- Str. 12: `grad Labin 82 133 -51 61,7% 82 134 -52 61,2%`
+- Str. 12: `Kršan 18 52 -34 34,6% 22 44 -22 52,2%`
+- Str. 12: `Pićan 14 33 -19 42,4% 16 26 -10 63,3%`
+- Str. 12: `Raša 23 41 -18 56,1% 21 46 -25 47,0%`
+- Str. 12: `Kaštelir -Labinci 16 15 1 106,7% 13 15 -2 90,0%`
+## Godina: 2006 — `Izvješća_o_zdravstvenom_stanju_2006\2006_2.pdf`
+- Str. 10: `bolnica Pula, stacionar Doma zdravlja Labin i Pazin) u 2006. godini`
+- Str. 10: `Labin`
+- Str. 10: `X Bolesti dišnog sustava 1 847 21 25 1 893 9,2`
+- Str. 10: `perinatalnom razdoblju`
+- Str. 13: `2.10. Pobol evidentiran u stacionaru Doma zdravlja Labin u 2006. godini`
+- Str. 13: `X Bolesti dišnog sustava 21 7,7 284 13,5`
+- Str. 19: `Labin 47 51 62 60 8,7`
+- Str. 20: `Labin 10 5,2 5 7,1`
+- Str. 21: `Labin 125 8,1 135 7,9 145 7,6 78 7,3 82 7,0 87 7,0`
+## Godina: 2006 — `Izvješća_o_zdravstvenom_stanju_2006\2006_3.pdf`
+- Str. 3: `BUJE BUZET LABIN PAZIN POREČ PULA ROVINJ`
+- Str. 6: `Labin - 1`
+- Str. 8: `GODINA UKUPNO BUJE BUZET LABIN PAZIN POREČ PULA ROVIN`
+## Godina: 2006 — `Izvješća_o_zdravstvenom_stanju_2006\2006_4.pdf`
+- Str. 3: `ISTARSKE LJEKARNE PULA Pula Laginje Matka 1`
+- Str. 3: `USTANOVAvZAvZDRAVSTVENUvNJEGUvUvKUĆIv"KATURE" Labin Kature II 7/7`
+- Str. 3: `LJEKARNIČKAvJEDINICAvIIvLJEKARNAvBOBANOVIĆ -VUJNOVIĆv`
+- Str. 3: `LJEKARNIČKAvJEDINICAvI,IIvLJEKARNEv“VALUN”vPULA Pula Zagrebačkav29;vKamenjakv3v`
+- Str. 3: `LJEKARNIČKAvJEDINICAvIvLJEKARNAvBOBANOVIĆ -VUJNOVIĆv`
+- Str. 3: `LJEKARNIČKAvJEDINICA I.II LJEKARNA “Blitva” Rovinj Karera 22 e, Valbruna 2`
+- Str. 3: `LJEKARNIČKAvJEDINICAvIvLJEKARNEvv“vMIHOVILOVIĆ -`
+- Str. 3: `LJEKARNA “ŠKOKO” UMAG Umag Trgovačkav11`
+- Str. 3: `LJEKARNIČKAvJEDINICAvIvvLJEKARNEv"VAŠEvZD RAVLJE“ UMAG`
+- Str. 6: `županija Ukupno Buje Buzet Labin Novigrad Pazin Poreč Pula Rovinj Umag ukupno`
+- Str. 6: `županija Ukupno Buje Buzet Labin Novigrad Pazin Poreč Pula Rovinj Umag ukupno`
+- Str. 7: `županija Ukupno Buje Buzet Labin Novigrad Pazin Poreč Pula Rovinj Umag Ukupno`
+- Str. 7: `LJEKARNE 22 16 - 1 2 1 2 2 7 1 - 6`
+- Str. 7: `županija Ukupno Buje Buzet Labin Novigrad Pazin Poreč Pula Rovinj Umag Ukupno`
+- Str. 7: `LJEKARNE 10 7 - 1 1 1 1 1 1 1 - 3`
+- Str. 8: `IDZ ispostava Labin 86 60 14 3 - 2 10 31 - 3 23`
+- Str. 8: `I. ljekarne Pula 43 28 - - 19 - 1 8 - 7 8`
+- Str. 8: `I. ljekarne Umag, i`
+- Str. 10: `županija Ukupno Buje Buzet Labin Novigrad Pazin Poreč Pula Rovinj Umag Ukupno`
+- Str. 11: `županija Ukupno Buje Buzet Labin Novigrad Pazin Poreč Pula Rovinj Umag Ukupno`
+- Str. 17: `ISTARSKE LJEKARNE`
+- Str. 17: `LABIN`
+- Str. 23: `SPECIJALNOST županija Ukupno Buzet Labin Novi`
+- Str. 24: `SPECIJALNOST županija Ukupno Buzet Labin Pazin Poreč Pula Rovinj Umag ukupno`
+- Str. 24: `SPECIJALNOST županija Ukupno Buzet Labin Pazin Poreč Pula Rovinj Umag ukupno`
+- Str. 25: `LABIN`
+## Godina: 2006 — `Izvješća_o_zdravstvenom_stanju_2006\2006_5.pdf`
+- Str. 8: `LABIN 9 160 4 5 030 4`
+- Str. 12: `LABIN 6 709 8 5 725 8`
+- Str. 12: `LABIN 62 352 422 25 570 422`
+- Str. 14: `LABIN 34 708 929 16 800 422`
+- Str. 16: `BUZET LABIN PAZIN POREČ PULA ROVINJ`
+- Str. 16: `BUZET LABIN PAZIN POREČ PULA ROVINJ`
+- Str. 17: `BUZET LABIN PAZIN POREČ PULA ROVINJ`
+- Str. 17: `BUZET LABIN PAZIN POREČ PULA ROVINJ`
+- Str. 18: `Labin 6 182 8,42 14,41 32,03 31,01 28,91 57,61`
+- Str. 23: `Labin 192 48 80 12 9`
+- Str. 23: `Labin 3 363 556 1 402 299 1 334`
+- Str. 24: `Labin 11 071 1 194 5 432 1 142 305 3 755`
+- Str. 24: `Labin 2 995 428 885 637 244 795`
+- Str. 27: `Labin`
+- Str. 29: `ŽUPANIJA BUZET LABIN PAZIN POREČ PULA ROVINJ UMAG`
+- Str. 29: `ŽUPANIJA BUZET LABIN PAZIN POREČ PULA ROVINJ UMAG`
+- Str. 30: `Labin 1 478 1 456 75 22 4 - 6 778 7`
+## Godina: 2006 — `Izvješća_o_zdravstvenom_stanju_2006\2006_6.pdf`
+- Str. 5: `UKUPNO DZ LABIN OB PULA DZ UMAG`
+- Str. 6: `Ukupno Općačbolnica Pula Stacionar Labin Stacionar Pazin Bolnica "Prim. dr. M. Horvat" Rovinj`
+- Str. 6: `-GODIŠNJA`
+- Str. 6: `*1 Godišnja zauzetost = b.o. dani / broj kreveta`
+- Str. 6: `Dnevna Godišnja LIJEČENJA`
+- Str. 7: `6.8.čIspisaničbolesnicičičbolničkičdaniččučOpćojčbolnicičPulačičIDZč–stacionarima Labin i`
+## Godina: 2007 — `Izvješća_o_zdravstvenom_stanju_2007\2007_1a.pdf`
+- Str. 11: `Labin 25 500 25 983 101,89 24 131 92,87`
+- Str. 12: `Labin sv. 12.426 465 453 605 852 944 803 723 881 1.103 1.032 999 673 864 752 556 681 40`
+- Str. 12: `Kršan sv. 3.264 121 147 215 254 207 183 208 262 305 278 166 127 175 189 171 241 15`
+- Str. 12: `Raša sv. 3.535 113 155 208 258 229 173 185 296 351 300 230 130 192 214 191 306 4`
+- Str. 12: `Sv. Nedelja sv. 2.909 87 97 147 207 181 150 153 224 254 212 215 157 236 180 159 241 9`
+- Str. 13: `Kaštelir - Labinci sv. 1.334 67 66 93 99 64 87 90 85 120 104 74 65 80 75 72 89 4`
+- Str. 15: `b.o.Labin 151 270 -119 55,9 154 288 -134 53,5`
+- Str. 15: `grad Labin 72 144 -72 50,0 78 136 -58 57,5`
+- Str. 15: `Kršan 22 25 -3 88,0 22 42 -20 57,3`
+- Str. 15: `Raša 23 32 -9 71,9 20 45 -25 47,3`
+- Str. 15: `Kaštelir -Labinci 15 22 -7 68,2 13 16 -3 80,8`
+- Str. 16: `b.o.Labin 167 305 -138 54,8 158 295,4 -138 53,5`
+- Str. 16: `grad Labin 68 161 -93 42,2 75 141,8 -67 53,5`
+- Str. 16: `Kršan 28 39 -11 71,8 24 42,2 -18 61,2`
+- Str. 16: `Raša 31 39 -8 79,5 23 43,2 -20 56,7`
+- Str. 16: `Kaštelir -Labinci 9 19 -10 47,4 12 17,4 -5 71,7`
+## Godina: 2007 — `Izvješća_o_zdravstvenom_stanju_2007\2007_2.pdf`
+- Str. 9: `bolnica Pula, stacionar Doma zdravlja Labin , Pazin i Umag) u 2007. godini`
+- Str. 9: `DZ Labin`
+- Str. 9: `X Bolesti dišnog sustava 1 921 24 21 4 1 970 9,5`
+- Str. 9: `u perinatalnom razdoblju`
+- Str. 13: `2.13. Pobol evidentiran u stacionaru Doma zdravlja Labin u 2007. godini`
+- Str. 13: `X Bolesti dišnog sustava 24 8,0 325 13,5`
+- Str. 16: `2.16. Pobol evidentiran u Istarskim domovima zdravlja (stacionari u Labinu, Pazinu i`
+- Str. 16: `(stacionari u Labinu, Pazinu i Umagu) u 2007. godini`
+- Str. 17: `(stacionari u Labinu, Pazinu i Umagu) u 2007. godini`
+- Str. 17: `X Bolesti dišnog sustava`
+- Str. 24: `Labin 51 62 60 66 10,1`
+- Str. 25: `Labin 10 7,7 6 9,1`
+- Str. 26: `Labin 135 7,9 145 7,6 155 7,6 82 7,0 87 7,0 93 7,1`
+## Godina: 2007 — `Izvješća_o_zdravstvenom_stanju_2007\2007_3.pdf`
+- Str. 3: `BUJE BUZET LABIN PAZIN PORE Č PULA ROVINJ`
+- Str. 6: `Labin - 1`
+- Str. 8: `GODINA UKUPNO BUJE BUZET LABIN PAZIN PORE Č PULA ROVINJ`
+## Godina: 2007 — `Izvješća_o_zdravstvenom_stanju_2007\2007_4.pdf`
+- Str. 4: `Privatna ljekarna`
+- Str. 4: `LABIN Istarski domovi zdravlja- ispostava Labin`
+- Str. 4: `Privatne ljekarne (2)`
+- Str. 4: `KRŠAN Privatne ordinacije op će medicine (3)`
+- Str. 4: `Privatna ljekarna`
+- Str. 4: `RAŠA Privatna ordinacija op će medicine`
+- Str. 4: `SV. NEDELJA`
+- Str. 4: `Privatna ljekarna`
+- Str. 4: `Privatna ljekarna`
+- Str. 4: `Privatna ustanova- Ljekarni čka jedinica «Radoš»`
+- Str. 5: `Privatne ljekarne (3)`
+- Str. 5: `Istarske ljekarne, ljekarni čka jedinica Višnjan`
+- Str. 5: `KAŠTELIR- LABINCI Privatna ordinacija op će medicine`
+- Str. 5: `Privatna ljekarna`
+- Str. 5: `ISTARSKE LJEKARNE (3)`
+- Str. 9: `ISTARSKE LJEKARNE PULA Pula Laginje Matka 1`
+- Str. 9: `LJEKARNI ČKA JEDINICA, LJEKARNE «RADOŠ`
+- Str. 9: `USTANOVA ZA ZDRAVSTVENU NJEGU U KU ĆI "KATURE" Labin Kature II 7/7`
+- Str. 9: `LJEKARNI ČKA JEDINICA II LJEKARNA BOBANOVI Ć-VUJNOVI Ć`
+- Str. 9: `LJEKARNI ČKA JEDINICA, LJEKARNE «RADOŠ»`
+- Str. 9: `LJEKARNI ČKA JEDINICA I,II LJEKARNE “VALUN” PULA Pula Zagreba čka 29; Kamenjak 3`
+- Str. 9: `LJEKARNI ČKA JEDINICA I LJEKARNA BOBANOVI Ć-VUJNOVI Ć`
+- Str. 9: `LJEKARNI ČKA JEDINICA I.II LJEKARNA “Blitva” Rovinj Karera 2 2 e, Valbruna 2`
+- Str. 9: `LJEKARNI ČKA JEDINICA I LJEKARNE “ MIHOVILOVI Ć-`
+- Str. 9: `LJEKARNA “ŠKOKO” UMAG Umag Trgova čka 11`
+- Str. 9: `LJEKARNI ČKA JEDINICA I LJEKARNE "VAŠE ZDRAVLJE“ UMAG`
+- Str. 12: `županija Ukupno Buje Buzet Labin Novigrad Pazin Por e č Pula Rovinj Umag ukupno`
+- Str. 12: `županija Ukupno Buje Buzet Labin Novigrad Pazin Por e č Pula Rovinj Umag ukupno`
+- Str. 13: `županija Ukupno Buje Buzet Labin Novigrad Pazin Por e č Pula Rovinj Umag Ukupno`
+- Str. 13: `LJEKARNE 22 16 - 1 2 1 1 3 7 1 - 6`
+- Str. 13: `županija Ukupno Buje Buzet Labin Novigrad Pazin Por e č Pula Rovinj Umag Ukupno`
+- Str. 13: `LJEKARNE 11 8 - 1 1 1 1 2 1 1 - 3`
+- Str. 14: `IDZ ispostava Labin 84 60 13 3 - 2 10 32 - 3 21`
+- Str. 14: `I. ljekarne Pula 42 29 - - 19 - - 10 - 7 6`
+- Str. 14: `I. ljekarne Umag, i`
+- Str. 16: `županija Ukupno Buje Buzet Labin Novigrad Pazin Po re č Pula Rovinj Umag Ukupno`
+- Str. 17: `županija Ukupno Buje Buzet Labin Novigrad Pazin Po re č Pula Rovinj Umag Ukupno`
+- Str. 23: `ISTARSKE LJEKARNE`
+- Str. 23: `LABIN`
+- Str. 31: `SPECIJALNOST županija Ukupno Buzet Labin Novi`
+## Godina: 2007 — `Izvješća_o_zdravstvenom_stanju_2007\2007_5.pdf`
+- Str. 8: `LABIN 9 411 3 5 311 3`
+- Str. 12: `LABIN 7 350 4 5 185 4`
+- Str. 12: `LABIN 64 354 431 25 556 430`
+- Str. 14: `LABIN 38 399 957 18 223 902`
+- Str. 16: `BUZET LABIN PAZIN PORE Č PULA ROVINJ`
+- Str. 16: `BUZET LABIN PAZIN PORE Č PULA ROVINJ`
+- Str. 17: `BUZET LABIN PAZIN PORE Č PULA ROVINJ`
+- Str. 17: `BUZET LABIN PAZIN PORE Č PULA ROVINJ`
+- Str. 18: `Labin 6 143 9,12 14,78 35,60 33,89 31,84 59,84`
+- Str. 22: `Labin 174 207 66 139 29 22`
+- Str. 22: `Labin 1 595 6 826 463 1 262 321 235 190`
+- Str. 23: `Labin 9 546 11 452 1 356 5 362 1 224 345 3 395`
+- Str. 23: `Labin 3 348 3 549 341 898 815 365 578`
+- Str. 26: `Labin`
+- Str. 28: `ŽUPANIJA BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 28: `ŽUPANIJA BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 29: `Labin 1 443 1 416 102 27 10 2 4 752 10`
+## Godina: 2007 — `Izvješća_o_zdravstvenom_stanju_2007\2007_6.pdf`
+- Str. 4: `UKUPNO LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 5: `UKUPNO DZ LABIN OB PULA DZ UMAG`
+- Str. 5: `Izvor: Op ća bolnica Pula, Dom zdravlja Labin i Umag`
+- Str. 5: `DZ Labin`
+- Str. 6: `Labin`
+- Str. 6: `-GODIŠNJA ZAUZETOST`
+- Str. 6: `*1 Godišnja zauzetost = b.o. dani / broj kreveta`
+- Str. 6: `Dnevna Godišnja LIJE ČENJA`
+- Str. 7: `6.9. Ispisani bolesnici i bolni čki dani u Op ćoj bolnici Pula i IDZ – stacionarima Labin i`
+## Godina: 2008 — `Izvješća_o_zdravstvenom_stanju_2008\2008_1a.pdf`
+- Str. 11: `Labin 25 500 25 983 101,89 24 131 92,87`
+- Str. 12: `Labin sv. 12.426 465 453 605 852 944 803 723 881 1.103 1.032 999 673 864 752 556 681 40`
+- Str. 12: `Kršan sv. 3.264 121 147 215 254 207 183 208 262 305 278 166 127 175 189 171 241 15`
+- Str. 12: `Raša sv. 3.535 113 155 208 258 229 173 185 296 351 300 230 130 192 214 191 306 4`
+- Str. 12: `Sv. Nedelja sv. 2.909 87 97 147 207 181 150 153 224 254 212 215 157 236 180 159 241 9`
+- Str. 13: `Kaštelir - Labinci sv. 1.334 67 66 93 99 64 87 90 85 120 104 74 65 80 75 72 89 4`
+- Str. 16: `b.o.Labin 185 287 -102 64.5 167 291 -124 57.4`
+- Str. 16: `grad Labin 88 143 -55 61.5 78 144.4 -66 54.7`
+- Str. 16: `Kršan 18 30 -12 60.0 23 37.6 -14 65.6`
+- Str. 16: `Raša 30 60 -30 50.0 26 44.2 -18 60.5`
+- Str. 16: `Kaštelir -Labinci 6 22 -16 27.3 11 18.8 -8 61.2`
+## Godina: 2008 — `Izvješća_o_zdravstvenom_stanju_2008\2008_2.pdf`
+- Str. 13: `2.12. Pobol evidentiran u stacionaru Doma zdravlja Labin u 2008. godini`
+- Str. 13: `X Bolesti dišnog sustava 21 6,9 324 15,4`
+- Str. 15: `2.15. Pobol (broj ispisanih bolesnika) u stacionarima IDZ (Labin , Pazin i Umag) u`
+- Str. 15: `DZ Labin`
+- Str. 15: `X Bolesti dišnog sustava 21 21 14 56 0,3`
+- Str. 15: `u perinatalnom razdoblju`
+- Str. 16: `2.16. Pobol evidentiran u Istarskim domovima zdravlja (stacionari u Labinu, Pazinu i`
+- Str. 16: `(stacionari u Labinu, Pazinu i Umagu) u 2008. godini`
+- Str. 17: `(stacionari u Labinu, Pazinu i Umagu) u 2008. godini`
+- Str. 17: `X Bolesti dišnog sustava`
+- Str. 24: `Labin 62 60 66 52 8,7`
+- Str. 25: `Labin 5 6,0 3 6,1`
+- Str. 26: `Labin 145 7,6 155 7,6 160 7,5 87 7,0 93 7,1 96 7,1`
+## Godina: 2008 — `Izvješća_o_zdravstvenom_stanju_2008\2008_3.pdf`
+- Str. 3: `BUJE BUZET LABIN PAZIN PORE Č PULA ROVINJ`
+- Str. 6: `Labin 1 2`
+- Str. 8: `GODINA UKUPNO BUJE BUZET LABIN PAZIN PORE Č PULA ROVINJ`
+## Godina: 2008 — `Izvješća_o_zdravstvenom_stanju_2008\2008_4.pdf`
+- Str. 3: `ISTARSKE LJEKARNE PULA Pula Laginje Matka 1`
+- Str. 3: `LJEKARNI ČKA JEDINICA, LJEKARNE «RADOŠ» Funtana Istarska 37`
+- Str. 3: `USTANOVA ZA ZDRAVSTVENU NJEGU U KU ĆI "KATURE" Labin Kature II 7/7`
+- Str. 3: `LJEKARNI ČKA JEDINICA II LJEKARNA BOBANOVI Ć-VUJNOVI Ć`
+- Str. 3: `LJEKARNI ČKA JEDINICA, LJEKARNE «RADOŠ» Pazin E. Jeluši ća 1`
+- Str. 3: `LJEKARNI ČKA JEDINICA I,II LJEKARNE “VALUN” PULA Pula Zagreba čka 29; Kamenjak 3`
+- Str. 3: `LJEKARNI ČKA JEDINICA I LJEKARNA BOBANOVI Ć-VUJNOVI Ć`
+- Str. 3: `LJEKARNI ČKA JEDINICA I.II LJEKARNA “Blitva” Rovinj Karera 2 2 e, Valbruna 2`
+- Str. 3: `LJEKARNI ČKA JEDINICA I LJEKARNE “ MIHOVILOVI Ć-`
+- Str. 3: `LJEKARNA “ŠKOKO” UMAG Umag Trgova čka 11`
+- Str. 3: `LJEKARNI ČKA JEDINICA I LJEKARNE "VAŠE ZDRAVLJE“ UMAG Umag J adranska cesta 22`
+- Str. 7: `Privatna ljekarna`
+- Str. 7: `LABIN Istarski domovi zdravlja- ispostava Labin`
+- Str. 7: `Privatne ljekarne (2)`
+- Str. 7: `KRŠAN Privatne ordinacije op će medicine (3)`
+- Str. 7: `Privatna ljekarna`
+- Str. 7: `RAŠA Privatna ordinacija op će medicine`
+- Str. 7: `Privatna ljekarna`
+- Str. 7: `SV. NEDELJA Privatna ordinacija op će medicine`
+- Str. 7: `Privatna ljekarna`
+- Str. 7: `Privatna ustanova- Ljekarni čka jedinica «Radoš»`
+- Str. 8: `Privatne ljekarne (3)`
+- Str. 8: `Istarske ljekarne, ljekarni čka jedinica Višnjan`
+- Str. 8: `KAŠTELIR- LABINCI Privatna ordinacija op će medicine`
+- Str. 8: `Privatna ljekarna (2)`
+- Str. 8: `ISTARSKE LJEKARNE (3)`
+- Str. 11: `Privatna ljekarna`
+- Str. 11: `županija Ukupno Buje Buzet Labin Novigrad Pazin Por e č Pula Rovinj Umag ukupno`
+- Str. 12: `županija Ukupno Buje Buzet Labin Novigrad Pazin Por e č Pula Rovinj Umag ukupno`
+- Str. 12: `županija Ukupno Buje Buzet Labin Novigrad Pazin Por e č Pula Rovinj Umag Ukupno`
+- Str. 12: `LJEKARNE 24 16 - 1 2 1 1 3 7 1 - 8`
+- Str. 12: `županija Ukupno Buje Buzet Labin Novigrad Pazin Por e č Pula Rovinj Umag Ukupno`
+- Str. 12: `LJEKARNE 11 8 - 1 1 1 1 2 1 1 - 3`
+- Str. 13: `IDZ ispostava Labin 88 61 15 2 - 2 10 32 - 3 24`
+- Str. 13: `I. ljekarne Pula 42 27 - - 17 - - 10 - 7 8`
+- Str. 13: `I. ljekarne Umag, i`
+- Str. 15: `županija Ukupno Buje Buzet Labin Novigrad Pazin Po re č Pula Rovinj Umag Ukupno`
+- Str. 16: `županija Ukupno Buje Buzet Labin Novigrad Pazin Po re č Pula Rovinj Umag Ukupno`
+- Str. 22: `ISTARSKE LJEKARNE`
+- Str. 22: `LABIN`
+## Godina: 2008 — `Izvješća_o_zdravstvenom_stanju_2008\2008_5.pdf`
+- Str. 4: `Kaštelir-Labinci 1 1 1 -`
+- Str. 4: `Kršan 3 2 2 1`
+- Str. 4: `Labin 9 8 8 1`
+- Str. 4: `Raša 1 2 2 -1`
+- Str. 4: `Sv.Nedelja 1 1 1 -`
+- Str. 5: `Labin 1 1 1 -`
+- Str. 9: `LABIN 10 100 7 5 454 7`
+- Str. 14: `LABIN 6 234 17 4 230 17`
+- Str. 14: `LABIN 59 406 448 32 821 448`
+- Str. 16: `LABIN 41 866 1 368 21 395 1 368`
+- Str. 18: `Labin 2 2 2 -`
+- Str. 18: `BUZET LABIN PAZIN PORE Č PULA ROVINJ`
+- Str. 19: `BUZET LABIN PAZIN PORE Č PULA ROVINJ`
+- Str. 19: `BUZET LABIN PAZIN PORE Č PULA ROVINJ`
+- Str. 19: `BUZET LABIN PAZIN PORE Č PULA ROVINJ`
+- Str. 20: `Labin 6 029 8,17 12,30 34,12 29,48 30,35 60,19`
+- Str. 23: `Kaštelir-Labinci - 1 -1`
+- Str. 23: `Kršan 2 2 -`
+- Str. 23: `Labin 6 7 -1`
+- Str. 23: `Raša 1 2 -1`
+- Str. 23: `Sv.Nedelja - 1 -1`
+- Str. 25: `Labin 205 438 108 146 34 36`
+- Str. 25: `Labin 1 501 9 084 566 1 133 274 291 210`
+- Str. 26: `Labin 9 710 13 340 1 214 5 132 1 072 312 3 730`
+- Str. 26: `Labin 3 294 3 337 279 633 414 289 580`
+- Str. 29: `Labin 5 7 403 269 738 53 892 204 4 998 249`
+- Str. 30: `Kaštelir-Labinci - - -`
+- Str. 30: `Kršan 1 1 -`
+- Str. 30: `Labin 4 4 -`
+- Str. 30: `Raša 1 1 -`
+- Str. 30: `Sv.Nedelja 1 1 -`
+- Str. 32: `ŽUPANIJA BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 32: `ŽUPANIJA BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 33: `Labin 1 1 -`
+- Str. 33: `Labin 1 378 1 359 126 19 5 - 8 736 7`
+- Str. 34: `Labin 1 1 -`
+## Godina: 2008 — `Izvješća_o_zdravstvenom_stanju_2008\2008_6.pdf`
+- Str. 4: `UKUPNO LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 5: `UKUPNO IDZ-LABIN OB PULA IDZ-UMAG`
+- Str. 5: `Izvor: Op ća bolnica Pula, Istarski domovi zdravlja- Labin i U mag`
+- Str. 5: `DZ Labin`
+- Str. 6: `Labin`
+- Str. 6: `-GODIŠNJA ZAUZETOST`
+- Str. 6: `*1 Godišnja zauzetost = b.o. dani / broj kreveta`
+- Str. 6: `Dnevna Godišnja LIJE ČENJA`
+- Str. 7: `6.9. Ispisani bolesnici i bolni čki dani u Op ćoj bolnici Pula i IDZ – stacionarima Labin i`
+## Godina: 2008 — `Izvješća_o_zdravstvenom_stanju_2008\2008_7.pdf`
+- Str. 3: `Labinština 21.006 397 574 2.566 5.300 10.194 6.504 2.799 891 764 1.086 21 8 96 1.115 5.31`
+- Str. 3: `Labin sv. 10.903 167 283 1.137 2.368 5.590 3.361 1. 609 620 509 777 18 6 48 801 7.35`
+- Str. 3: `Kršan sv. 2.781 35 101 540 644 1.310 838 402 70 64 66 1 - 20 67 2.41`
+- Str. 3: `Raša sv. 3.059 89 43 181 1.208 1.359 970 304 85 78 98 2 - 1 100 3.27`
+- Str. 3: `Sv. Nedelja sv. 2.578 68 85 353 628 1.249 884 298 6 7 85 89 - 2 19 91 3.53`
+- Str. 4: `Labinci`
+- Str. 5: `Labinština 24.131 12.356 10.816 8.144 4.798 3.509 7 .365 3.924 5.950 3.634 3.949 352 44.82 24.66`
+- Str. 8: `Labinština dolasci 196642 10755 185887 100 100 100`
+- Str. 8: `Labinci 3.973.302.00 11.888.902.00 1.334 8.912.22 2 .978.49`
+- Str. 8: `Kršan 5.104.752.34 17.994.583.54 3.264 5.513.05 1.5 63.96`
+- Str. 9: `Labin 32.431.416.00 56.871.982.00 12.426 4.576.85 2 .609.96`
+- Str. 9: `Sveta Nedelja 5.700.689.76 12.467.574.75 2.909 4.28 5.86 1.959.67`
+- Str. 9: `Raša 7.159.622.36 12.480.663.70 3.535 3.530.60 2.02 5.35`
+- Str. 10: `Labin ukupno 956 883 953 790 702 6.49`
+- Str. 11: `Labin 909 574 63,2 71 42 233 159 349 202 194 135 38 22 24 14`
+- Str. 12: `Labin 909 574 21 10 83 49 135 89 68 54 66 45 92 69 122 89 157 110 130 52 35 7`
+- Str. 15: `PRAVO U SOCIJALNOJ SKRBI Republika Hrvatska Istarska Struktura % (RH=100) Buje Labin Pazin Buzet PO Pore č Pula Rovinj`
+## Godina: 2009 — `Izvješća_o_zdravstvenom_stanju_2009\2009_1.pdf`
+- Str. 4: `(NN 4/95.), Zakonom o službenoj statistici (NN 103/ 03.) i Godišnjim provedbenim planom`
+- Str. 4: `godišnjih izvješ ća o provedbi Plana za zdravlje; za izradu slika zdravlja gra ñana Pule i Labina.`
+- Str. 8: `Labin 25 500 25 983 101,89 24 131 92,87`
+- Str. 9: `Labin sv. 12.426 465 453 605 852 944 803 723 881 1.103 1.032 999 673 864 752 556 681 40`
+- Str. 9: `Kršan sv. 3.264 121 147 215 254 207 183 208 262 305 278 166 127 175 189 171 241 15`
+- Str. 9: `Raša sv. 3.535 113 155 208 258 229 173 185 296 351 300 230 130 192 214 191 306 4`
+- Str. 9: `Sv. Nedelja sv. 2.909 87 97 147 207 181 150 153 224 254 212 215 157 236 180 159 241 9`
+- Str. 10: `Kaštelir - Labinci sv. 1.334 67 66 93 99 64 87 90 85 120 104 74 65 80 75 72 89 4`
+- Str. 11: `Labinci 81 145 498 341 236 579 1301`
+- Str. 11: `Kršan 173 314 1276 1061 714 1603 3538`
+- Str. 11: `Labin 622 1169 4615 4120 2759 5968 13285`
+- Str. 11: `Raša 163 244 972 971 604 1392 2954`
+- Str. 11: `Sveta Nedelja 159 153 775 719 543 1078 2349`
+- Str. 14: `b.o.Labin 183 308 -125 59.4% 169 293 -124 57.6%`
+- Str. 14: `grad Labin 87 162 -75 53.7% 79 149 -69 53.8%`
+- Str. 14: `Kršan 19 40 -21 47.5% 21 37 -16 60.4%`
+- Str. 14: `Raša 34 45 -11 75.6% 28 43 -15 66.6%`
+- Str. 14: `Sv.Nedelja 31 39 -8 79.5% 26 37 -10 71.9%`
+- Str. 14: `Kaštelir -Labinci 17 21 -4 81.0% 13 20 -7 66.1%`
+## Godina: 2009 — `Izvješća_o_zdravstvenom_stanju_2009\2009_10.pdf`
+- Str. 7: `Labinština dolasci 203819 9049 194770 104 84 105`
+- Str. 7: `Kršan 4.258.570.13 18.114.784.95 3.264 5.549.87 1.304.71`
+- Str. 7: `Labinci 3.304.722.00 7.113.320.00 1.334 5.332.32 2.477.30`
+- Str. 8: `Labin 29.709.476.00 51.082.498.00 12.426 4.110.94 2.390.9 1`
+- Str. 8: `Sveta Nedelja 4.665.201.63 10.577.071.06 2.909 3.635.98 1.603.71`
+- Str. 8: `Raša 6.146.682.99 12.657.749.43 3.535 3.580.69 1.738.81`
+- Str. 9: `Labin ukupno 883 953 790 702 938 8,7*`
+- Str. 10: `Labin 1221 755 61,8 90 61 293 207 452 240 290 188 54 30 42 29`
+- Str. 11: `Labin 1221 755 35 16 134 68 182 122 110 77 100 65 127 84 182 135 177 125 143 59 31 4`
+- Str. 14: `PRAVO U SOCIJALNOJ SKRBI Republika Hrvatska Istarska Struktura % (RH=100) Buje Labin Pazin Buzet PO Pore č Pula Rovinj`
+## Godina: 2009 — `Izvješća_o_zdravstvenom_stanju_2009\2009_2.pdf`
+- Str. 17: `2.20. Pobol (broj ispisanih bolesnika) u stacionarima IDZ (Labin , Pazin i Umag) u`
+- Str. 17: `Labin Pazin Umag Broj Na 1000`
+- Str. 17: `X Bolesti dišnog sustava 22 36 30 88 0,4`
+- Str. 17: `2.21. Pobol registriran u stacionaru Doma zdravlja Labin u 2009. godini`
+- Str. 17: `X Bolesti dišnog sustava 22 5,4 10 12 362 16,5`
+- Str. 19: `2.24. Pobol registriran u Istarskim domovima zdravlja (stacionari u Labinu, Pazinu i`
+- Str. 19: `(stacionari u Labinu, Pazinu i Umagu ) u 2009. godini`
+- Str. 20: `domovima zdravlja (stacionari u Labinu, Pazinu i Umagu) u 2009. godini`
+- Str. 20: `domovima zdravlja (stacionari u Labinu, Pazinu i Umagu ) u 2009. godini`
+- Str. 20: `(stacionari u Labinu, Pazinu i Umagu ) u 2009. godini`
+- Str. 21: `domovima zdravlja (stacionari u Labinu, Pazinu i Umagu ) u 2009. godini`
+- Str. 21: `domovima zdravlja (stacionari u Labinu, Pazinu i Umagu ) u 2009. godini`
+## Godina: 2009 — `Izvješća_o_zdravstvenom_stanju_2009\2009_4.pdf`
+- Str. 20: `1. Istarski domovi zdravlja Ispostava Labin`
+## Godina: 2009 — `Izvješća_o_zdravstvenom_stanju_2009\2009_5.pdf`
+- Str. 20: `Labin 62 60 66 52 53 8,2`
+- Str. 21: `Labin 3 3,0 2 3,8`
+- Str. 22: `Labin 155 7,6 160 7,5 163 7,3 93 7,1 96 7,1 98 6,9`
+## Godina: 2009 — `Izvješća_o_zdravstvenom_stanju_2009\2009_6.pdf`
+- Str. 3: `BUJE BUZET LABIN PAZIN PORE Č PULA ROVINJ`
+- Str. 6: `UKUPNO BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 7: `Labin Zdravstvena ustanova Gastroenteritis Noroviru s 24`
+- Str. 9: `Labin 1 2`
+- Str. 11: `GODINA UKUPNO BUJE BUZET LABIN PAZIN PORE Č PULA ROVINJ`
+- Str. 18: `5. Kršan 3 1,5 30 1,5`
+- Str. 18: `6. Labin 11 5,4 110 5,4`
+- Str. 18: `12. Raša 6 3,0 60 3,0`
+- Str. 19: `6.27. Broj to čaka uzorkovanja mora s godišnjom ocjenom`
+- Str. 19: `Kršan 3 3 100,0`
+- Str. 19: `Labin 11 11 100,0`
+- Str. 19: `Raša 6 6 100,0`
+- Str. 19: `OCJENA GODIŠNJA I KONA ČNA OCJENA`
+## Godina: 2009 — `Izvješća_o_zdravstvenom_stanju_2009\2009_7.pdf`
+- Str. 3: `ISTARSKE LJEKARNE PULA Pula Laginje Matka 1`
+- Str. 3: `USTANOVA ZA ZDRAVSTVENU NJEGU U KU ĆI "KATURE" Labin Kature II 7/7`
+- Str. 3: `LJEKARNE «RADOŠ» Pazin Pazin E. Jeluši ća 1`
+- Str. 3: `- Ljekarni čka jedinica Funtana Funtana Istarska 34`
+- Str. 3: `LJEKARNE “VALUN” PULA Pula Zagreba čka 29`
+- Str. 3: `- Ljekarni čka jedinica Pula Pula Kamenjak 3`
+- Str. 3: `- Ljekarni čka jedinica Barban Barban Barban bb`
+- Str. 3: `LJEKARNA BOBANOVI Ć-VUJNOVI Ć PULA Pula Monte Paradiso 5a`
+- Str. 3: `- Ljekarni čka jedinica Mar čana Mar čana Mar čana 158 A`
+- Str. 3: `LJEKARNE “Blitva” Rovinj Rovinj Karera 22 e,`
+- Str. 3: `- Ljekarni čka jedinica Rovinj Rovinj Valbruna 2`
+- Str. 3: `LJEKARNI ČKA JEDINICA I LJEKARNE “ MIHOVILOVI Ć-`
+- Str. 3: `LJEKARNA “ŠKOKO” UMAG Umag Trgova čka 11`
+- Str. 3: `- Ljekarni čka jedinica Rabac Rabac O M Tita bb`
+- Str. 3: `LJEKARNI ČKA JEDINICA I LJEKARNE "VAŠE ZDRAVLJE“ UMAG Umag J adranska cesta 22`
+- Str. 7: `Privatna ljekarna`
+- Str. 7: `LABIN Istarski domovi zdravlja- ispostava Labin`
+- Str. 7: `Privatne ljekarne (2)`
+- Str. 7: `KRŠAN Privatne ordinacije op će medicine (3)`
+- Str. 7: `Privatna ljekarna`
+- Str. 7: `RAŠA Privatna ordinacija op će medicine`
+- Str. 7: `Privatna ljekarna`
+- Str. 7: `SV. NEDELJA Privatna ordinacija op će medicine`
+- Str. 7: `Privatna ljekarna`
+- Str. 7: `Privatna ustanova- Ljekarni čka jedinica «Radoš»`
+- Str. 7: `Privatna ljekarna`
+- Str. 8: `Privatne ljekarne (3)`
+- Str. 8: `Istarske ljekarne, ljekarni čka jedinica Višnjan`
+- Str. 8: `KAŠTELIR- LABINCI Privatna ordinacija op će medicine`
+- Str. 8: `Privatna ljekarna (1)`
+- Str. 11: `Ustanova – Ljekarni čka jedinica i lj. «Blitva»`
+- Str. 11: `Privatna ljekarna`
+- Str. 11: `županija Ukupno Buje Buzet Labin Novigrad Pazin Por e č Pula Rovinj Umag ukupno`
+- Str. 12: `županija Ukupno Buje Buzet Labin Novigrad Pazin Por e č Pula Rovinj Umag ukupno`
+- Str. 12: `županija Ukupno Buje Buzet Labin Novigrad Pazin Por e č Pula Rovinj Umag Ukupno`
+- Str. 12: `LJEKARNE 24 16 - 1 2 1 1 3 7 1 - 8`
+- Str. 12: `županija Ukupno Buje Buzet Labin Novigrad Pazin Por e č Pula Rovinj Umag Ukupno`
+- Str. 12: `LJEKARNE 11 8 - 1 1 1 1 2 1 1 - 3`
+- Str. 13: `IDZ ispostava Labin 83 59 14 2 - 2 10 31 - 3 21`
+- Str. 13: `I. ljekarne Pula 46 30 - - 19 - 1 10 - 7 9`
+## Godina: 2009 — `Izvješća_o_zdravstvenom_stanju_2009\2009_8.pdf`
+- Str. 4: `Kaštelir-Labinci 1 1 -`
+- Str. 4: `Kršan 3 2 1`
+- Str. 4: `Labin 9 8 1`
+- Str. 4: `Raša 1 2 -1`
+- Str. 4: `Sv.Nedelja 1 1 -`
+- Str. 5: `Labin 1 1 -`
+- Str. 9: `LABIN 7 448 16 4 796 16`
+- Str. 14: `LABIN 9 549 10 5 948 10`
+- Str. 14: `LABIN 70 624 349 34 122 349`
+- Str. 16: `LABIN 50 352 1 732 23 502 1 732`
+- Str. 18: `Labin 2 2 -`
+- Str. 18: `LABIN 10.212 10.619 12.007 -1.388`
+- Str. 18: `BUZET LABIN PAZIN PORE Č PULA ROVINJ`
+- Str. 19: `BUZET LABIN PAZIN PORE Č PULA ROVINJ`
+- Str. 19: `BUZET LABIN PAZIN PORE Č PULA ROVINJ`
+- Str. 19: `BUZET LABIN PAZIN PORE Č PULA ROVINJ`
+- Str. 20: `Labin 6 398 7,80 13,91 42,97 37,03 34,44 63,52`
+- Str. 23: `Kaštelir-Labinci - 1 -1`
+- Str. 23: `Kršan 2 2 -`
+- Str. 23: `Labin 6 7 -1`
+- Str. 23: `Raša 1 2 -1`
+- Str. 23: `Sv.Nedelja - 1 -1`
+- Str. 25: `Labin 251 397 112 153 28 - 14`
+- Str. 25: `Labin 1 526 2 693 626 985 198 2 176`
+- Str. 26: `Labin 9 816 11 337 1 150 5 145 1 039 329 3 518`
+- Str. 26: `Labin 3 449 4 309 371 799 474 358 644`
+- Str. 29: `Labin 5 7 269 224 774 58 897 241 4 916 159`
+- Str. 30: `Kaštelir-Labinci - - -`
+- Str. 30: `Kršan 1 1 -`
+- Str. 30: `Labin 4 4 -`
+- Str. 30: `Raša 1 1 -`
+- Str. 30: `Sv.Nedelja 1 1 -`
+- Str. 32: `ŽUPANIJA BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 32: `ŽUPANIJA BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 33: `Labin 1 1 -`
+- Str. 33: `Labin 1 370 1 355 159 15 3 - 3 531 4`
+- Str. 34: `Labin 1 1 -`
+## Godina: 2009 — `Izvješća_o_zdravstvenom_stanju_2009\2009_9.pdf`
+- Str. 5: `UKUPNO LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 6: `UKUPNO IDZ-LABIN OB PULA IDZ-UMAG`
+- Str. 6: `DZ Labin`
+- Str. 7: `Labin`
+- Str. 7: `-GODIŠNJA ZAUZETOST`
+- Str. 7: `*1 Godišnja zauzetost = b.o. dani / broj kreveta`
+- Str. 7: `Dnevna Godišnja LIJE ČENJA`
+- Str. 8: `9.10. Ispisani bolesnici i bolni čki dani u Op ćoj bolnici Pula, IDZ – stacionarima Labin,`
+## Godina: 2010 — `Izvješća_o_zdravstvenom_stanju_2010\2010_1.pdf`
+- Str. 4: `(NN 4/95.), Zakonom o službenoj statistici (NN 103/ 03.) i Godišnjim provedbenim planom`
+- Str. 4: `godišnjih izvješ ća o provedbi Plana za zdravlje; za izradu slika zdravlja gra đana Pule i Labina.`
+- Str. 8: `Labin 25 500 25 983 101,89 24 131 92,87`
+- Str. 9: `Labin sv. 12.426 465 453 605 852 944 803 723 881 1.103 1.032 999 673 864 752 556 681 40`
+- Str. 9: `Kršan sv. 3.264 121 147 215 254 207 183 208 262 305 278 166 127 175 189 171 241 15`
+- Str. 9: `Raša sv. 3.535 113 155 208 258 229 173 185 296 351 300 230 130 192 214 191 306 4`
+- Str. 9: `Sv. Nedelja sv. 2.909 87 97 147 207 181 150 153 224 254 212 215 157 236 180 159 241 9`
+- Str. 10: `Kaštelir - Labinci sv. 1.334 67 66 93 99 64 87 90 85 120 104 74 65 80 75 72 89 4`
+- Str. 11: `Labin 72,62 12.426 171,11 2.375 19,11 1.989 16,01`
+- Str. 11: `Kršan 122,82 3.264 26,58 737 22,58 601 18,41`
+- Str. 11: `Raša 79,51 3.535 44,46 734 20,76 711 20,11`
+- Str. 11: `Sveta Nedelja 64,13 2.909 45,36 538 18,49 580 19,94`
+- Str. 11: `Kaštelir-Labinci 35,36 1.334 37,73 325 24,36 236 17 ,69`
+- Str. 12: `Labin 748 504 1.216 767 7.874 7.422 4.786 10.532 23.317 22.065`
+- Str. 16: `b.o.Labin 181 304 -123 59,5 173,4 294,8 -121,4 58,8`
+- Str. 16: `grad Labin 79 157 -78 50,3 78,8 153,4 -74,6 51,5`
+- Str. 16: `Kršan 26 37 -11 70,3 22,6 34,2 -11,6 67,5`
+- Str. 16: `Raša 32 42 -10 76,2 30,0 43,6 -13,6 70,6`
+- Str. 16: `Sv.Nedelja 29 43 -14 67,4 28,0 38,0 -10,0 74,2`
+- Str. 16: `Kaštelir -Labinci 20 19 1 105,3 13,4 20,6 -7,2 65,8`
+## Godina: 2010 — `Izvješća_o_zdravstvenom_stanju_2010\2010_10.pdf`
+- Str. 3: `Labinština 21.006 397 574 2.566 5.300 10.194 6.504 2.799 891 764 1.086 21 8 96 1.115 5,31`
+- Str. 3: `Labin 10.903 167 283 1.137 2.368 5.590 3.361 1.609 620 509 777 18 6 48 801 7,35`
+- Str. 3: `Kršan 2.781 35 101 540 644 1.310 838 402 70 64 66 1 - 20 67 2,41`
+- Str. 3: `Raša 3.059 89 43 181 1.208 1.359 970 304 85 78 98 2 - 1 100 3,27`
+- Str. 3: `Sv. Nedelja 2.578 68 85 353 628 1.249 884 298 67 85 89 - 2 19 91 3,53`
+- Str. 4: `Labinci 1.108 9 42 199 298 477 291 160 26 31 43 1 1 7 45 4, 06`
+- Str. 12: `Labinština dolasci 199.296 8.441 190.855 97,8 93,3 98, 0`
+- Str. 12: `Kršan 3.805.005,00 18.161.160,00 3.264 5.564,08 1.1 65,75`
+- Str. 12: `Labin 28.180.565,00 62.132.300,00 12.426 5.000,19 2 .267,87`
+- Str. 13: `Sveta Nedelja 5.724.547,00 11.304.827,00 2.909 3.88 6,16 1.967,87`
+- Str. 13: `Labinci 2.633.997,00 5.175.811,00 1.334 3.879,92 1. 974,51`
+- Str. 13: `Raša 5.438.593,00 10.522.613,00 3.535 2.976,69 1.53 8,50`
+- Str. 14: `Labin ukupno 883 953 790 702 938 1060 9,8*`
+- Str. 15: `Labin 1255 696 55,5 69 45 286 180 491 224 300 182 57 32 52 33`
+- Str. 16: `Labin 1255 696 51 12 127 54 193 114 129 86 108 67 107 60 154 100 202 135 144 61 40 7`
+- Str. 19: `PRAVO U SOCIJALNOJ SKRBI Republika Hrvatska Istarska Struktura % (RH=100) Buje Labin Pazin Buzet PO Pore č Pula Rovinj`
+- Str. 20: `Buje Buzet Labin Pazin Pore č Pula Rovinj`
+## Godina: 2010 — `Izvješća_o_zdravstvenom_stanju_2010\2010_2.pdf`
+- Str. 19: `2.22. Pobol (broj ispisanih bolesnika) u stacionarima IDZ (Labin , Pazin i Umag) u`
+- Str. 19: `Labin Pazin Umag Broj Na 1000`
+- Str. 19: `X Bolesti dišnog sustava 19 39 11 69 0,3`
+- Str. 19: `2.23. Pobol registriran u stacionaru IDZ Labin u 2010. godini`
+- Str. 19: `X Bolesti dišnog sustava 19 5,6 6 13 302 15,9`
+- Str. 21: `2.26. Pobol registriran u Istarskim domovima zdravlja (stacionari u Labinu, Pazinu i`
+- Str. 21: `(stacionari u Labinu, Pazinu i Umagu ) u 2010. godini`
+- Str. 22: `domovima zdravlja (stacionari u Labinu, Pazinu i Umagu) u 2010. godini`
+- Str. 22: `domovima zdravlja (stacionari u Labinu, Pazinu i Umagu ) u 2010. godini`
+- Str. 22: `(stacionari u Labinu, Pazinu i Umagu ) u 2010. godini`
+- Str. 23: `domovima zdravlja (stacionari u Labinu, Pazinu i Umagu ) u 2010. godini`
+- Str. 23: `domovima zdravlja (stacionari u Labinu, Pazinu i Umagu ) u 2010. godini`
+- Str. 23: `2.33. Pobol registriran u Istarskim domovima zdravlja (hemodijalize u Labinu i`
+- Str. 23: `Labin muški 1899 - - 209 - 602 374 401 313`
+## Godina: 2010 — `Izvješća_o_zdravstvenom_stanju_2010\2010_4.pdf`
+- Str. 21: `1. Istarski domovi zdravlja Ispostava Labin`
+## Godina: 2010 — `Izvješća_o_zdravstvenom_stanju_2010\2010_5.pdf`
+- Str. 20: `Labin 60 66 52 53 57 8.7`
+- Str. 21: `Labin 4 3,9 3 6,7`
+- Str. 22: `Labin 160 7,5 163 7,3 167 7,2 96 7,1 98 6,9 101 7,0`
+## Godina: 2010 — `Izvješća_o_zdravstvenom_stanju_2010\2010_6.pdf`
+- Str. 3: `BUJE BUZET LABIN PAZIN PORE Č PULA ROVINJ`
+- Str. 6: `UKUPNO BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 11: `GODINA UKUPNO BUJE BUZET LABIN PAZIN PORE Č PULA ROVINJ`
+- Str. 19: `6.26. Op ćine/gradovi po broju to čaka ispitivanja mora, broju ispitivanja i godišnjoj`
+- Str. 19: `Kršan 3 1 1 1 30`
+- Str. 19: `Labin 9 9 90`
+- Str. 19: `Raša 6 6 60`
+- Str. 19: `OCJENA GODIŠNJA I KONA ČNA OCJENA`
+## Godina: 2010 — `Izvješća_o_zdravstvenom_stanju_2010\2010_7.pdf`
+- Str. 3: `Ljekarne ISTARSKE LJEKARNE PULA Pula Laginje Matka 1 1`
+- Str. 3: `Labin Kature II 7/7 1`
+- Str. 3: `Ljekarne: 7`
+- Str. 3: `LJEKARNE «RADOŠ» Pazin Pazin E. Jeluši ća 1 1`
+- Str. 3: `- Ljekarni čka jedinica Funtana Funtana Istarska 34`
+- Str. 3: `LJEKARNE “VALUN” PULA Pula Zagreba čka 29 1`
+- Str. 3: `- Ljekarni čka jedinica Pula Pula Kamenjak 3`
+- Str. 3: `- Ljekarni čka jedinica Barban Barban Barban bb`
+- Str. 3: `LJEKARNA BOBANOVI Ć-VUJNOVI Ć PULA Pula Monte Paradiso 5a 1`
+- Str. 3: `- Ljekarni čka jedinica Mar čana Mar čana Mar čana 158 A`
+- Str. 3: `LJEKARNE “Blitva” Rovinj Rovinj Karera 22 e, 1`
+- Str. 3: `- Ljekarni čka jedinica Rovinj Rovinj Valbruna 2`
+- Str. 3: `LJEKARNE “ MIHOVILOVI Ć-MUŠKARDIN” ROVINJ Rovinj Istarska bb 1`
+- Str. 3: `- Ljekarni čka jedinica Rovinj Rovinj Istarska bb`
+- Str. 3: `- Ljekarni čka jedinica Bale Bale San Zuian 3`
+- Str. 3: `LJEKARNA “ŠKOKO” UMAG Umag Trgova čka 11 1`
+- Str. 3: `- Ljekarni čka jedinica Rabac Labin Rabac, O M Tita bb`
+- Str. 3: `LJEKARNI ČKA JEDINICA I LJEKARNE "VAŠE`
+- Str. 4: `«APOLONIA» D.O.O stomatološka poliklinika Labin Du brova BB 1`
+- Str. 6: `županija Ukupno Buje Buzet Labin Novigrad Pazin Por e č Pula Rovinj Umag ukupno`
+- Str. 6: `LJEKARNE 25 16 - 1 2 1 1 3 7 1 - 9`
+- Str. 6: `Kaštelir-Labinci`
+- Str. 6: `Kršan`
+- Str. 6: `Raša`
+- Str. 6: `Sv. Nedelja`
+- Str. 7: `Kršan`
+- Str. 7: `LJEKARNE 9 - 1 1 1 1 2 - - 1 - 1 1`
+- Str. 7: `županija Ukupno Buje Buzet Labin Novigrad Pazin Por e č Pula Rovinj Umag ukupno`
+- Str. 7: `LJEKARNE 11 8 - 1 1 1 1 2 1 1 - 3`
+- Str. 7: `Kaštelir-Labinci`
+- Str. 7: `Kršan`
+- Str. 7: `Raša`
+- Str. 7: `Sv. Nedelja`
+- Str. 7: `LJEKARNE 3 - 1 - - - - - - - - - - - - - - 1 1`
+- Str. 13: `IDZ - Labin 92 69 22 5 4 8 3 - 2 10 8 1 - 1 - - -`
+- Str. 13: `IDZ Labin 35 29 3 - 2 - 1 - - 2 2 3 1 1 1 20 - - 15 5`
+- Str. 15: `Buje Buzet Labin Novigrad Pazin Pore č Pula Rovinj Umag Op ćine`
+- Str. 16: `Labinci`
+- Str. 16: `Kršan 13 6 3 - 3 2 1 2 1 - 1 - 1 6 - 5 - - 1`
+- Str. 16: `Raša 4 2 1 - 1 1 - 1 - - 1 1 - 1 - - 1 - -`
+## Godina: 2010 — `Izvješća_o_zdravstvenom_stanju_2010\2010_8.pdf`
+- Str. 4: `Kaštelir-Labinci 1 1 -`
+- Str. 4: `Kršan 3 2 1`
+- Str. 4: `Labin 8 8 -`
+- Str. 4: `Raša 1 2 -1`
+- Str. 4: `Sv.Nedelja 1 1 -`
+- Str. 5: `Labin 1 1 -`
+- Str. 9: `LABIN 7 665 6 4 475 6`
+- Str. 14: `LABIN 8 732 24 4 917 17`
+- Str. 14: `LABIN 64 973 491 28 665 430`
+- Str. 16: `LABIN 59 950 1 347 23 737 1 178`
+- Str. 19: `Labin 2 2 -`
+- Str. 19: `LABIN 10.249 10.532 12.053 -1.521`
+- Str. 19: `BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 20: `BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 20: `ISTARSKA ŽUPANIJA BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 20: `BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 21: `Labin 4 521 11,2 18,7 41,5 36,1 35,4 50,9`
+- Str. 24: `Kaštelir-Labinci - 1 -1`
+- Str. 24: `Kršan 2 2 -`
+- Str. 24: `Labin 6 7 -1`
+- Str. 24: `Raša 1 2 -1`
+- Str. 24: `Sv.Nedelja - 1 -1`
+- Str. 26: `Labin 294 457 27 141 17 - 2`
+- Str. 26: `Labin 1 636 2 711 229 995 338 3 112`
+- Str. 27: `Labin 10 226 12 115 184 4 912 810 356 1 389`
+- Str. 27: `Labin 3 712 3 390 71 692 412 355 257`
+- Str. 30: `Labin 5 7 523 213 765 45 910 277 5 093 220`
+- Str. 31: `Kaštelir-Labinci - - -`
+- Str. 31: `Kršan 1 1 -`
+- Str. 31: `Labin 4 4 -`
+- Str. 31: `Raša 1 1 -`
+- Str. 31: `Sv.Nedelja 1 1 -`
+- Str. 33: `ŽUPANIJA BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 33: `ŽUPANIJA BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 35: `Labin 1 1 -`
+- Str. 35: `Labin 1 937 1 929 145 8 1 - 1 775 7`
+- Str. 36: `Labin 241 240 6 1 - -`
+- Str. 36: `Labin 1 164 1 157 139 7 1 -`
+- Str. 36: `Labin 79 65 65 10 10 4 4`
+- Str. 37: `Labin 1 1 -`
+## Godina: 2010 — `Izvješća_o_zdravstvenom_stanju_2010\2010_9.pdf`
+- Str. 5: `UKUPNO LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 6: `Labin`
+- Str. 6: `-GODIŠNJA ZAUZETOST`
+- Str. 6: `*1 Godišnja zauzetost = b.o. dani / broj kreveta`
+- Str. 7: `Dnevna Godišnja lije čenja`
+- Str. 7: `- Labin 8 1899 1899 65,03 5,20 237,38 1,00`
+## Godina: 2011 — `Izvješća_o_zdravstvenom_stanju_2011\2011_1.pdf`
+- Str. 3: `Labin 25.500 25.983 24.131 22.590 93,61`
+- Str. 4: `Labin sv. 11.642 433 436 483 442 581 781 871 740 702 862 1.040 977 937 601 723 553 480`
+- Str. 4: `Kršan sv. 2.951 108 102 114 131 200 225 183 166 190 262 292 262 159 124 140 148 145`
+- Str. 4: `Pićan sv. 1.827 68 80 93 102 113 121 120 122 111 153 163 123 106 79 108 79 86`
+- Str. 4: `Raša sv. 3.183 119 107 113 144 176 237 207 168 177 263 317 285 225 123 169 157 196`
+- Str. 4: `Sv. Nedelja sv. 2.987 158 92 96 115 162 224 202 157 165 248 260 237 218 166 209 123 155`
+- Str. 5: `Kaštelir - Labinci sv. 1.463 66 70 87 79 95 104 90 91 110 95 123 108 79 63 83 53 67`
+- Str. 6: `Labin 72,62 11.642 160,32 1.794 15,41 2.357 20,25`
+- Str. 6: `Kršan 122,82 2.951 24,03 455 15,42 557 18,87`
+- Str. 6: `Pićan 50,06 1.827 36,49 343 18,77 352 19,27`
+- Str. 6: `Raša 79,51 3.183 40,03 483 15,17 645 20,26`
+- Str. 6: `Sveta Nedelja 64,13 2.987 46,58 461 15,43 653 21,86`
+- Str. 6: `Kaštelir-Labinci 35,36 1.463 41,38 302 20,64 266 18,18`
+- Str. 7: `Labin 744 513 1.193 780 7.733 7.525 4.793 10.534 23.281 22.024`
+- Str. 10: `b.o.Labin 163 279 -116 58,4 175,8 296,6 -120,8 59,3`
+- Str. 10: `grad Labin 75 133 -58 56,4 79,4 151,2 -71,8 52,8`
+- Str. 10: `Kršan 21 42 -21 50,0 22,4 37,6 -15,2 59,9`
+- Str. 10: `Pićan 20 20 0 100,0 15,6 22,8 -7,2 69,9`
+- Str. 10: `Raša 27 55 -28 49,1 30,8 48,2 -17,4 66,1`
+- Str. 10: `Sv.Nedelja 20 29 -9 69,0 27,6 36,8 -9,2 75,4`
+- Str. 10: `Kaštelir -Labinci 19 19 0 100,0 14,2 20,0 -5,8 72,2`
+## Godina: 2011 — `Izvješća_o_zdravstvenom_stanju_2011\2011_10.pdf`
+- Str. 6: `Labinština dolasci 221370 9201 212169 111.1 109.0 111.2`
+- Str. 6: `Kršan 3.665.253,00 19.731.447,00 2.958 6.670,54 1.239,10`
+- Str. 6: `Labin 24.527.949,00 62.497.759,00 11.703 5.340,32 2.095,87`
+- Str. 7: `Raša 4.969.092,00 12.558.222,00 3.197 3.928,13 1.554,30`
+- Str. 7: `Pićan 1.682.135,00 6.754.897,00 1.820 3.711,48 924,25`
+- Str. 7: `Kaštelir-Labinci 2.896.458,00 5.192.733,00 1.459 3.559,10 1.985,24`
+- Str. 7: `Sveta Nedelja 5.116.346,00 10.400.710,00 2.980 3.490,17 1.716,89`
+- Str. 8: `Labin ukupno 883 953 790 702 938 1060 1021`
+- Str. 9: `Labin 1210 691 57,1 72 46 269 170 450 220 287 174 66 42 66 39`
+- Str. 10: `Labin 1210 691 31 12 128 58 177 110 141 80 85 50 102 73 143 90 205 135 150 76 48 7`
+- Str. 13: `PRAVO U SOCIJALNOJ SKRBI Republika Hrvatska Istarska Struktura % (RH=100) Buje Labin Pazin Buzet PO Poreč Pula Rovinj`
+- Str. 13: `Izvor: Ministarstvo socijalne politike i mladih RH. Godišnje statističko izvješće 2011.`
+## Godina: 2011 — `Izvješća_o_zdravstvenom_stanju_2011\2011_2.pdf`
+- Str. 19: `2.22. Pobol (broj ispisanih bolesnika) u stacionarima IDZ (Labin , Pazin i Umag) u`
+- Str. 19: `Labin Pazin Umag Broj Na 1000`
+- Str. 19: `X Bolesti dišnog sustava 11 40 6 57 0,3`
+- Str. 19: `2.23. Pobol registriran u stacionaru IDZ Labin u 2011. godini`
+- Str. 19: `X Bolesti dišnog sustava 11 3,2 6 5 104 9,5`
+- Str. 21: `2.26. Pobol registriran u Istarskim domovima zdravlja (stacionari u Labinu, Pazinu i`
+- Str. 21: `(stacionari u Labinu, Pazinu i Umagu ) u 2011. godini`
+- Str. 21: `Zloćudna novotvorina dojke C50 37 2,7 536`
+- Str. 22: `domovima zdravlja (stacionari u Labinu, Pazinu i Umagu) u 2011. godini`
+- Str. 22: `Zloćudna novotvorina dušnica i pluća C34 19 4,1 198`
+- Str. 22: `Zloćudna novotvorina krajnika C09 13 2,8 187`
+- Str. 22: `domovima zdravlja (stacionari u Labinu, Pazinu i Umagu ) u 2011. godini`
+- Str. 22: `Zloćudna novotvorina dojke C50 37 4,1 536`
+- Str. 22: `(stacionari u Labinu, Pazinu i Umagu ) u 2011. godini`
+- Str. 22: `Zloćudna novotvorina dojke C50 536 2,1 37`
+- Str. 23: `domovima zdravlja (stacionari u Labinu, Pazinu i Umagu ) u 2011. godini`
+- Str. 23: `Zloćudna novotvorina dušnica i pluća C34 198 2,9 19`
+- Str. 23: `domovima zdravlja (stacionari u Labinu, Pazinu i Umagu ) u 2011. godini`
+- Str. 23: `Zloćudna novotvorina dojke C50 536 2,8 37`
+- Str. 23: `2.33. Pobol registriran u Istarskim domovima zdravlja (hemodijalize u Labinu i`
+- Str. 23: `Labin muški 1 969 54 241 631 306 394 343`
+## Godina: 2011 — `Izvješća_o_zdravstvenom_stanju_2011\2011_4.pdf`
+- Str. 21: `1. Istarski domovi zdravlja Ispostava Labin`
+## Godina: 2011 — `Izvješća_o_zdravstvenom_stanju_2011\2011_5.pdf`
+- Str. 20: `2007.-2010. g. prema godišnjim procjenama stanovništva DZS; popis 2011.), ostali podaci`
+- Str. 20: `Labin 66 52 53 57 63 8,8`
+- Str. 21: `Labin 7 4,8 2 5,9`
+- Str. 22: `Labin 163 7,3 167 7,2 174 7,0 98 6,9 101 7,0 103 6,9`
+## Godina: 2011 — `Izvješća_o_zdravstvenom_stanju_2011\2011_6.pdf`
+- Str. 3: `BUJE BUZET LABIN PAZIN POREČ PULA ROVINJ`
+- Str. 6: `UKUPNO BUZET LABIN PAZIN POREČ PULA ROVINJ UMAG`
+- Str. 11: `GODINA UKUPNO BUJE BUZET LABIN PAZIN POREČ PULA ROVINJ`
+- Str. 19: `6.26. Općine/gradovi po broju točaka ispitivanja mora, broju ispitivanja i godišnjoj`
+- Str. 19: `Kršan 3 30 3 - - -`
+- Str. 19: `Labin 9 90 9 - - -`
+- Str. 19: `Raša 6 60 6 - - -`
+- Str. 19: `OCJENA GODIŠNJA I KONAČNA OCJENA`
+## Godina: 2011 — `Izvješća_o_zdravstvenom_stanju_2011\2011_7.pdf`
+- Str. 3: `Ljekarne ISTARSKE LJEKARNE Pula Laginje Matka 1 1`
+- Str. 3: `Labin Kature II 7/7 1`
+- Str. 3: `Ljekarne: 9`
+- Str. 3: `LJEKARNE «RADOŠ» Pazin Pazin E. Jelušića 1 1`
+- Str. 3: `- Ljekarnička jedinica Funtana Funtana Istarska 34`
+- Str. 3: `LJEKARNE “VALUN” PULA Pula Zagrebačka 29 1`
+- Str. 3: `- Ljekarnička jedinica Pula Pula Kamenjak 3`
+- Str. 3: `- Ljekarnička jedinica Barban Barban Barban bb`
+- Str. 3: `LJEKARNA BOBANOVIĆ-VUJNOVIĆ PULA Pula Monte Paradiso 5a 1`
+- Str. 3: `- Ljekarnička jedinica Marčana Marčana Marčana 158 A`
+- Str. 3: `LJEKARNE “Blitva” Rovinj Rovinj Karera 22 e, 1`
+- Str. 3: `- Ljekarnička jedinica Rovinj Rovinj Valbruna 2`
+- Str. 3: `LJEKARNE “ MIHOVILOVIĆ-MUŠKARDIN” ROVINJ Rovinj Istarska bb 1`
+- Str. 3: `- Ljekarnička jedinica Rovinj Rovinj Istarska bb`
+- Str. 3: `- Ljekarnička jedinica Bale Bale San Zuian 3`
+- Str. 3: `LJEKARNA “ŠKOKO” UMAG Umag Trgovačka 11 1`
+- Str. 3: `- Ljekarnička jedinica Rabac Labin Rabac, O M Tita bb`
+- Str. 3: `LJEKARNE “SALUS” POREČ Poreč Grožnjanska 5 1`
+- Str. 3: `LJEKARNE «HRVATIN» Podpićan Istarska 2 1`
+- Str. 3: `LJEKARNIČKA JEDINICA I LJEKARNE "VAŠE`
+- Str. 4: `«APOLONIA» D.O.O stomatološka poliklinika Labin Dubrova BB 1`
+- Str. 6: `županija Ukupno Buje Buzet Labin Novigrad Pazin Poreč Pula Rovinj Umag Vodnjan`
+- Str. 6: `LJEKARNE 24 16 - 1 2 1 1 3 7 1 - -`
+- Str. 6: `Kaštelir-Labinci`
+- Str. 6: `Kršan`
+- Str. 6: `Raša`
+- Str. 7: `LJEKARNE 8 - 1 1 1 2 - - 1 - 1 1`
+- Str. 7: `županija Ukupno Buje Buzet Labin Novigrad Pazin Poreč Pula Rovinj Umag Vodnjan`
+- Str. 7: `LJEKARNE 11 8 - 1 1 1 1 2 1 1 - -`
+- Str. 7: `Kršan`
+- Str. 7: `Raša`
+- Str. 7: `LJEKARNE 3 - 1 - - - - - - - - - - - 1 1`
+- Str. 13: `IDZ - Labin 71 52 15 1 5 7 - - 2 8 6 1 - 1 - - -`
+- Str. 13: `IDZ Labin 27 23 3 - 1 - - - - 2 2 3 1 1 1 16 - - 10 6`
+- Str. 15: `Buje Buzet Labin Novigrad Pazin Poreč Pula Rovinj Umag Vodnjan`
+- Str. 16: `Kaštelir-Labinci 1 1 - 1 - - - - - - - - - - -`
+- Str. 16: `Kršan 11 5 3 2 - - - - - 6 - 5 - - 1`
+- Str. 16: `Raša 4 2 1 1 - - 1 1 - 1 - - 1 - -`
+- Str. 17: `Buje Buzet Labin Novigrad Pazin Poreč Pula Rovinj Umag Vodnjan`
+- Str. 17: `Kršan 11 5 3 2 - - - - - 6 - 5 - - 1`
+## Godina: 2011 — `Izvješća_o_zdravstvenom_stanju_2011\2011_8.pdf`
+- Str. 4: `Kaštelir-Labinci 1 1 -`
+- Str. 4: `Kršan 3 2 1`
+- Str. 4: `Labin 8 8 -`
+- Str. 4: `Pićan - 1 -1`
+- Str. 4: `Raša 1 2 -1`
+- Str. 4: `Sv.Nedelja 1 1 -`
+- Str. 5: `Labin 1 1 -`
+- Str. 9: `LABIN 8.526 5 5.016 5`
+- Str. 14: `LABIN 7.859 16 4.631 16`
+- Str. 14: `LABIN 71.745 383 27.544 383`
+- Str. 16: `LABIN 48.890 1.313 15.629 1.310`
+- Str. 19: `Labin 2 2 -`
+- Str. 19: `LABIN 10.254 10.669 -415 10.534 12.053 -1.499`
+- Str. 19: `BUZET LABIN PAZIN POREČ PULA ROVINJ UMAG`
+- Str. 20: `BUZET LABIN PAZIN POREČ PULA ROVINJ UMAG`
+- Str. 20: `ISTARSKA ŽUPANIJA BUZET LABIN PAZIN POREČ PULA ROVINJ UMAG`
+- Str. 20: `BUZET LABIN PAZIN POREČ PULA ROVINJ UMAG`
+- Str. 21: `Labin 4.423 18,1 20,0 42,9 36,6 33,0 42,7`
+- Str. 24: `Kaštelir-Labinci 1 1 -`
+- Str. 24: `Kršan 2 2 -`
+- Str. 24: `Labin 6 7 -1`
+- Str. 24: `Pićan - 1 -1`
+- Str. 24: `Raša 1 2 -1`
+- Str. 24: `Sv.Nedelja - 1 -1`
+- Str. 26: `Labin 328 619 148 183 11 - -`
+- Str. 26: `Labin 2.085 3.648 825 1.036 347 - -`
+- Str. 27: `Labin 11.170 13.895 1.475 4.981 1.025 462 110`
+- Str. 27: `Labin 4.011 4.108 259 710 582 550 19`
+- Str. 30: `Labin 5 7.276 230 752 65 885 250 1.880 3.214`
+- Str. 31: `Kaštelir-Labinci - - -`
+- Str. 31: `Kršan 1 1 -`
+- Str. 31: `Labin 4 4 -`
+- Str. 31: `Pićan - - -`
+- Str. 31: `Raša 1 1 -`
+- Str. 31: `Sv.Nedelja 1 1 -`
+- Str. 33: `ŽUPANIJA BUZET LABIN PAZIN POREČ PULA ROVINJ UMAG`
+- Str. 33: `ŽUPANIJA BUZET LABIN PAZIN POREČ PULA ROVINJ UMAG`
+- Str. 35: `Labin 1 1 -`
+- Str. 35: `Labin 1.679 1.678 122 1 - - 2 639 1`
+- Str. 36: `Labin 380 379 8 1 - -`
+## Godina: 2011 — `Izvješća_o_zdravstvenom_stanju_2011\2011_9.pdf`
+- Str. 5: `UKUPNO LABIN PAZIN POREČ PULA ROVINJ UMAG`
+- Str. 6: `Labin`
+- Str. 6: `-GODIŠNJA ZAUZETOST`
+- Str. 6: `*1 Godišnja zauzetost = b.o. dani / broj kreveta`
+- Str. 7: `Dnevna Godišnja liječenja`
+- Str. 7: `- Labin 8 3.547 3.547 121,37 9,71 443,37 1,00`
+## Godina: 2011 — `Izvješća_o_zdravstvenom_stanju_2011\2011_uvod.pdf`
+- Str. 7: `75/09) i Godišnjim provedbenim planom statističkih aktivnosti RH (za 2011. godinu NN 71/11.).`
+- Str. 7: `godišnjih izvješća o provedbi Plana za zdravlje; za izradu slika zdravlja građana Pule i Labina.`
+## Godina: 2012 — `Izvješća_o_zdravstvenom_stanju_2012\2012_1.pdf`
+- Str. 3: `Labin 25.500 25.983 24.131 22.590 93,61`
+- Str. 4: `Labin sv. 11.642 433 436 483 442 581 781 871 740 702 862 1.040 977 937 601 723 553 480`
+- Str. 4: `Kršan sv. 2.951 108 102 114 131 200 225 183 166 190 262 292 262 159 124 140 148 145`
+- Str. 4: `Pićan sv. 1.827 68 80 93 102 113 121 120 122 111 153 163 123 106 79 108 79 86`
+- Str. 4: `Raša sv. 3.183 119 107 113 144 176 237 207 168 177 263 317 285 225 123 169 157 196`
+- Str. 4: `Sv. Nedelja sv. 2.987 158 92 96 115 162 224 202 157 165 248 260 237 218 166 209 123 155`
+- Str. 5: `Kaštelir - Labinci sv. 1.463 66 70 87 79 95 104 90 91 110 95 123 108 79 63 83 53 67`
+- Str. 6: `Labin 72,62 11.642 160,32 1.794 15,41 2.357 20,25`
+- Str. 6: `Kršan 122,82 2.951 24,03 455 15,42 557 18,87`
+- Str. 6: `Pićan 50,06 1.827 36,49 343 18,77 352 19,27`
+- Str. 6: `Raša 79,51 3.183 40,03 483 15,17 645 20,26`
+- Str. 6: `Sveta Nedelja 64,13 2.987 46,58 461 15,43 653 21,86`
+- Str. 6: `Kaštelir-Labinci 35,36 1.463 41,38 302 20,64 266 18,18`
+- Str. 11: `Labin 754 536 1.201 765 7.554 7.483 4.849 10.464 23.142 21.852`
+- Str. 15: `b.o.Labin 204 296 -92 68,9 183,2 294,8 -111,6 62,2`
+- Str. 15: `grad Labin 104 156 -52 66,7 86,6 150,2 -63,6 57,7`
+- Str. 15: `Kršan 28 42 -14 66,7 22,4 38,2 -15,8 58,9`
+- Str. 15: `Pićan 18 19 -1 94,7 17,0 21,6 -4,6 80,0`
+- Str. 15: `Raša 31 42 -11 73,8 30,8 48,8 -18,0 64,9`
+- Str. 15: `Sv.Nedelja 23 37 -14 62,2 26,4 36,0 -9,6 73,7`
+- Str. 15: `Kaštelir -Labinci 14 20 -6 70,0 15,2 20,2 -5,0 76,7`
+## Godina: 2012 — `Izvješća_o_zdravstvenom_stanju_2012\2012_10.pdf`
+- Str. 3: `Labinština 19.988 194 193 1.988 3.848 10.892 2.849 14,3 1.367 1.468 14 24`
+- Str. 3: `Grad Labin sv 10.290 74 80 936 1.688 5.618 1.877 18,2 857 1.008 12 17`
+- Str. 3: `Op ćina Kršan sv 2.627 25 33 263 578 1.473 249 9,5 123 126 - 6`
+- Str. 3: `Op ćina Raša sv 2.844 58 29 338 628 1.499 292 10,3 143 149 - -`
+- Str. 3: `Op ćina Sveta Nedelja sv 2.641 32 26 176 612 1.509 286 10,8 168 117 1 -`
+- Str. 4: `Op ćina Kaštelir - Labinci -`
+- Str. 17: `Kršan 3.789.025,00 18.352.719,00 2.951 6.219,15 1283,98`
+- Str. 17: `Labin 26.578.910,00 61.660.462,00 11.642 5.296,38 2283,02`
+- Str. 17: `Labinci 2.945.113,00 5.506.652,00 1.463 3.763,95 2013,06`
+- Str. 17: `Raša 5.567.563,00 11.408.276,00 3.183 3.584,13 1749,16`
+- Str. 17: `Sveta Nedelja 4.198.702,00 8.728.896,00 2.987 2.922,30 1405,66`
+- Str. 20: `Labin ukupno 953 790 702 938 1060 1021 1040 10,2*`
+- Str. 21: `Labin 1341 747 55,7 64 43 292 177 490 238 336 192 86 48 7 3 49`
+- Str. 22: `Labin 1341 747 37 21 135 68 199 111 159 84 115 72 112 62 161 111 212 136 151 67 60 15`
+- Str. 25: `PRAVO U SOCIJALNOJ SKRBI Republika Hrvatska Istarska Struktura % (RH=100) Buje Labin Pazin Buzet PO Pore č Pula Rovinj`
+- Str. 25: `Izvor: Ministarstvo socijalne politike i mladih RH. Godišnje statisti čko izvješ će 2012.`
+## Godina: 2012 — `Izvješća_o_zdravstvenom_stanju_2012\2012_2.pdf`
+- Str. 19: `2.22. Pobol (broj ispisanih bolesnika) u stacionarima IDZ (Labin , Pazin i Umag) u`
+- Str. 19: `Labin Pazin Umag Broj Na 1000`
+- Str. 19: `X Bolesti dišnog sustava 28 36 19 83 0,4`
+- Str. 19: `XVI Određena stanja nastala u perinatalnom`
+- Str. 19: `2.23. Pobol registriran u stacionaru IDZ Labin u 2012. godini`
+- Str. 19: `X Bolesti dišnog sustava 28 7,9 20 8 385 13,8`
+- Str. 21: `2.26. Pobol registriran u Istarskim domovima zdravlja (stacionari u Labinu, Pazinu i`
+- Str. 21: `(stacionari u Labinu, Pazinu i Umagu) u 2012. godini`
+- Str. 21: `Zloćudna novotvorina debelog crijeva (kolona) C18 35 2,5 451`
+- Str. 21: `Zloćudna novotvorina dojke C50 32 2,3 604`
+- Str. 22: `domovima zdravlja (stacionari u Labinu, Pazinu i Umagu) u 2012. godini`
+- Str. 22: `Zloćudna novotvorina debelog crijeva (kolona) C18 28 5,6 391`
+- Str. 22: `Zloćudna novotvorina dušnica i pluća C34 13 2,6 186`
+- Str. 22: `domovima zdravlja (stacionari u Labinu, Pazinu i Umagu) u 2012. godini`
+- Str. 22: `Zloćudna novotvorina dojke C50 32 3,6 604`
+- Str. 22: `(stacionari u Labinu, Pazinu i Umagu) u 2012. godini`
+- Str. 22: `Zloćudna novotvorina dojke C50 604 2,5 32`
+- Str. 23: `domovima zdravlja (stacionari u Labinu, Pazinu i Umagu) u 2012. godini`
+- Str. 23: `Zloćudna novotvorina debelog crijeva (kolona) C18 391 5,4 28`
+- Str. 23: `Zloćudna novotvorina dušnica i pluća C34 186 2,6 13`
+- Str. 23: `domovima zdravlja (stacionari u Labinu, Pazinu i Umagu) u 2012. godini`
+- Str. 23: `Zloćudna novotvorina dojke C50 604 3,6 32`
+- Str. 23: `2.33. Pobol registriran u Istarskim domovima zdravlja (hemodijalize u Labinu i`
+- Str. 23: `Labin muški 1.903 - - 316 334 493 301 459`
+## Godina: 2012 — `Izvješća_o_zdravstvenom_stanju_2012\2012_4.pdf`
+- Str. 21: `1. Istarski domovi zdravlja Ispostava Labin`
+## Godina: 2012 — `Izvješća_o_zdravstvenom_stanju_2012\2012_5.pdf`
+- Str. 21: `Labin 52 53 57 63 71 7,7`
+- Str. 22: `Labin 7 2,6 1 3,5`
+- Str. 23: `Labin 167 7,2 174 7,0 181 6,6 101 7,0 103 6,9 104 6,9`
+## Godina: 2012 — `Izvješća_o_zdravstvenom_stanju_2012\2012_6.pdf`
+- Str. 3: `BUJE BUZET LABIN PAZIN POREČ PULA ROVINJ`
+- Str. 6: `UKUPNO BUZET LABIN PAZIN POREČ PULA ROVINJ UMAG`
+- Str. 11: `GODINA UKUPNO BUJE BUZET LABIN PAZIN POREČ PULA ROVINJ`
+- Str. 19: `6.26. Općine/gradovi po broju točaka ispitivanja mora, broju ispitivanja i godišnjoj`
+- Str. 19: `Kršan 3 30 3 - - -`
+- Str. 19: `Labin 9 90 9 - - -`
+- Str. 19: `Raša 6 60 6 - - -`
+- Str. 19: `OCJENA GODIŠNJA I KONAČNA OCJENA`
+## Godina: 2012 — `Izvješća_o_zdravstvenom_stanju_2012\2012_7.pdf`
+- Str. 3: `Ljekarne ISTARSKE LJEKARNE Pula Laginje Matka 1 1`
+- Str. 3: `Labin Kature II 7/7 1`
+- Str. 3: `Ljekarne: 12`
+- Str. 3: `LJEKARNE «RADOŠ» Pazin Pazin E. Jelušića 1 1`
+- Str. 3: `- Ljekarnička jedinica Funtana Funtana Istarska 34`
+- Str. 3: `LJEKARNE “VALUN” PULA Pula Zagrebačka 29 1`
+- Str. 3: `- Ljekarnička jedinica Pula Pula Kamenjak 3`
+- Str. 3: `- Ljekarnička jedinica Barban Barban Barban bb`
+- Str. 3: `LJEKARNA BOBANOVIĆ-VUJNOVIĆ PULA Pula Monte Paradiso 5a 1`
+- Str. 3: `LJEKARNA „JOUKHADAR“ Pula Valturska 8 1`
+- Str. 3: `- Ljekarnička jedinica Marčana Marčana Marčana 158 A`
+- Str. 3: `LJEKARNE “Blitva” Rovinj Rovinj Karera 22 e, 1`
+- Str. 3: `- Ljekarnička jedinica Rovinj Rovinj Valbruna 2`
+- Str. 3: `LJEKARNE “ MIHOVILOVIĆ-MUŠKARDIN” ROVINJ Rovinj Istarska bb 1`
+- Str. 3: `- Ljekarnička jedinica Rovinj Rovinj Istarska bb`
+- Str. 3: `- Ljekarnička jedinica Bale Bale San Zuian 3`
+- Str. 3: `LJEKARNA “ŠKOKO” UMAG Umag Trgovačka 11 1`
+- Str. 3: `- Ljekarnička jedinica Rabac Labin Rabac, O M Tita bb`
+- Str. 3: `LJEKARNA „VITA“ Poreč Kandlerova 1 1`
+- Str. 3: `LJEKARNE “SALUS” POREČ Poreč Grožnjanska 5 1`
+- Str. 3: `LJEKARNE «HRVATIN» Podpićan Istarska 2 1`
+- Str. 3: `- Ljekarnička jedinica Raša Raša N. Tesle bb 1`
+- Str. 3: `LJEKARNIČKA JEDINICA I LJEKARNE "VAŠE`
+- Str. 4: `«APOLONIA» D.O.O stomatološka poliklinika Labin Dubrova BB 1`
+- Str. 6: `županija Ukupno Buje Buzet Labin Novigrad Pazin Poreč Pula Rovinj Umag Vodnjan`
+- Str. 6: `LJEKARNE 22 14 - 1 2 1 1 2 6 1 - -`
+- Str. 6: `Kaštelir-Labinci`
+- Str. 6: `Kršan`
+- Str. 6: `Raša`
+- Str. 7: `LJEKARNE 8 - 1 1 1 2 - - 1 - 1 1`
+- Str. 7: `županija Ukupno Buje Buzet Labin Novigrad Pazin Poreč Pula Rovinj Umag Vodnjan`
+- Str. 7: `LJEKARNE 11 8 - 1 1 1 1 2 1 1 - -`
+- Str. 7: `Kršan`
+- Str. 7: `Raša`
+- Str. 7: `LJEKARNE 3 - 1 - - - - - - - - - - - 1 1`
+- Str. 13: `IDZ - Labin 69 51 14 - 5 7 - - 2 8 6 1 - 1 - - -`
+- Str. 13: `IDZ Labin 27 23 3 - 1 - - - - 2 2 2 - 1 1 16 - - 8 8`
+- Str. 15: `Buje Buzet Labin Novigrad Pazin Poreč Pula Rovinj Umag Vodnjan`
+- Str. 16: `Kaštelir-Labinci 1 1 - 1 - - - - - - - - - - -`
+- Str. 16: `Kršan 11 5 3 2 - - - - - 6 - 5 - - 1`
+## Godina: 2012 — `Izvješća_o_zdravstvenom_stanju_2012\2012_8.pdf`
+- Str. 4: `Kaštelir-Labinci 1 1 -`
+- Str. 4: `Kršan 3 2 1`
+- Str. 4: `Labin 8 8 -`
+- Str. 4: `Pićan - 1 -1`
+- Str. 4: `Raša 1 2 -1`
+- Str. 4: `Sv.Nedelja 1 1 -`
+- Str. 5: `Labin 1 1 -`
+- Str. 9: `LABIN 10.962 5 5.068 5`
+- Str. 15: `LABIN 8.535 17 4.224 17`
+- Str. 15: `LABIN 76.711 423 25.763 423`
+- Str. 17: `LABIN 54.316 1.198 14.742 1.199`
+- Str. 20: `Labin 2 2 -`
+- Str. 20: `LABIN 10.254 11.317 -1.063 10.464 12.073 -1.381`
+- Str. 20: `BUZET LABIN PAZIN POREČ PULA ROVINJ UMAG`
+- Str. 21: `BUZET LABIN PAZIN POREČ PULA ROVINJ UMAG`
+- Str. 21: `ISTARSKA ŽUPANIJA BUZET LABIN PAZIN POREČ PULA ROVINJ UMAG`
+- Str. 21: `BUZET LABIN PAZIN POREČ PULA ROVINJ UMAG`
+- Str. 22: `Labin 4.461 16,2 20,2 41,9 34,9 32,8 41,8`
+- Str. 25: `Kaštelir-Labinci 1 1 -`
+- Str. 25: `Kršan 2 2 -`
+- Str. 25: `Labin 6 7 -1`
+- Str. 25: `Pićan - 1 -1`
+- Str. 25: `Raša 1 2 -1`
+- Str. 25: `Sv.Nedelja - 1 -1`
+- Str. 27: `Labin 399 703 159 216 2 1 -`
+- Str. 27: `Labin 2.506 4.502 835 1.094 322 2 17`
+- Str. 28: `Labin 11.928 13.987 1.679 5.130 1.005 382 70`
+- Str. 28: `Labin 4.353 4.337 307 818 464 476 116`
+- Str. 31: `Labin 5 7.466 275 903 54 1.067 258 4.718 191`
+- Str. 32: `Kaštelir-Labinci - - -`
+- Str. 32: `Kršan 1 1 -`
+- Str. 32: `Labin 4 4 -`
+- Str. 32: `Pićan - - -`
+- Str. 32: `Raša 1 1 -`
+- Str. 32: `Sv.Nedelja 1 1 -`
+- Str. 34: `ŽUPANIJA BUZET LABIN PAZIN POREČ PULA ROVINJ UMAG`
+- Str. 34: `ŽUPANIJA BUZET LABIN PAZIN POREČ PULA ROVINJ UMAG`
+- Str. 34: `ŽUPANIJA BUZET LABIN PAZIN POREČ PULA ROVINJ UMAG`
+- Str. 35: `ŽUPANIJA BUZET LABIN PAZIN POREČ PULA ROVINJ UMAG`
+- Str. 36: `Labin 1 1 -`
+## Godina: 2012 — `Izvješća_o_zdravstvenom_stanju_2012\2012_9.pdf`
+- Str. 5: `UKUPNO LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 6: `Labin`
+- Str. 6: `-GODIŠNJA ZAUZETOST`
+- Str. 6: `*1 Godišnja zauzetost = b.o. dani / broj kreveta`
+- Str. 7: `Dnevna Godišnja lije čenja`
+- Str. 7: `- Labin 8 3.419 3.419 117,00 9,36 427,37 1,00`
+## Godina: 2012 — `Izvješća_o_zdravstvenom_stanju_2012\2012_uvod.pdf`
+- Str. 7: `Godišnjim provedbenim planom statisti čkih aktivnosti RH (za 2012. godinu NN 124/12.).`
+- Str. 7: `korišteni za izradu Slike zdravlja i Plana za zdrav lje gra đana Istarske županije te za izradu godišnjih`
+- Str. 7: `izvješ ća o provedbi Plana za zdravlje; za izradu slika zdr avlja gra đana Pule, Labina i Umaga te drugih`
+## Godina: 2013 — `Izvješća_o_zdravstvenom_stanju_2013\2013_1.pdf`
+- Str. 5: `Labin 1.317 1.171 746 7.399 7.395 4.960 10.700 2 2.988 21.671`
+- Str. 8: `b.o.Labin 170 258 -88 65,9 180,2 289,0 -108,8 62,4`
+- Str. 8: `grad Labin 82 136 -54 60,3 85,4 148,8 -63,4 57,5`
+- Str. 8: `Kršan 22 27 -5 81,5 23,2 37,6 -14,4 63,2`
+- Str. 8: `Raša 21 35 -14 60,0 29,0 43,8 -14,8 66,9`
+- Str. 8: `Sv.Nedelja 28 38 -10 73,7 26,2 37,2 -11,0 70,4`
+- Str. 8: `Kaštelir -Labinci 17 13 4 130,8 17,4 18,4 -1,0 97,4`
+## Godina: 2013 — `Izvješća_o_zdravstvenom_stanju_2013\2013_10.pdf`
+- Str. 6: `Labin 29.840.021,00 62.832.923,00 11.642 5.397,09 2.563 ,14`
+- Str. 6: `Raša 6.382.053,00 13.106.239,00 3.183 4.117,57 2.005,04`
+- Str. 6: `Kaštelir-Labinci 2.816.308,00 6.311.156,00 1.463 4.313 ,85 1.925,02`
+- Str. 6: `Sveta Nedelja 4.651.671,00 9.469.758,00 2.987 3.170,32 1.557,31`
+- Str. 6: `Kršan 3.820.530,00 21.368.692,00 2.951 7.241,17 1.294,6 6`
+- Str. 9: `Labin ukupno 702 938 1.060 1.021 1.040 1.110 10,9*`
+- Str. 10: `Labin 1.383 792 57,3 66 45 271 159 505 235 352 231 92 52 97 70`
+- Str. 11: `Labin 1.383 792 40 18 146 81 196 117 196 123 141 79 102 61 149 97 1 87 119 162 76 64 21`
+- Str. 14: `PRAVO U SOCIJALNOJ SKRBI Republika Hrvatska Istarska Struktura % (RH=100) Buje Labin Pazin Buzet PO Pore č Pula Rovinj`
+- Str. 14: `Izvor: Ministarstvo socijalne politike i mladih RH. Godišnje statisti čko izvješ će 2013.`
+## Godina: 2013 — `Izvješća_o_zdravstvenom_stanju_2013\2013_2.pdf`
+- Str. 5: `stacionaru Labin 353, stacionaru Pazin 484, stacionaru Umag 470. Zbog hemodijalize u`
+- Str. 5: `Labinu i Umagu zabilježeno je 7.388 boravaka: na hemodijalizi u Labinu 3.369 boravaka, a u`
+- Str. 22: `2.22. Pobol (broj ispisanih bolesnika) u stacionarima IDZ (Labin , Pazin i Umag) u`
+- Str. 22: `Labin Pazin Umag Broj %`
+- Str. 22: `X Bolesti dišnog sustava 21 26 5 52 4,0`
+- Str. 22: `2.23. Pobol registriran u stacionaru IDZ Labin u 2013. godini`
+- Str. 22: `X Bolesti dišnog sustava 21 5,9 14 7 298 14,2`
+- Str. 24: `2.26. Pobol registriran u Istarskim domovima zdravlja (stacionari u Labinu, Pazinu i`
+- Str. 24: `(stacionari u Labinu, Pazinu i Umagu) u 2013. godini`
+- Str. 25: `domovima zdravlja (stacionari u Labinu, Pazinu i Umagu) u 2013. godini`
+- Str. 25: `domovima zdravlja (stacionari u Labinu, Pazinu i Umagu) u 2013. godini`
+- Str. 25: `(stacionari u Labinu, Pazinu i Umagu) u 2013. godini`
+- Str. 26: `domovima zdravlja (stacionari u Labinu, Pazinu i Umagu) u 2013. godini`
+- Str. 26: `domovima zdravlja (stacionari u Labinu, Pazinu i Umagu) u 2013. godini`
+- Str. 26: `(hemodijalize u Labinu i Umagu) po dobi u 2013. godini`
+- Str. 26: `Labin muški 2.238 - - 190 423 610 563 452`
+## Godina: 2013 — `Izvješća_o_zdravstvenom_stanju_2013\2013_4.pdf`
+- Str. 23: `1. Istarski domovi zdravlja Ispostava Labin`
+## Godina: 2013 — `Izvješća_o_zdravstvenom_stanju_2013\2013_5.pdf`
+- Str. 25: `Labin 53 57 63 71 68 6,9`
+- Str. 26: `Labin 6 2,3 1 3,4`
+- Str. 27: `Labin 174 7,0 181 6,6 187 6,2 103 6,9 104 6,9 105 6,8`
+- Str. 28: `Labin 8 2,5`
+## Godina: 2013 — `Izvješća_o_zdravstvenom_stanju_2013\2013_6.pdf`
+- Str. 3: `s podru čja Labinštine (591 osoba, 54,3%). Protiv sezonske gripe cijepljeno je 11.566 osoba,`
+- Str. 3: `tetanusa kod 60-godišnjaka (24%). Cjepni obuhvat djece u rodilištu BCG-om bio je u 2013.`
+- Str. 7: `BUJE BUZET LABIN PAZIN PORE Č PULA ROVINJ`
+- Str. 10: `UKUPNO BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 15: `GODINA UKUPNO BUJE BUZET LABIN PAZIN PORE Č PULA ROVINJ`
+- Str. 22: `- razvodna mreža Labin 267 267 2 267 - 2 0,8`
+- Str. 23: `6.26. Op ćine/gradovi po broju to čaka ispitivanja mora, broju ispitivanja i godišnjoj`
+- Str. 23: `Kršan 3 30 3 - - -`
+- Str. 23: `Labin 9 90 9 - - -`
+- Str. 23: `Raša 6 60 6 - - -`
+- Str. 23: `Standardi za godišnju i kona čnu ocjenu kakvo će mora`
+- Str. 23: `6.27. Struktura godišnjih ocjena kakvo ća mora na plažama od 2009.-2013.g. i`
+- Str. 23: `Godišnja ocjena 2009. 2010. 2011. 2012. 2013. Kona čna ocjena`
+## Godina: 2013 — `Izvješća_o_zdravstvenom_stanju_2013\2013_7.pdf`
+- Str. 5: `Ljekarne Istarske ljekarne Pula Laginje Matka 1 1`
+- Str. 5: `Ustanova za zdravstvenu njegu u ku ći "Kature" Labin Kature II 7/7 1`
+- Str. 5: `Ljekarne: 13`
+- Str. 5: `Ljekarne «RADOŠ» Pazin Pazin E. Jeluši ća 1 1`
+- Str. 5: `- Ljekarni čka jedinica Funtana Funtana Istarska 34`
+- Str. 5: `Ljekarne “VALUN” PULA Pula Zagreba čka 29 1`
+- Str. 5: `- Ljekarni čka jedinica Pula Pula Kamenjak 3`
+- Str. 5: `- Ljekarni čka jedinica Barban Barban Barban bb`
+- Str. 5: `Ljekarna BOBANOVI Ć-VUJNOVI Ć PULA Pula Monte Paradiso 5a 1`
+- Str. 5: `- Ljekarni čka jedinica Mar čana Mar čana Mar čana 158 A`
+- Str. 5: `Ljekarna „JOUKHADAR“`
+- Str. 5: `-Podružnica ljekarna Pula`
+- Str. 5: `Ljekarne “BLITVA” Rovinj Rovinj Karera 22 e, 1`
+- Str. 5: `- Ljekarni čka jedinica Rovinj Rovinj Valbruna 2`
+- Str. 5: `Ljekarne “ MIHOVILOVI Ć-MUŠKARDIN” ROVINJ Rovinj Istarska bb 1`
+- Str. 5: `- Ljekarni čka jedinica Rovinj Rovinj Istarska bb`
+- Str. 5: `- Ljekarni čka jedinica Bale Bale San Zuian 3`
+- Str. 5: `Ljekarna “ŠKOKO”`
+- Str. 5: `- Ljekarni čka podružnica Umag`
+- Str. 5: `Ljekarna INES ŠKOKO`
+- Str. 5: `- Ljekarni čka jedinica Rabac`
+- Str. 5: `Labin`
+- Str. 5: `Ljekarna „VITA“ Pore č Kandlerova 1 1`
+- Str. 5: `Ljekarne “SALUS”`
+- Str. 5: `Ljekarne «HRVATIN» Podpi ćan Istarska 2 1`
+- Str. 5: `- Ljekarni čka jedinica Raša Raša N. Tesle bb`
+- Str. 5: `Ljekarne "VAŠE ZDRAVLJE“`
+- Str. 5: `-Ljekarna Umag`
+- Str. 5: `Ljekarne "KAŠTEL FARM“`
+- Str. 5: `- Ljekarni čka podružnica Sv. Nedelja`
+- Str. 6: `- Poliklini čka jedinica Labin Labin Zelenice 8`
+- Str. 6: `Apolonia d.o.o. stomatološka poliklinika Labin Dub rova bb 1`
+- Str. 7: `NOWARA MARE d.o.o.,za obavljanje fizioterapeut. dj . Labin Rudarska 1 1`
+- Str. 9: `županija Ukupno Buje Buzet Labin Novigrad Pazin Por e č Pula Rovinj Umag Vodnjan`
+- Str. 9: `LJEKARNE 21 13 - 1 2 1 1 2 6 - - -`
+- Str. 9: `Kaštelir-Labinci`
+- Str. 9: `Kršan`
+- Str. 9: `Raša`
+- Str. 10: `LJEKARNE 8 - 1 1 1 2 - - 1 - 1 1`
+- Str. 10: `županija Ukupno Buje Buzet Labin Novigrad Pazin Por e č Pula Rovinj Umag Vodnjan`
+## Godina: 2013 — `Izvješća_o_zdravstvenom_stanju_2013\2013_8.pdf`
+- Str. 3: `Karojba, Sveti Petar u šumi), Labinštine (Pi ćan, Raša), Poreštine (Vižinada) i Puljštine (Mar čana`
+- Str. 3: `Kršan, gradovima Novigradu, Pazinu i Pore ču bio je po 1 tim više od potrebnih u Mreži. U`
+- Str. 5: `Mar čana, Pi ćan, Raša, Sveta Nedelja, Svetvin čenat, Tar-Vabriga, Žminj i gradovima Labin,`
+- Str. 7: `Kaštelir-Labinci 1 1 -`
+- Str. 7: `Kršan 3 2 1`
+- Str. 7: `Labin 8 8 -`
+- Str. 7: `Raša 1 2 -1`
+- Str. 7: `Sv.Nedelja 1 1 -`
+- Str. 8: `Labin 1 1 -`
+- Str. 12: `LABIN 954 832 122 11.505 - 5.710 -`
+- Str. 17: `LABIN 1.527 415 1.112 8.930 8 4.090 7`
+- Str. 18: `LABIN 9.563 79.548 277 24.280 245`
+- Str. 20: `LABIN 3.592 58.120 1.102 13.799 1.070`
+- Str. 23: `Labin 2 2 -`
+- Str. 23: `LABIN 10.254 11.341 +1.087 10.700 12.038 1.743`
+- Str. 23: `BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 24: `BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 24: `ISTARSKA ŽUPANIJA BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 24: `BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 25: `Labin 4.502 10,5 17,9 12,1 32,2 - 28,0`
+- Str. 28: `Kaštelir-Labinci 1 1 -`
+- Str. 28: `Kršan 2 2 -`
+- Str. 28: `Labin 6 7 -1`
+- Str. 28: `Raša 1 2 -1`
+- Str. 28: `Sv.Nedelja - 1 -1`
+- Str. 30: `Labin 443 885 66 179 21 - 1`
+- Str. 30: `Labin 1.815 4.491 245 935 213 1.248 82`
+- Str. 31: `Labin 11.242 14.392 651 3.820 950 581 3.326`
+- Str. 31: `Labin 4.556 4.348 117 868 382 396 636`
+- Str. 34: `Labin 5 6.897 211 813 84 860 259 4.368 302`
+- Str. 35: `Kaštelir-Labinci - - -`
+- Str. 35: `Kršan 1 1 -`
+- Str. 35: `Labin 4 4 -`
+- Str. 35: `Raša 1 1 -`
+- Str. 35: `Sv.Nedelja 1 1 -`
+- Str. 37: `ŽUPANIJA BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 37: `ŽUPANIJA BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 37: `ŽUPANIJA BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 38: `ŽUPANIJA BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 39: `Labin 1 1 -`
+## Godina: 2013 — `Izvješća_o_zdravstvenom_stanju_2013\2013_9.pdf`
+- Str. 3: `(Labin, Pore č, Pula i 2 u Rovinju). Kod 3 ugovorna ortodonta (dostavili godišnje izvješ će)`
+- Str. 3: `Prema godišnjim izvješ ćima o radu bolnica u mreži javne zdravstvene službe u`
+- Str. 3: `Godišnja zauzetost kreveta bila je za OB Pula 282,1 dana po krevetu, a za Bolnicu Rovinj`
+- Str. 3: `176,7 dana po krevetu. Godišnja zauzetost kreveta u stacionarima IDZ bila je 282,1 u Labinu,`
+- Str. 3: `Najve ća je ukupna godišnja iskorištenost stacionara Labin (77,9%), zatim OB Pula`
+- Str. 3: `Prema godišnjim izviješ ćima o radu bolnica, u dnevnim bolnicama i bolni čkim`
+- Str. 7: `UKUPNO LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 8: `*godišnje izvješ će dostavila samo 3 od 5 timova`
+- Str. 8: `Labin`
+- Str. 8: `-GODIŠNJA ZAUZETOST`
+- Str. 8: `*1 Godišnja zauzetost = b.o. dani / broj kreveta`
+- Str. 9: `Dnevna Godišnja lije čenja`
+- Str. 9: `- Labin 8 3.369 3.369 115,38 9,23 421,13 1,0`
+## Godina: 2013 — `Izvješća_o_zdravstvenom_stanju_2013\2013_uvod.pdf`
+- Str. 7: `Godišnjim provedbenim planom statisti čkih aktivnosti RH (za 2013. godinu NN 72/13.).`
+- Str. 7: `korišteni za izradu slika zdravlja i planova za zdravlje Istarske županije te za izradu godišnjih izvješ ća`
+- Str. 7: `o provedbi planova za zdravlje; za izradu slika zdr avlja u gradovima (Pula, Labin, Umag) te drugih`
+## Godina: 2014 — `Izvješća_o_zdravstvenom_stanju_2014\2014_1.pdf`
+- Str. 5: `Labin 1.317 1.170 730 7.307 7.287 5.061 10.641 2 2.872 21.555`
+- Str. 8: `b.o.Labin 174 261 -87 66,7 178,4 279,6 -101,2 63,8`
+- Str. 8: `grad Labin 77 123 -46 62,6 83,4 141,0 -57,6 59,1`
+- Str. 8: `Kršan 28 24 4 116,7 25,0 34,4 -9,4 72,7`
+- Str. 8: `Raša 32 50 -18 64,0 28,6 44,8 -16,2 63,8`
+- Str. 8: `Sv.Nedelja 19 39 -20 48,7 23,8 37,2 -13,4 64,0`
+- Str. 8: `Kaštelir -Labinci 12 21 -9 57,1 16,4 18,4 -2,0 89,1`
+## Godina: 2014 — `Izvješća_o_zdravstvenom_stanju_2014\2014_10.pdf`
+- Str. 3: `korisnika naknade po broju stanovnika u Bujama (0,8 %), u Puli i Labinu (po 0,7%), a`
+- Str. 5: `Labin 28.168.330,00 67.409.168,00 11.642 5.790,17 2.419,54`
+- Str. 5: `Kaštelir-Labinci 2.923.107,00 4.968.390,00 1.463 3.396,03 1.998,02`
+- Str. 5: `Raša 6.081.595,00 14.450.856,00 3.183 4.540,01 1.910,65`
+- Str. 5: `Sveta Nedelja 5.218.480,00 10.888.200,00 2.987 3.645,20 1.747,06`
+- Str. 5: `Kršan 4.191.380,00 19.304.770,00 2.951 6.541,77 1.420,33`
+- Str. 8: `Labin ukupno 702 938 1.060 1.021 1.040 1.110 912 9,0*`
+- Str. 8: `Izvor: Hrvatski zavod za zapošljavanje, Godišnjak 2014.;`
+- Str. 9: `Labin 1.078 646 59,9 52 35 199 112 411 224 275 176 70 43 71 56`
+- Str. 9: `Izvor: HZZ, PU Pula, Mjese čni statisti čki bilten 12/2014; HZZ Godišnjak 2014.`
+- Str. 10: `Labin 1.078 646 40 18 112 68 155 94 158 106 88 55 81 54 104 79 151 100 119 53 70 19`
+- Str. 10: `Izvor: HZZ, PU Pula, Mjese čni statisti čki bilten 12/2014 ; HZZ Godišnjak 2014.`
+- Str. 13: `PRAVO U SOCIJALNOJ SKRBI Republika Hrvatska Istarska Struktura % (RH=100) Buje Labin Pazin Buzet PO Pore č Pula Rovinj`
+- Str. 13: `Izvor: Ministarstvo socijalne politike i mladih RH. Godišnje statisti čko izvješ će o primjenjivim pravima socijalne skrbi u 2014. godini`
+## Godina: 2014 — `Izvješća_o_zdravstvenom_stanju_2014\2014_2.pdf`
+- Str. 5: `stacionaru Labin 326 (28,1%), stacionaru Pazin 459 (39,5%), stacionaru Umag 376 (32,4%).`
+- Str. 5: `Prosje čna dužina lije čenja bila je 18,0 dana, najduža u stacionaru Labin 22,0 dana, zatim u`
+- Str. 5: `Labinu i Umagu zabilježeno je 7.880 boravaka: na hemodijalizi u Labinu 3.124 boravaka, a u`
+- Str. 22: `2.22. Pobol (broj ispisanih bolesnika) u stacionarima IDZ (Labin, Pazin i Umag) u`
+- Str. 22: `Labin Pazin Umag Broj %`
+- Str. 22: `X Bolesti dišnog sustava 21 38 2 61 5,3`
+- Str. 22: `2.23. Pobol registriran u stacionaru IDZ Labin u 2014. godini`
+- Str. 22: `X Bolesti dišnog sustava 21 6,4 11 10 268 12,8`
+- Str. 24: `2.26. Pobol registriran u Istarskim domovima zdravlja (stacionari u Labinu, Pazinu i`
+- Str. 24: `(stacionari u Labinu, Pazinu i Umagu) u 2014. godini`
+- Str. 25: `domovima zdravlja (stacionari u Labinu, Pazinu i Umagu) u 2014. godini`
+- Str. 25: `domovima zdravlja (stacionari u Labinu, Pazinu i Umagu) u 2014. godini`
+- Str. 25: `(stacionari u Labinu, Pazinu i Umagu) u 2014. godini`
+- Str. 26: `domovima zdravlja (stacionari u Labinu, Pazinu i Umagu) u 2014. godini`
+- Str. 26: `domovima zdravlja (stacionari u Labinu, Pazinu i Umagu) u 2014. godini`
+- Str. 26: `2.33. Pobol registriran u Istarskim domovima zdravlja (hemodijalize u Labinu i`
+- Str. 26: `Labin muški 1.923 - - 157 454 519 330 463`
+## Godina: 2014 — `Izvješća_o_zdravstvenom_stanju_2014\2014_4.pdf`
+- Str. 23: `1. Istarski domovi zdravlja Ispostava Labin`
+## Godina: 2014 — `Izvješća_o_zdravstvenom_stanju_2014\2014_5.pdf`
+- Str. 25: `Labin 57 63 71 68 72 7,1`
+- Str. 26: `Labin 12 3,4 - -`
+- Str. 27: `Labin 181 6,6 187 6,2 199 6,1 104 6,9 105 6,8 105 6,7`
+- Str. 28: `Labin 15 4,2`
+## Godina: 2014 — `Izvješća_o_zdravstvenom_stanju_2014\2014_6.pdf`
+- Str. 3: `prijava s podru čja Labinštine (1.594 osoba, 35,7%) i Puljštine (1.0 43 osoba, 23,4%). Protiv`
+- Str. 3: `60-godišnjaka (4%). Cjepni obuhvat djece u rodilišt u BCG-om bio je u 2014. godini 98,5 %.`
+- Str. 7: `BUJE BUZET LABIN PAZIN PORE Č PULA ROVINJ`
+- Str. 10: `UKUPNO BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 11: `Labin Školski izlet Akutni gastroenteritis Rota virus 31`
+- Str. 15: `GODINA UKUPNO BUJE BUZET LABIN PAZIN PORE Č PULA ROVINJ`
+- Str. 22: `- razvodna mreža Labin 150 150 1 150 4 5 3,3`
+- Str. 23: `6.25. Op ćine/gradovi po broju to čaka ispitivanja mora, broju ispitivanja i godišnjoj`
+- Str. 23: `Kršan 3 30 1 1 1 -`
+- Str. 23: `Labin 9 90 9 - - -`
+- Str. 23: `Raša 6 60 6 - - -`
+- Str. 23: `Standardi za godišnju i kona čnu ocjenu kakvo će mora`
+- Str. 23: `6.26. Struktura godišnjih ocjena kakvo ća mora na plažama od 2009. – 2014.g. i kona čne`
+- Str. 23: `Godišnja ocjena 2009. 2010. 2011. 2012. 2013. 2014. Kona čna ocjena`
+## Godina: 2014 — `Izvješća_o_zdravstvenom_stanju_2014\2014_7.pdf`
+- Str. 5: `Ljekarne Istarske ljekarne Pula Laginje Matka 1 1`
+- Str. 5: `Ustanova za zdravstvenu njegu u ku ći "Kature" Labin Kature II 7/7 1`
+- Str. 5: `Ljekarne: 12`
+- Str. 5: `Ljekarne «RADOŠ» Pazin Pazin E. Jeluši ća 1 1`
+- Str. 5: `- Ljekarni čka jedinica Funtana Funtana Istarska 34`
+- Str. 5: `Ljekarne “VALUN” PULA Pula Zagreba čka 29 1`
+- Str. 5: `- Ljekarni čka jedinica Pula Pula Kamenjak 3`
+- Str. 5: `- Ljekarni čka jedinica Barban Barban Barban bb`
+- Str. 5: `Ljekarna BOBANOVI Ć-VUJNOVI Ć PULA Pula Monte Paradiso 5a 1`
+- Str. 5: `- Ljekarni čka jedinica Mar čana Mar čana Mar čana 158 A`
+- Str. 5: `Ljekarna „JOUKHADAR“`
+- Str. 5: `-Podružnica ljekarna Pula`
+- Str. 5: `Ljekarne “BLITVA” Rovinj Rovinj Karera 22 e, 1`
+- Str. 5: `- Ljekarni čka jedinica Rovinj Rovinj Valbruna 2`
+- Str. 5: `Ljekarne “ MIHOVILOVI Ć-MUŠKARDIN” ROVINJ Rovinj Istarska bb 1`
+- Str. 5: `- Ljekarni čka jedinica Rovinj Rovinj Istarska bb`
+- Str. 5: `- Ljekarni čka jedinica Bale Bale San Zuian 3`
+- Str. 5: `Ljekarna “ŠKOKO”`
+- Str. 5: `- Ljekarni čka podružnica Umag`
+- Str. 5: `Ljekarna „VITA“ Pore č Kandlerova 1 1`
+- Str. 5: `Ljekarne “SALUS”`
+- Str. 5: `Ljekarne «HRVATIN» Podpi ćan Istarska 2 1`
+- Str. 5: `- Ljekarni čka jedinica Raša Raša N. Tesle bb`
+- Str. 5: `Ljekarne "VAŠE ZDRAVLJE“`
+- Str. 5: `-Ljekarna Umag`
+- Str. 5: `Ljekarne "KAŠTEL FARM“`
+- Str. 5: `- Ljekarni čka podružnica Sv. Nedelja`
+- Str. 5: `- Ljekarni čka podružnica Rabac`
+- Str. 5: `- Ljekarni čka podružnica Medulin`
+- Str. 5: `Labin`
+- Str. 6: `- Poliklini čka jedinica Labin Labin Zelenice 8`
+- Str. 6: `Apolonia d.o.o. stomatološka poliklinika Labin Dub rova bb 1`
+- Str. 7: `NOWARA MARE d.o.o.,za obavljanje fizioterapeut. dj. Labin Rudarska 1 1`
+- Str. 9: `županija Ukupno Buje Buzet Labin Novigrad Pazin Por e č Pula Rovinj Umag Vodnjan`
+- Str. 9: `LJEKARNE 21 13 - 1 2 1 1 2 6 - - -`
+- Str. 9: `Kaštelir-Labinci`
+- Str. 9: `Kršan`
+- Str. 9: `Raša`
+- Str. 10: `LJEKARNE 8 - 1 1 1 1 1 - - 1 - 1 1`
+- Str. 10: `županija Ukupno Buje Buzet Labin Novigrad Pazin Por e č Pula Rovinj Umag Vodnjan`
+## Godina: 2014 — `Izvješća_o_zdravstvenom_stanju_2014\2014_8.pdf`
+- Str. 3: `Gra čiš će, Karojba, Sveti Petar u šumi), Labinštine (Pi ćan, Raša), Poreštine (Vižinada) i`
+- Str. 3: `istovremeno u op ćinama Kršan, gradovima Novigradu, Pazinu i Pore ču bio je po 1 tim više`
+- Str. 3: `skrbi na Buzeštini, 54,9% djece Bujštine, 33,9% dje ce Labinštine, 22,3% djece Rovinjštine,`
+- Str. 4: `Bujštini (17,9%), Poreštini (17,8%), Labinštini (17 ,4%), Rovinjštini (15,7%), a najmanje na`
+- Str. 4: `(Bujština – 54,9% male djece kod obiteljskih, a 17,9% školske djece kod pedijatra, Labinština`
+- Str. 5: `Karojba, Ližnjan, Mar čana, Pi ćan, Raša, Sveta Nedelja, Svetvin čenat, Tar-Vabriga, Žminj i`
+- Str. 5: `gradovima Labin, Pore č, Rovinj i Umag). U 2014.g. djelovalo je i 84 tim ova dentalne`
+- Str. 6: `Labinštini 26,3), u dobi 7-19 godina 16,0/100 (najv iše na Buzeštini 27,8, Bujštini 22,7 i`
+- Str. 8: `Labinština 13 14 1`
+- Str. 8: `Kršan 3 2 1`
+- Str. 8: `Labin 8 8 -`
+- Str. 8: `Raša 1 2 -1`
+- Str. 8: `Sv.Nedelja 1 1 -`
+- Str. 8: `Kaštelir-Labinci 1 1 -`
+- Str. 9: `Labin 1 1 -`
+- Str. 12: `Labinština 1.294 855 66,1 439 33,9`
+- Str. 13: `Labinština 14.993 2 8.041 2 11.217 - 6.098 - 3.776 2 1.943 2`
+- Str. 18: `Labinština 2.414 1.993 82,6 421 17,4`
+- Str. 18: `Labinština 14.058 4 6.153 4 2.203 - 963 - 11.855 4 5.190 4`
+- Str. 19: `Labinština 15.386 11.464 74,5 121.080 440 37.668 385`
+- Str. 20: `Labinština 5.743 5.051 88,0 93.004 1.983 19.558 1.853`
+- Str. 22: `Labin 2 2 -`
+- Str. 23: `LABIN 10.254 11.515 +1.261 10.641 11.997 1.718`
+- Str. 23: `BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 24: `BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 24: `ISTARSKA ŽUPANIJA BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 24: `BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 25: `Labin 4.478 10,8 19,6 23,1 32,7 35,0 64,9`
+- Str. 28: `Labinština 9 13 -4`
+- Str. 28: `Kršan 2 2 -`
+- Str. 28: `Labin 6 7 -1`
+- Str. 28: `Raša 1 2 -1`
+- Str. 28: `Sv.Nedelja - 1 -1`
+- Str. 28: `Kaštelir-Labinci 1 1 -`
+- Str. 30: `Labinština 703 1079 185 416 9 - 51`
+- Str. 30: `Labinština 2.916 6.506 448 2.405 423 1.021 432`
+- Str. 30: `Labinština 17.762 21.595 1.586 8.361 1.471 1.623 7. 848`
+- Str. 31: `Labinština 6.993 6.100 248 1.636 674 1347 1.431`
+- Str. 34: `Labinština 7 7 -`
+- Str. 34: `Kršan 1 1 -`
+## Godina: 2014 — `Izvješća_o_zdravstvenom_stanju_2014\2014_9.pdf`
+- Str. 3: `om (Labin, Pore č, Pula i 2 u Rovinju). Kod 5 ugovorna ortodonta ob avljeno je 4.909 posjeta`
+- Str. 3: `Prema godišnjim izvješ ćima o radu bolnica u mreži javne zdravstvene službe u`
+- Str. 3: `Godišnja zauzetost kreveta bila je za OB Pula 285,5 dana po krevetu, a za Bolnicu`
+- Str. 3: `Rovinj 156,6 dana po krevetu. Godišnja zauzetost kr eveta u stacionarima IDZ bila je 298,3 u`
+- Str. 3: `Labinu, 279,8 u Pazinu i 211,3 u Umagu.`
+- Str. 3: `Najve ća je ukupna godišnja iskorištenost stacionara Labin (81,7%), zatim OB Pula`
+- Str. 6: `SPECIJALNOST UKUPNO BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 8: `UKUPNO LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 9: `Labin`
+- Str. 9: `-GODIŠNJA ZAUZETOST`
+- Str. 9: `*1 Godišnja zauzetost = b.o. dani / broj kreveta`
+- Str. 10: `Dnevna Godišnja lije čenja`
+- Str. 10: `- Labin 11 3.124 3.124 77,82 8,56 284,00 1,00`
+## Godina: 2014 — `Izvješća_o_zdravstvenom_stanju_2014\2014_uvod.pdf`
+- Str. 7: `Godišnjim provedbenim planom statisti čkih aktivnosti RH (za 2014. godinu NN 21/14.).`
+- Str. 7: `izradu slika zdravlja i planova za zdravlje Istarsk e županije te za izradu godišnjih izvješ ća o provedbi`
+- Str. 7: `planova za zdravlje; za izradu slika zdravlja u gra dovima (Pula, Labin, Umag) te drugih analiza. Od`
+## Godina: 2015 — `Izvješća_o_zdravstvenom_stanju_2015\1Prik2015_2_pobol.pdf`
+- Str. 5: `bolesti dišnog sustava (15,2%). U dobi 20-39 godina žene čine 68,7% hospitaliziranih, a`
+- Str. 5: `žena) i bolesti dišnog sustava (11,1%, 52,8% su muškarci).`
+- Str. 5: `stacionaru Labin 322 (29,7%), stacionaru Pazin 429 (39,7%), stacionaru Umag 330 (30,6%).`
+- Str. 5: `Prosječna dužina lije čenja bila je 20,6 dana, najduža u stacionaru Labin 28,6 dana, zatim u`
+- Str. 5: `demencija (6,3%) te cerebralni infarkt (5,3%). Zbog hemodijalize u Labinu i Umagu`
+- Str. 5: `zabilježeno je 6.867 boravaka: na hemodijalizi u Labinu 2.659 boravaka, a u Umagu 4.208`
+- Str. 23: `2.22. Pobol (broj ispisanih bolesnika) u stacionarima IDZ (Labin, Pazin i Umag) u`
+- Str. 23: `Labin Pazin Umag Broj %`
+- Str. 23: `X Bolesti dišnog sustava 17 38 5 60 5,5`
+- Str. 23: `2.23. Pobol registriran u stacionaru IDZ Labin u 2015. godini`
+- Str. 23: `X Bolesti dišnog sustava 17 5,4 8 9 444 26,1`
+- Str. 25: `2.26. Pobol registriran u Istarskim domovima zdravlja (stacionari u Labinu, Pazinu i`
+- Str. 25: `(stacionari u Labinu, Pazinu i Umagu) u 2015. godini`
+- Str. 26: `domovima zdravlja (stacionari u Labinu, Pazinu i Umagu) u 2015. godini`
+- Str. 26: `domovima zdravlja (stacionari u Labinu, Pazinu i Umagu) u 2015. godini`
+- Str. 26: `(stacionari u Labinu, Pazinu i Umagu) u 2015. godini`
+- Str. 27: `domovima zdravlja (stacionari u Labinu, Pazinu i Umagu) u 2015. godini`
+- Str. 27: `domovima zdravlja (stacionari u Labinu, Pazinu i Umagu) u 2015. godini`
+- Str. 27: `2.33. Pobol registriran u Istarskim domovima zdravlja (hemodijalize u Labinu i`
+- Str. 27: `Labin muški 1.306 69 18 95 310 280 228 306`
+## Godina: 2015 — `Izvješća_o_zdravstvenom_stanju_2015\1Prik2015_4_rak.pdf`
+- Str. 23: `1. Istarski domovi zdravlja Ispostava Labin`
+## Godina: 2015 — `Izvješća_o_zdravstvenom_stanju_2015\1Prik2015_5_ostale_KNB.pdf`
+- Str. 26: `Labin 63 71 68 72 72 6,8`
+- Str. 27: `Labin 7 3,0 1 3,9`
+- Str. 28: `Labin 187 6,2 199 6,1 206 5,8 105 6,8 105 6,7 106 6,6`
+- Str. 29: `Labin 12 2,8`
+## Godina: 2015 — `Izvješća_o_zdravstvenom_stanju_2015\1Prik2015_6_epidem.pdf`
+- Str. 2: `(31,1/1.000), Rovinjština (30,5/1.000) i Bujština (27,2/1.000), dok Labinština, Puljština i`
+- Str. 2: `proteklih deset godina), od čega je najve ći broj prijava s podru čja Labinštine (1.594 osoba,`
+- Str. 2: `obuhvat docjepljivanjem protiv tetanusa kod 60-godišnjaka (13,7%).`
+- Str. 7: `BUJE BUZET LABIN PAZIN PORE Č PULA ROVINJ`
+- Str. 10: `UKUPNO BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 11: `Labin Ugostiteljski objekt Histaminsko trovanje plavom ribom - tuna 3`
+- Str. 11: `Labin Hotel Akutni gastroenteritis Noro i Rota vir us 30`
+- Str. 11: `Labin Zdravstvena ustanova Akutni gastroenteritis Noro virus 18`
+- Str. 15: `GODINA UKUPNO BUJE BUZET LABIN PAZIN PORE Č PULA ROVINJ`
+- Str. 23: `- razvodna mreža Labin 146 146 - 146 - - -`
+- Str. 24: `6.27. Op ćine/gradovi po broju to čaka ispitivanja mora, broju ispitivanja i godišnjoj`
+- Str. 24: `Kršan 3 34 2 1 - -`
+- Str. 24: `Labin 9 90 9 - - -`
+- Str. 24: `Raša 6 60 6 - - -`
+- Str. 24: `Standardi za godišnju i kona čnu ocjenu kakvo će mora`
+- Str. 24: `6.28. Struktura godišnjih ocjena kakvo ća mora na plažama od 2009. – 2014.g. i kona čne`
+- Str. 24: `Godišnja ocjena 2009. 2010. 2011. 2012. 2013. 2014. 2015.`
+## Godina: 2015 — `Izvješća_o_zdravstvenom_stanju_2015\1Prik2015_7_kadrovi.pdf`
+- Str. 5: `Ljekarne Istarske ljekarne Pula Laginje Matka 1 1`
+- Str. 5: `Ustanova za zdravstvenu njegu u ku ći "Kature" Labin Kature II 7/7 1`
+- Str. 5: `Ljekarne: 13`
+- Str. 5: `Ljekarne «RADOŠ» Pazin Pazin E. Jeluši ća 1 1`
+- Str. 5: `- Ljekarni čka jedinica Funtana Funtana Istarska 34`
+- Str. 5: `Ljekarne “VALUN” PULA Pula Zagreba čka 29 1`
+- Str. 5: `- Ljekarni čka jedinica Pula Pula Kamenjak 3`
+- Str. 5: `- Ljekarni čka jedinica Barban Barban Barban bb`
+- Str. 5: `Ljekarna BOBANOVI Ć-VUJNOVI Ć PULA Pula Monte Paradiso 5a 1`
+- Str. 5: `- Ljekarni čka jedinica Mar čana Mar čana Mar čana 158 A`
+- Str. 5: `Ljekarna „JOUKHADAR“`
+- Str. 5: `-Podružnica ljekarna Pula`
+- Str. 5: `Ljekarne “BLITVA” Rovinj Rovinj Karera 22 e, 1`
+- Str. 5: `- Ljekarni čka jedinica Rovinj Rovinj Valbruna 2`
+- Str. 5: `Ljekarne “ MIHOVILOVI Ć-MUŠKARDIN” ROVINJ Rovinj Istarska bb 1`
+- Str. 5: `- Ljekarni čka jedinica Rovinj Rovinj M. Benussija 6`
+- Str. 5: `- Ljekarni čka jedinica Bale Bale San Zuian 3`
+- Str. 5: `Ljekarna “ŠKOKO”`
+- Str. 5: `- Ljekarni čka podružnica Umag`
+- Str. 5: `Ljekarna „SALUS“`
+- Str. 5: `Ljekarna „VITA“ Pore č Kandlerova 1 1`
+- Str. 5: `- Ljekarni čka jedinica Tar Tar-Vabriga Brajde 40`
+- Str. 5: `Ljekarne “FARMACIA ”`
+- Str. 5: `- Ljekarni čka podružnica Kanfanar`
+- Str. 5: `Ljekarne «HRVATIN» Podpi ćan Istarska 2 1`
+- Str. 5: `- Ljekarni čka jedinica Raša Raša N. Tesle bb`
+- Str. 5: `Ljekarne "VAŠE ZDRAVLJE“`
+- Str. 5: `-Ljekarna Umag`
+- Str. 5: `Ljekarne "KAŠTEL FARM“`
+- Str. 5: `- Ljekarni čka podružnica Sv. Nedelja`
+- Str. 5: `- Ljekarni čka podružnica Rabac`
+- Str. 5: `- Ljekarni čka podružnica Medulin`
+- Str. 5: `Labin`
+- Str. 6: `- Poliklini čka jedinica Labin Labin Zelenice 8`
+- Str. 6: `Apolonia d.o.o. stomatološka poliklinika Labin Dub rova bb 1`
+- Str. 7: `NOWARA MARE d.o.o.,za obavljanje fizioterapeut. dj . Labin Rudarska 1 1`
+- Str. 9: `županija Ukupno Buje Buzet Labin Novigrad Pazin Por e č Pula Rovinj Umag Vodnjan`
+- Str. 9: `LJEKARNE 21 13 - 1 2 1 1 2 6 - - -`
+- Str. 9: `Kaštelir-Labinci`
+- Str. 9: `Kršan`
+## Godina: 2015 — `Izvješća_o_zdravstvenom_stanju_2015\1Prik2015_8_Rad_u_PZZ.pdf`
+- Str. 3: `u Pore ču i Vrsaru, po 1 u Brtonigli, Labinu, Puli, Rovinju i Tar-Vabrigi). U djelatnosti`
+- Str. 3: `32,9% Labinštine, 20,4% Rovinjštine, 14,2% djece na Pazinštini, 13,6% na Poreštini, dok je`
+- Str. 4: `(19,5%) i Bujštini (19,4%), zatim na Labinštini (17,2%), Rovinjštini (14,7%), Pazinštini`
+- Str. 4: `kod pedijatra, Labinština - 32,9% male djece kod obiteljskih, a 17,2% školske djece kod`
+- Str. 5: `Poreštini (2), Pazinštini (3), Labinština (4) te Puljštini (8) odnosno u gradovima Pore č, Rovinj`
+- Str. 6: `(najviše na Labinštini 53,1, Pazinštini 44,1 i Rovinjštini 42,4), u dobi 7-19 godina 22,9/100`
+- Str. 6: `(najviše na Pazinštini 44,9, Labinštini 29,4 i Bujštini 27,6), kod odraslih 10,7/100, a kod`
+- Str. 6: `Puli i po 5 u Rovinju, Pore ču, Umagu, Pazinu, Buzetu i Labinu); 5 timova T2 u Umagu i 5`
+- Str. 9: `Labinština 13 13 - 1`
+- Str. 9: `Kršan 3 3 - -`
+- Str. 9: `Labin 8 8 - 1`
+- Str. 9: `Raša 1 1 - -`
+- Str. 9: `Sv.Nedelja 1 1 - -`
+- Str. 9: `Kaštelir-Labinci 1 1 - -`
+- Str. 10: `Labin 1 1 - -`
+- Str. 13: `Labinština 1.265 849 67,1 416 32,9`
+- Str. 14: `Labinština 15.720 3 7.396 3 11.723 - 5.388 - 3.997 3 2.008 3`
+- Str. 19: `Labinština 2.361 1.954 82,8 407 17,2`
+- Str. 20: `Labinština 15.947 12 6.664 12 2.455 - 987 - 13.492 12 5.677 12`
+- Str. 20: `Labinština 14.043 10.947 78,0 123.124 357 40.210 351`
+- Str. 22: `Labinština 5.325 4.754 89,3 96.532 1.719 18.974 1.716`
+- Str. 24: `Labin 2 2 - -`
+- Str. 24: `LABIN 10.254 11.708 + 1.454 10.639 11.924 1.772`
+- Str. 24: `BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 25: `BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 25: `ISTARSKA ŽUPANIJA BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 25: `BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 26: `Labin 4.490 11,7 15,5 47,1 29,6 12,6 59,5`
+- Str. 29: `Labinština 9 13 -4 5`
+- Str. 29: `Kršan 2 2 - -`
+- Str. 29: `Labin 6 7 -1 5`
+- Str. 29: `Raša 1 2 -1 -`
+- Str. 29: `Sv.Nedelja - 1 -1 -`
+- Str. 29: `Kaštelir-Labinci 1 1 - -`
+- Str. 31: `Labinština 684 915 363 323 5 - 23`
+- Str. 31: `Labinština 2.801 5.845 824 2.413 446 501 342`
+- Str. 31: `Labinština 16.859 19.050 1.844 8.102 1.439 1.319 8. 635`
+- Str. 32: `Labinština 7.096 6.000 328 1.675 723 1.906 1.586`
+- Str. 35: `Labin 5 7.828 211 819 155 839 193 5.375 236`
+- Str. 36: `Labinština 7 7 -`
+## Godina: 2015 — `Izvješća_o_zdravstvenom_stanju_2015\1prik2015_10_socijala.pdf`
+- Str. 4: `korisnika naknade po broju stanovnika na podru čju CZSS Buje (0,9%), Pula (0,8%) i Labin`
+- Str. 8: `Labin 25.998.676 62.434.737 11.642 5.362,89 2.233,18`
+- Str. 8: `Kaštelir-Labinci 3.164.584 4.973.949 1.463 3.399,83 2.163,08`
+- Str. 8: `Raša 6.168.364 13.592.017 3.183 4.270,19 1.937,91`
+- Str. 8: `Sveta Nedelja 4.753.980 10.172.971 2.987 3.405,75 1.591,56`
+- Str. 8: `Kršan 4.242.984 21.774.462 2.951 7.378,67 1.437,81`
+- Str. 11: `Labin ukupno 702 938 1.060 1.021 1.040 1.110 912 848 8,3*`
+- Str. 11: `Izvor: Hrvatski zavod za zapošljavanje, Godišnjak 2015.;`
+- Str. 12: `Labin 1.054 645 61,2 48 34 218 137 386 220 256 158 70 44 76 52`
+- Str. 12: `Izvor: HZZ, PU Pula, Mjese čni statisti čki bilten 12/2014; HZZ Godišnjak 2014.`
+- Str. 13: `Labin 1.054 645 43 18 92 56 127 82 130 90 114 73 89 60 108 72 148 9 9 147 82 56 13`
+- Str. 13: `Izvor: HZZ, PU Pula, Mjese čni statisti čki bilten 12/2015 ; HZZ Godišnjak 2015.`
+- Str. 16: `PRAVO U SOCIJALNOJ SKRBI Republika Hrvatska Istarska Struktura % (RH=100) Buje Labin Pazin Buzet PO Pore č Pula Rovinj`
+- Str. 16: `Izvor: Ministarstvo za demografiju, obitelj, mlade i socijalnu politiku; Godišnje statisti čko izvješ će o primjenjivim pravima socijalne skrbi u RH u 2015. godini`
+## Godina: 2015 — `Izvješća_o_zdravstvenom_stanju_2015\1prik2015_1_stanovn.pdf`
+- Str. 5: `Labin 1.269 1.209 714 7.237 7.067 5.164 10.639 2 2.660 21.391`
+- Str. 8: `b.o.Labin 152 311 -159 48,9 172,6 281,0 -108,4 61,4`
+- Str. 8: `grad Labin 73 155 -82 47,1 82,2 140,6 -58,4 58,5`
+- Str. 8: `Kršan 22 46 -24 47,8 24,2 36,2 -12,0 66,9`
+- Str. 8: `Raša 20 54 -34 37,0 26,2 47,2 -21,0 55,5`
+- Str. 8: `Sv.Nedelja 24 31 -7 77,4 22,8 34,8 -12,0 65,5`
+- Str. 8: `Kaštelir -Labinci 12 20 -8 60,0 14,8 18,6 -3,8 79,6`
+## Godina: 2015 — `Izvješća_o_zdravstvenom_stanju_2015\1prik2015_9_SKZZ_i_boln.pdf`
+- Str. 3: `(Labin, Pore č, Pula i 2 u Rovinju). Kod 5 ugovornih ortodonata obavljeno je 3.301 posjeta i`
+- Str. 3: `Prema godišnjim izvješ ćima o radu bolnica u mreži javne zdravstvene službe u`
+- Str. 4: `Godišnja zauzetost kreveta bila je za OB Pula 299,3 dana po krevetu, a za Bolnicu Rovinj`
+- Str. 4: `165,0 dana po krevetu. Godišnja zauzetost kreveta u stacionarima IDZ bila je 299,7 dana u`
+- Str. 4: `Labinu, 275,7 dana u Pazinu i 193,1 dana u Umagu.`
+- Str. 4: `Najve ća je ukupna godišnja iskorištenost stacionara Labin (82,1%), zatim OB Pula`
+- Str. 4: `Prema godišnjim izviješ ćima o radu bolnica, u dnevnim bolnicama i bolni čkim`
+- Str. 4: `internoj (19,1 dana), ginekologiji (7,6 dana) i neurologiji (7,1 dana). Najve ća je ukupna godišnja`
+- Str. 6: `LABIN 1 1 1 - 1 0,8 1 - 2 2`
+- Str. 7: `SPECIJALNOST UKUPNO BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 8: `UKUPNO LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 9: `Labin`
+- Str. 9: `-GODIŠNJA ZAUZETOST`
+- Str. 9: `*1 Godišnja zauzetost = b.o. dani / broj kreveta`
+- Str. 10: `Dnevna Godišnja lije čenja`
+- Str. 10: `- Labin 11 2.659 2.659 66,18 7,28 241,72 1,00`
+## Godina: 2015 — `Izvješća_o_zdravstvenom_stanju_2015\1prik2015_uvod.pdf`
+- Str. 7: `Godišnjim provedbenim planom statisti čkih aktivnosti RH (za 2015. godinu NN 21/15.).`
+- Str. 7: `izradu slika zdravlja i planova za zdravlje Istarsk e županije te za izradu godišnjih izvješ ća o provedbi`
+- Str. 7: `planova za zdravlje; za izradu slika zdravlja u gra dovima (Pula, Labin, Umag) te drugih analiza. Od`
+## Godina: 2016 — `Izvješća_o_zdravstvenom_stanju_2016\3Prik2016_2_pobol.pdf`
+- Str. 6: `simptome, znakove i abnormalne klini čke nalaze (15,2%) te bolesti dišnog sustava (13,2%).`
+- Str. 6: `stacionaru Labin 289 (30,0%), stacionaru Pazin 353 (36,7%), stacionaru Umag 320 (33,3%).`
+- Str. 6: `Prosje čna dužina lije čenja bila je 21,7 dana, najduža u stacionaru Labin 24,1 dana, zatim u`
+- Str. 6: `(6,0%). Zbog hemodijalize u Labinu i Umagu zabilježeno je 7.544 boravaka: na hemodijalizi`
+- Str. 6: `u Labinu 2.799 boravaka, a u Umagu 4.745 boravaka.`
+- Str. 24: `2.22. Bolesti ili stanja evidentirani u stacionarima Istarskih domova zdravlja (Labin,`
+- Str. 24: `Labin Pazin Umag Broj %`
+- Str. 24: `X Bolesti dišnog sustava 12 34 5 51 5,3`
+- Str. 24: `2.23. Bolesti ili stanja evidentirani u stacionaru Labin u 2016. godini`
+- Str. 24: `X Bolesti dišnog sustava 12 4,2 7 5 135 11,3`
+- Str. 26: `2.26. Bolesti ili stanja evidentirani u stacionarima Istarskih domova zdravlja (Labin,`
+- Str. 26: `zdravlja (Labin, Pazin i Umag) u 2016. godini`
+- Str. 27: `stacionarima Istarskih domova zdravlja (Labin, Pazin i Umag) u 2016. godini`
+- Str. 27: `stacionarima Istarskih domova zdravlja (Labin, Pazin i Umag) u 2016. godini`
+- Str. 27: `zdravlja (Labin, Pazin i Umag) u 2016. godini`
+- Str. 28: `stacionarima Istarskih domova zdravlja (Labin, Pazin i Umag) u 2016. godini`
+- Str. 28: `stacionarima Istarskih domova zdravlja (Labin, Pazin i Umag) u 2016. godini`
+- Str. 28: `2.33. Hemodijalize u Istarskim domovima zdravlja (Labin i Umag) po dobi i spolu`
+- Str. 28: `Labin muški 1.483 58 - - 453 295 280 397`
+## Godina: 2016 — `Izvješća_o_zdravstvenom_stanju_2016\3Prik2016_4_rak.pdf`
+- Str. 29: `1. Istarski domovi zdravlja Ispostava Labin`
+## Godina: 2016 — `Izvješća_o_zdravstvenom_stanju_2016\3Prik2016_5_ostale_KNB.pdf`
+- Str. 27: `Labin 71 68 72 72 66 6,1`
+- Str. 28: `Labin 9 3,1 1 4,4`
+- Str. 29: `Labin 199 6,1 206 5,8 215 5,6 105 6,7 106 6,6 107 6,6`
+- Str. 30: `Labin 14 2,9`
+## Godina: 2016 — `Izvješća_o_zdravstvenom_stanju_2016\3Prik2016_6_epidem.pdf`
+- Str. 3: `Labinština (27,6/1.000), Rovinjština (26,8/1.000) i Poreština (26,5/1.000), dok manje`
+- Str. 3: `25,0%) i Labinštine (192 osoba, 22,5%). Protiv sezonske gripe u 2016.g. cijepljeno je 11.590`
+- Str. 6: `vodoopskrbnoj mreži u sva 3 vodoopskrbna sustava (Vodovod Pula, Vodovod Labin i Istarski`
+- Str. 6: `provodi se putem godišnjih županijskih programa i programa Hrvatskih voda. Programima su`
+- Str. 6: `ispituju se četiri puta godišnje u razli čitim hidrološkim razdobljima, a mjerna mjesta`
+- Str. 6: `akumulacije 12 puta godišnje. Rezultati ispitivanja u 2016. godini ne pokazuju zna čajna`
+- Str. 6: `gra /uni0111ane (Vodovod Labin).`
+- Str. 6: `one čiš ćenja. Godišnja ocjena plaža (mjernih mjesta) u IŽ pokazuje da izvrsnu kakvo ću mora`
+- Str. 8: `Buje Buzet Labin Pazin Pore č Pula Rovinj`
+- Str. 10: `UKUPNO BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 11: `Labin Zdravstvena ustanova Akutni gastroenteritis nepoznato 11`
+- Str. 11: `Raša Dom za starije i nemo ćne osobe Akutni gastroenteritis Noro virus 52`
+- Str. 15: `GODINA UKUPNO BUJE BUZET LABIN PAZIN PORE Č PULA ROVINJ`
+- Str. 23: `- vodovod Labin 65 65 - 65 3 3 4,6`
+- Str. 25: `6.28. Op ćine/gradovi po broju to čaka ispitivanja mora, broju ispitivanja i godišnjoj`
+- Str. 25: `Kršan 3 34 3 - - -`
+- Str. 25: `Labin 9 90 9 - - -`
+- Str. 25: `Raša 7 70 6 - - -`
+- Str. 25: `Standardi za godišnju i kona čnu ocjenu kakvo će mora`
+- Str. 25: `6.29. Struktura godišnjih ocjena kakvo ća mora na plažama od 2010. – 2016.g. i kona čne`
+- Str. 25: `Godišnja ocjena 2010. 2011. 2012. 2013. 2014. 2015.`
+## Godina: 2016 — `Izvješća_o_zdravstvenom_stanju_2016\3Prik2016_8_Rad_u_PZZ.pdf`
+- Str. 3: `ugovora s HZZO-om, ukupno 8: po 2 u Pore ču i Funtani, po 1 u Brtonigli, Labinu, Puli i Tar-`
+- Str. 3: `32,3% Labinštine, 18,8% Rovinjštine, 14,9% na Poreštini, 12,1% djece na Pazinštini, dok je`
+- Str. 4: `(21,1%) i Bujštini (18,7%), zatim na Labinštini (17,9%), Rovinjštini (16,3%), Pazinštini`
+- Str. 4: `pedijatra, Labinština - 32,3% male djece kod obiteljskih, a 17,9% školske djece kod pedijatra,`
+- Str. 5: `Vodnjanu, Fažani, Ližnjanu, Mar čani i Medulinu), 4 na Labinštini (po 1 u Labinu, Raši,`
+- Str. 6: `medicine je 29,7% (najve ći na Labinštini 51,4%, a najmanji na Rovinjštini 16,8%), a broj`
+- Str. 6: `sistematskih pregleda u ovoj dobi na 100 osigurane djece je 12,8 (najve ći na Labinštini 27,7,`
+- Str. 6: `godina bilo je 33,7 (najviše na Buzeštini 59,4, Labinštini 44,1 i Pazinštini 43,2, a najmanje na`
+- Str. 6: `Puli i po 5 u Rovinju, Pore ču, Umagu, Pazinu, Buzetu i Labinu); 5 timova T2 u Umagu i 5`
+- Str. 9: `Labinština 13 13 - 1 1`
+- Str. 9: `Kršan 3 3 -`
+- Str. 9: `Labin 8 8 - 1 1`
+- Str. 9: `Raša 1 1 -`
+- Str. 9: `Sv.Nedelja 1 1 -`
+- Str. 9: `Kaštelir-Labinci 1 1 -`
+- Str. 10: `Labin 1 1 - -`
+- Str. 12: `Labinština 1.228 831 67,7 397 32,3`
+- Str. 14: `Labinština 14.032 1 6.287 1 10.673 - 4.777 - 3.359 1 1.510 1`
+- Str. 19: `Labinština 2.357 1.936 82,1 421 17,9`
+- Str. 19: `Labinština 15.988 11 6.813 11 2.465 - 1.114 - 13.523 11 5.699 11`
+- Str. 20: `Labinština 13.956 10.762 77,1 121.259 350 38.756 34 9 12.276`
+- Str. 21: `Labinština 5.464 4.827 88,3 101.280 1.770 19.042 1.762 9.258`
+- Str. 23: `Labin 2 2 - -`
+- Str. 24: `LABIN 10.254 10.505 11.790 -1.285`
+- Str. 24: `BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 24: `ISTARSKA ŽUPANIJA BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 25: `BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 25: `BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 26: `Labin 4.377 12,6 13,0 38,8 27,9 21,8 61,1`
+- Str. 29: `Labinština 9 13 -4 4 1 5`
+- Str. 29: `Kršan 2 2 - -`
+- Str. 29: `Labin 6 7 -1 4 1 5`
+- Str. 29: `Raša 1 2 -1 -`
+- Str. 29: `Sv.Nedelja - 1 -1 -`
+- Str. 29: `Kaštelir-Labinci 1 1 - -`
+- Str. 31: `Labinština 53,9 44,1 18,6 11,3 20,2`
+- Str. 31: `Labinština 1.239 637 51,4 343 27,7`
+- Str. 32: `Labinština 637 751 343 270 10 - 27`
+- Str. 32: `Labinština 2.528 4.995 1.115 2.150 390 429 471`
+- Str. 32: `Labinština 15.029 15.603 2.797 7.837 1.290 395 8.45 4`
+## Godina: 2016 — `Izvješća_o_zdravstvenom_stanju_2016\3prik2016_10_socijala.pdf`
+- Str. 4: `nezaposlenih je u Ispostavi Pula (2.622), a najve ća stopa nezaposlenosti u Labinu (procjena`
+- Str. 4: `(0,9%) i Labin (0,8%), a najmanji u Pazinu i Buzetu (po 0,2%). U IŽ je dodijeljeno i 3.436`
+- Str. 9: `Kaštelir-Labinci 3.458.837,00 13.143.168,00 1.463 8.98 3,71 2.364,21`
+- Str. 9: `Labin 27.407.322,00 63.403.617,00 11.642 5.446,11 2.354,18`
+- Str. 9: `Raša 6.398.886,00 13.834.850,00 3.183 4.346,48 2.010,33`
+- Str. 9: `Sveta Nedelja 5.079.781,00 12.980.696,00 2.987 4.345,7 3 1.700,63`
+- Str. 9: `Kršan 4.828.578,00 27.896.528,00 2.951 9.453,25 1.636,25`
+- Str. 12: `Labin ukupno 938 1.060 1.021 1.040 1.110 912 848 696 6,9*`
+- Str. 12: `Izvor: Hrvatski zavod za zapošljavanje, Godišnjak 2016.;`
+- Str. 13: `Labin 690 386 55,9 22 13 145 78 253 129 173 98 49 34 48 3 4`
+- Str. 13: `Izvor: HZZ, PU Pula, Mjese čni statisti čki bilten 12/2016; HZZ Godišnjak 2016.`
+- Str. 14: `Labin 690 386 12 3 84 51 95 64 76 52 74 44 46 28 49 27 87 49 100 53 67 15`
+- Str. 14: `Izvor: HZZ, PU Pula, Mjese čni statisti čki bilten 12/2016 ; HZZ Godišnjak 2016.`
+- Str. 17: `PRAVO U SOCIJALNOJ SKRBI Republika Hrvatska Istarska Struktura % (RH=100) Buje Labin Pazin Buzet PO Pore č Pula Rovinj`
+- Str. 17: `Izvor: Ministarstvo za demografiju, obitelj, mlade i socijalnu politiku; Godišnje statisti čko izvješ će o korisnicima i primjenjivim pravima socijalne skrbi u RH u 2016. godini`
+## Godina: 2016 — `Izvješća_o_zdravstvenom_stanju_2016\3prik2016_1_stanovn.pdf`
+- Str. 3: `odseljenih) u 2016.g. i kao petogodišnji prosjek (2012.-2016.g.), zahvaljuju ći doseljavanju iz`
+- Str. 3: `(više doseljavanja), a tako /uni0111er je pozitivan saldo s inozemstvom 2016.g. kao i petogodišnji`
+- Str. 3: `odseljenih Pore č 17,6%, Medulin 16,6% i Kaštelir-Labinci 15,2%.`
+- Str. 3: `Vodnjan te op ćine Brtonigla, Fažana, Kaštelir-Labinci, Lanišće, Ližnjan, Medulin, Tar-`
+- Str. 3: `dominira udio salda migracija s inozemstvom (Cerovlje, Gra čišće, Raša, Buzet i Grožnjan),`
+- Str. 4: `1,00 - -2,99%): Buje, Buzet, Pazin i Pula dok 1 grad Labin ima srednju depopulaciju (-3,00 -`
+- Str. 4: `ali je stopa sklopljenih brakova na nivou prošlogodišnje (4,1/1000 stanovnika). U 2016.`
+- Str. 4: `4,3/1000). Perinatalni motalitet je bio 4,2/1.000 ukupno ro /uni0111enih, a neonatalni mortalitet`
+- Str. 4: `odre /uni0111ena stanja nastala u perinatalnom razdoblju (5, najčeš će respiratorni distres`
+- Str. 4: `desetgodišnjem razdoblju uo čava se pad udjela umrlih u stanu i blagi porast udjela umrlih u`
+- Str. 6: `Labin 1.239 1.231 707 7.014 7.009 5.251 10.505 2 2.451 21.212`
+- Str. 7: `Labinština 2.433 1.162 329 337 2.699 1.275 343 476 -266 -113 -14 -139`
+- Str. 7: `Labin 1.268 442 178 204 1.463 550 207 262 -195 -108 -29 -58`
+- Str. 7: `Kršan 289 124 56 38 341 176 39 55 -52 -52 17 -17`
+- Str. 7: `Raša 369 252 31 45 416 250 42 83 -47 2 -11 -38`
+- Str. 7: `Sveta Nedelja 378 252 52 45 318 185 38 66 60 67 14 -21`
+- Str. 8: `Kaštelir- Labinci 259 118 65 47 223 117 30 47 36 1 35 0`
+- Str. 9: `Labinština -542 -2,4 -266 -1,2 -808 -3,6 R2 E4`
+- Str. 9: `Labin -292 -2,5 -195 -1,7 -487 -4,2 R2 E4`
+- Str. 9: `Kršan -60 -2,0 -52 -1,8 -112 -3,8 R2 E4`
+- Str. 9: `Raša -105 -3,3 -47 -1,5 -152 -4,8 R2 E4`
+- Str. 9: `Sveta Nedelja -60 -2,0 60 2,0 0 0,0 S I4`
+- Str. 9: `Kaštelir-Labinci -19 -1,3 36 2,5 17 1,2 P4 I3`
+- Str. 13: `b.o.Labin 174 273 -99 63,7 174,8 279,8 -105,0 62,5`
+- Str. 13: `grad Labin 79 125 -46 63,2 83,0 139,0 -56,0 59,7`
+- Str. 13: `Kršan 29 36 -7 80,6 25,8 35,0 -9,2 73,7`
+- Str. 13: `Raša 22 49 -27 44,9 25,2 46,0 -20,8 54,8`
+- Str. 13: `Sv.Nedelja 30 40 -10 75,0 24,8 37,0 -12,2 67,0`
+- Str. 13: `Kaštelir -Labinci 12 16 -4 75,0 13,4 18,0 -4,6 74,4`
+## Godina: 2016 — `Izvješća_o_zdravstvenom_stanju_2016\3prik2016_7_kadrovi.pdf`
+- Str. 5: `Ljekarne Istarske ljekarne Pula Laginje Matka 1 1`
+- Str. 5: `Ustanova za zdravstvenu njegu u ku ći "Kature" Labin Kature II 7/7 1`
+- Str. 5: `Ljekarne: 14`
+- Str. 5: `Ljekarne «RADOŠ» Pazin Pazin 25.rujna br.42 1`
+- Str. 5: `- Ljekarni čka jedinica Funtana Funtana Istarska 37`
+- Str. 5: `Ljekarne “VALUN” Pula Pula Zagreba čka 29 1`
+- Str. 5: `- Ljekarni čka jedinica Pula Pula Kamenjak 3`
+- Str. 5: `- Ljekarni čka jedinica Barban Barban Barban 69`
+- Str. 5: `Ljekarna BOBANOVI Ć-VUJNOVI Ć Pula Pula Monte Paradiso 5a 1`
+- Str. 5: `- Ljekarni čka jedinica Mar čana Mar čana Mar čana 158 A`
+- Str. 5: `Ljekarna „JOUKHADAR“ (10431 Sveta Nedelja, dr. F. Tu /uni0111mana 3)`
+- Str. 5: `-Podružnica Ljekarna Pula`
+- Str. 5: `Ljekarne “BLITVA” Rovinj Rovinj Carrera 22 e, 1`
+- Str. 5: `- Ljekarni čka jedinica Rovinj Rovinj Valbruna 2`
+- Str. 5: `Ljekarne “ MIHOVILOVI Ć-MUŠKARDIN” Rovinj Rovinj Istarska 43 1`
+- Str. 5: `- Ljekarni čka jedinica Rovinj Rovinj M. Benussija 6`
+- Str. 5: `- Ljekarni čka jedinica Bale Bale San Zuian 3`
+- Str. 5: `Ljekarne „VAŠE ZDRAVLJE“ (Zagreb, Utinjska 40)`
+- Str. 5: `-Ljekarna Umag`
+- Str. 5: `Ljekarna Škoko (Požega, Matije Gupca 21)`
+- Str. 5: `- Podružnica I Ljekarna Umag`
+- Str. 5: `Ljekarna „SALUS“ (Varaždin, Miroslava Krleže 48)`
+- Str. 5: `- Ljekarni čka jedinica VI – Podružnica Pore č`
+- Str. 5: `Ljekarne „VITA“ Pore č Pore č Kandlerova 1 1`
+- Str. 5: `- Ljekarni čka jedinica Tar Tar-Vabriga Brajde 40`
+- Str. 5: `FARMACIA zdrav. ustanova za ljekarn.djel. (Zagreb, Miramarska 23)`
+- Str. 5: `- Ljekarni čka jedinica II Kanfanar`
+- Str. 5: `Ljekarne «HRVATIN» Potpi ćan Potpi ćan Istarska 2 1`
+- Str. 5: `- Ljekarni čka jedinica Raša Raša N. Tesle 10`
+- Str. 5: `Ljekarne "KAŠTEL FARM“ (Benkovac, Trg K.A.Stepinca 9)`
+- Str. 5: `- podružnica br. 6, Ljekarna Nedeš ćina`
+- Str. 5: `- podružnica br. 8, Ljekarna Rabac`
+- Str. 5: `- podružnica br.7, Ljekarna Medulin`
+- Str. 5: `Sv. Nedelja`
+- Str. 5: `Labin`
+- Str. 5: `- podružnica br. 10, Ljekarna Pula Pula Jurja Žakna 4`
+- Str. 5: `Ljekarne „PRIMA PHARME“ (Zagreb, Capraška 1) 1`
+- Str. 6: `- Poliklini čka jedinica Labin Labin Zelenice 8 1`
+- Str. 6: `Apolonia d.o.o. stomatološka poliklinika Labin Lab in Dubrova 308 1`
+- Str. 7: `NOWARA MARE d.o.o.,za obavljanje fizioterapeut. dj. Labin Labin Rudarska 1 1`
+## Godina: 2016 — `Izvješća_o_zdravstvenom_stanju_2016\3prik2016_9_SKZZ_i_boln.pdf`
+- Str. 3: `(Labin, Pore č, Pula i 2 u Rovinju). Kod 5 ugovornih ortodonata obavljeno je 8.145 posjeta i`
+- Str. 3: `Prema godišnjim izvješ ćima o radu bolnica u mreži javne zdravstvene službe u`
+- Str. 4: `Godišnja zauzetost kreveta bila je za OB Pula 271,2 dana po krevetu, a za Bolnicu Rovinj`
+- Str. 4: `193,6 dana po krevetu. Godišnja zauzetost kreveta u stacionarima IDZ bila je 267,2 dana u`
+- Str. 4: `Labinu, 262,7 dana u Pazinu i 237,9 dana u Umagu.`
+- Str. 4: `Najve ća je ukupna godišnja iskorištenost OB Pula (74,3%), stacionara Labin (73,2%),`
+- Str. 4: `Prema godišnjim izvješ ćima o radu u dnevnim bolnicama i bolni čkim hemodijalizama`
+- Str. 4: `dana), pedijatrija (5,4), anestezija (4,3) i neurologiji (4,1 dana). Najve ća je ukupna godišnja`
+- Str. 6: `LABIN 1 1 1 - 1 0,8 1 - 2 2`
+- Str. 7: `SPECIJALNOST UKUPNO BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 8: `UKUPNO LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 9: `Labin`
+- Str. 9: `GODIŠNJA ZAUZETOST`
+- Str. 9: `*1 Godišnja zauzetost = b.o. dani / broj kreveta`
+- Str. 10: `Izvor: godišnje izvješ će o radu bolnice`
+- Str. 10: `Dnevna Godišnja lije čenja`
+- Str. 10: `- Labin 11 2.798 2.798 69,69 7,67 254,36 1,00`
+- Str. 10: `Izvor: godišnje izvješ će o radu bolnice`
+## Godina: 2017 — `Izvješća_o_zdravstvenom_stanju_2017\03._Prik2017_1_stanovn.pdf`
+- Str. 4: `Labin i Pazin.`
+- Str. 4: `pa je stopa sklopljenih brakova oko prošlogodišnje (4,2/1.000 stanovnika). U 2017. godini`
+- Str. 4: `4,0/1.000). Perinatalni motalitet je bio 8,8/1.000 ukupno ro /uni0111enih, a neonatalni mortalitet`
+- Str. 4: `odre /uni0111ena stanja nastala u perinatalnom razdoblju (7, najčeš će zbog djelovanja komplikacija`
+- Str. 4: `desetgodišnjem razdoblju uo čava se pad udjela umrlih u stanu i porast udjela umrlih u`
+- Str. 4: `(4,1%, 48,50/100.000) dok su bolesti dišnog sustava (95 umrlih, 3,8%, 45,62/100.000). Ostali`
+- Str. 4: `uzroci smrti čine 7,6% ukupnih uzroka smrti.`
+- Str. 6: `Labin 1.192 1.284 665 6.953 6.932 5.392 10.456 2 2.418 21.226`
+- Str. 7: `Labinština 22.590 22.478 22.325 22.218 22.063 21.843 21.639 21.591`
+- Str. 7: `Labin 11.642 11.566 11.464 11.411 11.290 11.178 11. 057 11.012`
+- Str. 7: `Kršan 2.951 2.942 2.920 2.890 2.890 2.851 2.864 2.8 67`
+- Str. 7: `Raša 3.183 3.173 3.156 3.124 3.091 3.050 2.988 2.94 4`
+- Str. 7: `Sveta Nedelja 2.987 2.984 2.986 2.998 3.000 2.987 2 .964 3.009`
+- Str. 7: `Kaštelir-Labinci 1.463 1.454 1.455 1.463 1.465 1.47 7 1.498 1.483`
+- Str. 8: `Labinština 3.564 1.666 511 551 3.867 1.818 494 719 -303 -152 17 -168 -1,3`
+- Str. 8: `Labin 1.862 641 249 352 2.120 816 291 393 -258 -175 -42 -41 -2,2`
+- Str. 8: `Kršan 437 188 100 55 448 229 56 69 -11 -41 44 -14 -0,4`
+- Str. 8: `Raša 506 329 53 66 610 353 65 134 -104 -24 -12 -68 -3,3`
+- Str. 8: `Sveta Nedelja 581 384 91 67 473 264 59 111 108 120 32 -44 3,6`
+- Str. 9: `Kaštelir- Labinci 372 171 86 75 320 168 46 66 52 3 40 9 3,6`
+- Str. 10: `Labinština -757 -3,4 21.591 -4,4 R2 E4`
+- Str. 10: `Labin -395 -3,4 11.012 -5,4 R2 E4`
+- Str. 10: `Kršan -85 -2,9 2.867 -2,8 R1 I4`
+- Str. 10: `Raša -154 -4,8 2.944 -7,5 R3 E4`
+- Str. 10: `Sveta Nedelja -86 -2,9 3.009 0,7 S I3`
+- Str. 10: `Kaštelir-Labinci -29 -2,0 1.483 1,4 P4 I3`
+- Str. 14: `b.o.Labin 146 262 -116 55,7 163,2 273,0 -109,8 59,8`
+- Str. 14: `grad Labin 72 129 -57 55,8 76,6 133,6 -57,0 57,3`
+- Str. 14: `Kršan 24 42 -18 57,1 25,0 35,0 -10,0 71,4`
+- Str. 14: `Raša 16 38 -22 42,1 22,2 45,2 -23,0 49,1`
+- Str. 14: `Sv.Nedelja 16 32 -16 50,0 23,4 36,0 -12,6 65,0`
+- Str. 14: `Kaštelir -Labinci 15 21 -6 71,4 13,6 18,2 -4,6 74,7`
+## Godina: 2017 — `Izvješća_o_zdravstvenom_stanju_2017\04._Prik2017_2_pobol.pdf`
+- Str. 6: `utje ču na stanje zdravlja i kontakt sa zdravstvenom službom (68,6%) stanja u perinatalnom`
+- Str. 6: `razdoblju (18,2%) i bolesti dišnog sustava (5,6%). U dobi 1-9 godina vode će bolesti su`
+- Str. 6: `bolesti dišnog sustava (37,5%), a slijede ozljede i otrovanja (21,3%), me /uni0111u kojima 63,1%`
+- Str. 6: `simptome, znakove i abnormalne klini čke nalaze (15,1%) te bolesti dišnog sustava (12,3%).`
+- Str. 6: `stacionaru Labin 306 (31,3%), stacionaru Pazin 307 (31,4%), stacionaru Umag 364 (37,3%).`
+- Str. 6: `Prosje čna dužina lije čenja bila je 21,4 dana, najduža u stacionaru Labin 22,4 dana, zatim u`
+- Str. 7: `poreme ćaji urinarnog sustava (5,7%). Zbog hemodijalize u Labinu i Umagu zabilježeno je`
+- Str. 7: `6.568 boravaka: na hemodijalizi u Labinu 2.260 boravaka, a u Umagu 4.308 boravaka.`
+- Str. 7: `parazitarnih bolesti (77,9%), bolesti uha i mastoidnog nastavka (77,5%), bolesti dišnog`
+- Str. 7: `udjeli hospitalizacija u IŽ zbog bolesti uha i mastoidnog nastavka (77,5%), bolesti dišnog`
+- Str. 7: `sustava (75,7%), odre /uni0111enih stanja nastalih u perinatalnom razdoblju (74,8%), zaraznih i`
+- Str. 7: `poro /uni0111aja i babinja (uklju čuju ći porode i prekide trudno će) (82,2%), bolesti dišnog sustava`
+- Str. 25: `2.22. Bolesti ili stanja evidentirani u stacionarima Istarskih domova zdravlja (Labin,`
+- Str. 25: `Labin Pazin Umag Broj %`
+- Str. 25: `X Bolesti dišnog sustava 20 24 14 58 5,9`
+- Str. 25: `2.23. Bolesti ili stanja evidentirani u stacionaru Labin u 2017. godini`
+- Str. 25: `X Bolesti dišnog sustava 20 6,5 9 11 229 11,5`
+- Str. 27: `2.26. Bolesti ili stanja evidentirani u stacionarima Istarskih domova zdravlja (Labin,`
+- Str. 27: `zdravlja (Labin, Pazin i Umag) u 2017. godini`
+- Str. 28: `stacionarima Istarskih domova zdravlja (Labin, Pazin i Umag) u 2017. godini`
+- Str. 28: `stacionarima Istarskih domova zdravlja (Labin, Pazin i Umag) u 2017. godini`
+- Str. 28: `zdravlja (Labin, Pazin i Umag) u 2017. godini`
+- Str. 29: `stacionarima Istarskih domova zdravlja (Labin, Pazin i Umag) u 2017. godini`
+- Str. 29: `stacionarima Istarskih domova zdravlja (Labin, Pazin i Umag) u 2017. godini`
+- Str. 29: `2.33. Hemodijalize u Istarskim domovima zdravlja (Labin i Umag) po dobi i spolu`
+- Str. 29: `Labin muški 901 - - 64 370 42 166 259`
+## Godina: 2017 — `Izvješća_o_zdravstvenom_stanju_2017\06._Prik2017_4_rak.pdf`
+- Str. 32: `1. Istarski domovi zdravlja Ispostava Labin`
+## Godina: 2017 — `Izvješća_o_zdravstvenom_stanju_2017\07._Prik2017_5_ostale_KNB.pdf`
+- Str. 38: `Labin 68 72 72 66 80 7,1`
+- Str. 39: `Labin 15 4,2 - -`
+- Str. 40: `Labin 206 5,8 215 5,6 230 5,5 106 6,6 107 6,6 107 6,6`
+- Str. 41: `Labin 12 2,8 14 3,0 25 4,6`
+## Godina: 2017 — `Izvješća_o_zdravstvenom_stanju_2017\08._Prik2017_6_epidem_.pdf`
+- Str. 3: `Rovinjštine (23,0/1.000), slijedi Poreština (21,8/1.000), Labinština (21,5/1.000) i Pazinština`
+- Str. 3: `broj prijava s podru čja Labinštine (972 osobe, 32,3%). Protiv sezonske gripe u 2017.g.`
+- Str. 4: `U 2017. godini najbolji obuhvat cijepljenja bio je na podru čju Poreštine i Labinštine`
+- Str. 4: `obuhvati u Programu cijepljenja postižu pri docjepljivanju 60-godišnjaka protiv tetanusa (IŽ`
+- Str. 4: `16,0%), Pazinština je u tome najbolja (38,4%), a slijedi je Labinština (25,5%). Najniži`
+- Str. 6: `vodoopskrbnoj mreži u sva 3 vodoopskrbna sustava (Vodovod Pula, Vodovod Labin i Istarski`
+- Str. 6: `provodi se putem godišnjih županijskih programa i programa Hrvatskih voda. Programima su`
+- Str. 7: `godišnje u razli čitim hidrološkim razdobljima, a mjerna mjesta akumulacije 12 puta godišnje.`
+- Str. 7: `gra /uni0111ane (Vodovod Labin).`
+- Str. 7: `one čiš ćenja. Godišnja ocjena plaža (mjernih mjesta) u IŽ pokazuje da izvrsnu kakvo ću mora`
+- Str. 8: `Mjerenjem je obuhva ćeno 6 gradova (Pula, Pazin, Rovinj, Pore č, Umag, Labin), u`
+- Str. 8: `grani čnih vrijednosti razina buke za dnevni period su: na mjernim mjestima M.B.Rašana u`
+- Str. 8: `i Zelenice centar u Labinu. Analizom rezultata mjerenja u gotovo svim slu čajevima su razine`
+- Str. 10: `BOLEST Istarska županija Buzet Labin Pazin Pore č Pula Rovinj Umag`
+- Str. 10: `Državnog zavoda za statistiku RH (6.330 na Buzeštini, 21.639 na Labinštini, 17.388 na Pazinštini, 28.480 na`
+- Str. 12: `UKUPNO BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 13: `Labin Dje čji vrti ć Akutni gastroenteritis Noro virus 21`
+- Str. 15: `CIJEPLJENJE UKUPNO BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 18: `Godina UKUPNO BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 27: `- vodovod Labin 78 78 - 78 3 3 3,8`
+- Str. 29: `6.31. Op ćine/gradovi po broju to čaka ispitivanja mora, broju ispitivanja i godišnjoj`
+- Str. 29: `Kršan 3 30 1 2 - -`
+- Str. 29: `Labin 9 90 9 - - -`
+- Str. 29: `Raša 7 70 7 - - -`
+- Str. 29: `Standardi za godišnju i kona čnu ocjenu kakvo će mora`
+- Str. 29: `6.32. Struktura godišnjih ocjena kakvo ća mora na plažama 2011. – 2017.g. i kona čne`
+- Str. 29: `Godišnja ocjena 2011. 2012. 2013. 2014. 2015. 2016. 2017. Kona čna ocjena (2014.-2017.)`
+- Str. 30: `M.B.Rašana MM 15 67,1 63,4 57,3 70,0 64,7 63,1`
+- Str. 30: `Zelenice-Konzum MM 17 62,4 61,3 53,9 59,1 52 50,3 LABIN`
+## Godina: 2017 — `Izvješća_o_zdravstvenom_stanju_2017\09._Prik2017_7_kadrovi.pdf`
+- Str. 6: `Ljekarne Istarske ljekarne Pula Laginjina 1 1`
+- Str. 6: `Ustanova za zdravstvenu njegu u ku ći Kature Labin Istarska 16 1`
+- Str. 6: `Ljekarne: 14`
+- Str. 6: `Ljekarne «RADOŠ» Pazin Pazin 25.rujna br.42 1`
+- Str. 6: `- Ljekarni čka jedinica Funtana Funtana Istarska 37`
+- Str. 6: `Ljekarne “VALUN” Pula Pula Zagreba čka 29 1`
+- Str. 6: `- Ljekarni čka jedinica Pula Pula Kamenjak 3`
+- Str. 6: `- Ljekarni čka jedinica Barban Barban Barban 69`
+- Str. 6: `Ljekarna BOBANOVI Ć-VUJNOVI Ć Pula Pula Monte Paradiso 5a 1`
+- Str. 6: `- Ljekarni čka jedinica Mar čana Mar čana Mar čana 158 A`
+- Str. 6: `Ljekarna „JOUKHADAR“ (10431 Sveta Nedelja, dr. F. T u /uni0111mana 3)`
+- Str. 6: `-Podružnica Ljekarna Pula`
+- Str. 6: `Ljekarne “ BLITVA ” Rovinj Rovinj Carrera 22 e 1`
+- Str. 6: `- Ljekarni čka jedinica Rovinj Rovinj Tina Ujevi ća 18`
+- Str. 6: `Ljekarne “ MIHOVILOVI Ć-MUŠKARDIN” Rovinj Rovinj Istarska 43 1`
+- Str. 6: `- Ljekarni čka jedinica Rovinj Rovinj M. Benussija 6`
+- Str. 6: `- Ljekarni čka jedinica Bale Bale San Zuian 3`
+- Str. 6: `Ljekarne „VAŠE ZDRAVLJE“ (Zagreb, Utinjska 40)`
+- Str. 6: `-Ljekarna Umag`
+- Str. 6: `Ljekarna Škoko (Požega, Matije Gupca 21)`
+- Str. 6: `- Podružnica I Ljekarna Umag`
+- Str. 6: `Ljekarna „SALUS“ (Varaždin, Miroslava Krleže 48)`
+- Str. 6: `- Ljekarni čka jedinica VI – Podružnica Pore č`
+- Str. 6: `Ljekarne „VITA“ Pore č Pore č Kandlerova 1 1`
+- Str. 6: `- Ljekarni čka jedinica Tar Tar-Vabriga Brajde 40`
+- Str. 6: `FARMACIA zdrav. ustanova za ljekarn.djel. (Zagreb, Miramarsk a 23)`
+- Str. 6: `- Ljekarni čka jedinica II Kanfanar`
+- Str. 6: `Ljekarne «HRVATIN » Potpi ćan Potpi ćan Istarska 2 1`
+- Str. 6: `- Ljekarni čka jedinica Raša Raša N. Tesle 10`
+- Str. 6: `Ljekarne "KAŠTEL FARM“ (Benkovac, Trg K.A.Stepinca 9)`
+- Str. 6: `- podružnica br. 6, Ljekarna Nedeš ćina`
+- Str. 6: `- podružnica br. 8, Ljekarna Rabac`
+- Str. 6: `- podružnica br.7, Ljekarna Medulin`
+- Str. 6: `Sv. Nedelja`
+- Str. 6: `Labin`
+- Str. 6: `Ljekarne „PRIMA PHARME“ (Zagreb, Capraška 1) 1`
+- Str. 7: `- Poliklini čka jedinica Labin Labin Zelenice 8`
+- Str. 7: `Stomatološka poliklinika Apolonia d.o.o. Labin Lab in Dubrova 308 1`
+- Str. 8: `NOWARA MARE d.o.o.,za obavljanje fizioterapeut. dj. Labin Labin Rudarska 1 1`
+- Str. 11: `županija Ukupno Buje Buzet Labin Novigrad Pazin Por e č Pula Rovinj Umag Vodnjan`
+## Godina: 2017 — `Izvješća_o_zdravstvenom_stanju_2017\10._Prik2017_8_Rad_u_PZZ.pdf`
+- Str. 3: `(9,1%). U skrbi kod obiteljskih lije čnika najviše je djece Bujštine (52,2%) i Labinštine`
+- Str. 4: `(23,1%), Labinštini (18,6%) i Bujštini (16,0%). Djeca ove dobi mogu biti u skrbi pedijatara,`
+- Str. 4: `Labinština – 34,7% male djece kod obiteljskih, a 18,6% školske djece kod pedijatra). Kod`
+- Str. 5: `u Vodnjanu, Fažani, Ližnjanu i Mar čani), 4 na Labinštini (po 1 u Labinu, Raši, Pi ćnu i Sv.`
+- Str. 6: `koji su u skrbi dentalne medicine je 29,3% (najve ći na Labinštini 55,0%, a najmanji na`
+- Str. 6: `(najve ći na Labinštini 32,4, najmanji na Poreštini 4,4 i Rovinjštini 8,9) što je indirektni`
+- Str. 6: `40 timova T1 (10 u Puli i po 5 u Rovinju, Pore ču, Umagu, Pazinu, Buzetu i Labinu); 5 timova`
+- Str. 9: `Labinština 13 13 - - - - -`
+- Str. 9: `Kršan 3 3 - - - - -`
+- Str. 9: `Labin 8 8 - - - - -`
+- Str. 9: `Raša 1 1 - - - - -`
+- Str. 9: `Sv.Nedelja 1 1 - - - - -`
+- Str. 9: `Kaštelir-Labinci 1 1 - - - -`
+- Str. 10: `Labin 1 1 - -`
+- Str. 12: `Labinština 1.255 820 65,3 435 34,7`
+- Str. 14: `Labinština 13.682 - 6.215 - 11.030 - 4.937 - 2.652 - 1.278 -`
+- Str. 19: `Labinština 2.617 2.131 81,4 486 18,6`
+- Str. 19: `Labinština 13.986 13 5.982 13 2.574 - 1.098 - 11.412 13 4.884 13`
+- Str. 19: `Labinština 14.472 10.799 74,6 116.589 271 34.571 26 9 11.266`
+- Str. 21: `Labinština 5.942 5.214 87,7 98.581 1.481 16.376 1.468 8.749`
+- Str. 23: `Labin 2 2 - -`
+- Str. 23: `LABIN 10.254 10.456 11.953 -1.497`
+- Str. 23: `BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 24: `ISTARSKA ŽUPANIJA BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 24: `BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 24: `BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 25: `Labin 4.338 11,3 11,4 39,5 32,0 23,8 59,3`
+- Str. 28: `Labinština 9 13 -4 3 1 - 4`
+- Str. 28: `Kršan 2 2 - - - - -`
+- Str. 28: `Labin 6 7 -1 3 1 - 4`
+- Str. 28: `Raša 1 2 -1 - - - -`
+- Str. 28: `Sv.Nedelja - 1 -1 - - - -`
+- Str. 28: `Kaštelir-Labinci 1 1 - - - - -`
+- Str. 29: `Labinština 58,8 43,3 18,1 13,0 20,6`
+- Str. 30: `Labinština 1.192 656 55,0 386 32,4`
+- Str. 30: `Labinština 656 933 386 415 5 - 21`
+- Str. 30: `Labinština 2.434 4.857 1.053 2.259 448 416 321`
+- Str. 31: `Labinština 14.064 14.863 2.539 7.720 1.315 422 7.73 5`
+- Str. 31: `Labinština 5.935 4.970 772 1.704 795 455 1.621`
+- Str. 34: `Labin 5 7.098 126 769 93 719 178 4.952 261`
+## Godina: 2017 — `Izvješća_o_zdravstvenom_stanju_2017\11._Prik2017_9_turisti.pdf`
+- Str. 3: `u Puli, Rovinju, Pore ču, Umagu i Labinu, te 3 privatne ordinacije na podru čju Poreštine (u`
+- Str. 3: `neke druge posljedice vanjskih uzroka (17,0%), bolesti dišnog sustava (15,8%), bolesti kože i`
+- Str. 3: `U najmla /uni0111oj dobnoj skupini naju čestalije bolesti su bolesti dišnog sustava, bolesti`
+- Str. 3: `bolesti dišnog sustava te bolesti kože i potkožnog tkiva. U dobnoj skupini od 20-64 god.`
+- Str. 3: `mastoidnog nastavka, bolesti dišnog sustava te bolesti miši ćno-koštanog sustava. U najstarijoj`
+- Str. 3: `infekcije gornjeg dišnog sustava (13,1%), upale mokra ćnog mjehura (5,1%) te dermatititsi,`
+- Str. 3: `akutne infekcije gornjeg dišnog sustava su ujedno i naj češ će registrirane bolesti u dobi 7-19`
+- Str. 3: `dišnog sustava, slijede upala srednjeg uha i druge bolesti srednjeg uha i mastoida te`
+- Str. 5: `Labinština dolasci 270.854 10.659 260.195`
+- Str. 5: `Labinština 1`
+## Godina: 2017 — `Izvješća_o_zdravstvenom_stanju_2017\12._Prik2017_10_SKZZ_i_boln.pdf`
+- Str. 3: `nedostaje 0,2 u Labinu, 0,6 u Pazin-Buzetu, 0,5 u Puli, a u Pore č-Rovinju je ugovoreno 0,63`
+- Str. 3: `više), psihijatrije (4,29 – nedostaje po 1 tim u Labinu, Pazin-Buzetu, Pore ču Rovinju i Umagu, a`
+- Str. 3: `0,71 više ugovoreno je u Puli) i oftalmologije (1,83 – nedostaje po 1 tim u Labinu, Pazin-Buzetu,`
+- Str. 3: `(Labin, Pore č, Pula i 2 u Rovinju). Kod 5 ugovornih ortodonata obavljeno je 6.675 posjeta (za`
+- Str. 3: `Prema godišnjim izvješ ćima o radu bolnica u mreži javne zdravstvene službe u`
+- Str. 4: `U 2017. godini u godišnjim izvješ ćima o radu bolnica zabilježeno je 20.775`
+- Str. 4: `Godišnja zauzetost kreveta bila je za OB Pula 261,2 dana po krevetu, a za Bolnicu Rovinj`
+- Str. 4: `210,0 dana po krevetu. Godišnja zauzetost kreveta u stacionarima IDZ bila je 297,0 dana u`
+- Str. 4: `Labinu, 249,4 dana u Pazinu i 265,9 dana u Umagu.`
+- Str. 4: `Najve ća je ukupna godišnja iskorištenost stacionara Labin (81,4%), stacionara Umag`
+- Str. 4: `Prema godišnjim izvješ ćima o radu u dnevnim bolnicama i bolni čkim hemodijalizama`
+- Str. 4: `dana). Najve ća je ukupna godišnja iskorištenost dnevnih bolnica u IŽ kod anesteziologije-`
+- Str. 6: `LABIN 1 1 1 - 1 0,8 1 - 2 2`
+- Str. 7: `SPECIJALNOST UKUPNO BUZET LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 8: `UKUPNO LABIN PAZIN PORE Č PULA ROVINJ UMAG`
+- Str. 9: `Labin`
+- Str. 9: `GODIŠNJA ZAUZETOST`
+- Str. 9: `*1 Godišnja zauzetost = b.o. dani / broj kreveta`
+- Str. 10: `Izvor: godišnje izvješ će o radu bolnice`
+- Str. 10: `Dnevna Godišnja lije čenja`
+- Str. 10: `- Labin 11 2.264 2.260 56,4 6,2 205,8 1,0`
+- Str. 10: `Izvor: godišnje izvješ će o radu bolnice`
+## Godina: 2017 — `Izvješća_o_zdravstvenom_stanju_2017\13._Prik2017_11_socijala.pdf`
+- Str. 3: `više privatnih vrti ća; 5 vrti ća je manje u Puli i 2 u Umagu, a u op ćinama Kršan i Pi ćan je po 1`
+- Str. 3: `Umag, Fažana, Bale i Kaštelir - Labinci) u 2017.g. ima porezni prihod po stanovniku iznad`
+- Str. 4: `u Puli (5,3%) i Labinu (procjena oko 4,7%). Najmanja stopa nezaposlenosti je u Ispostavi`
+- Str. 4: `Pula (0,8%) i Labin (0,6%), a najmanji u Pazinu i Buzetu (po 0,2%). U IŽ je dodijeljeno i`
+- Str. 9: `Kaštelir-Labinci 4.299.286,00 6.743.375,00 1.463 4.60 9,28 2.938,68`
+- Str. 9: `Labin 26.304.506,00 65.845.561,00 11.642 5.655,86 2.259,45`
+- Str. 9: `Sveta Nedelja 5.274.376,00 10.998.499,00 2.987 3.682, 12 1.765,78`
+- Str. 9: `Raša 5.563.048,00 13.028.496,00 3.183 4.093,15 1.747,74`
+- Str. 9: `Kršan 4.548.126,00 27.552.698,00 2.951 9.336,73 1.541,22`
+- Str. 12: `Labin ukupno 1.060 1.021 1.040 1.110 912 848 696 482 4,7*`
+- Str. 12: `Izvor: Hrvatski zavod za zapošljavanje, Godišnjak 2017.;`
+- Str. 13: `Labin 568 308 54,2 26 12 120 56 207 105 130 73 40 26 45 3 6`
+- Str. 13: `Izvor: HZZ, PU Pula, Mjese čni statisti čki bilten 12/2017; HZZ Godišnjak 2017.`
+- Str. 14: `Labin 568 308 16 9 50 32 62 41 58 32 70 45 52 30 45 23 69 44 87 43 59 9`
+- Str. 14: `Izvor: HZZ, PU Pula, Mjese čni statisti čki bilten 12/2017; HZZ Godišnjak 2017.`
+- Str. 17: `PRAVO U SOCIJALNOJ SKRBI Republika Hrvatska Istarska Struktura % (RH=100) Buje Labin Pazin Buzet PO Pore č Pula Rovinj`
+- Str. 17: `Izvor: Ministarstvo za demografiju, obitelj, mlade i socijalnu politiku; Godišnje statisti čko izvješ će o korisnicima i primijenjenim pravima socijalne skrbi u RH u 2017. godini`
+## Godina: 2018 — `Izvješća_o_zdravstvenom_stanju_2018\10Prik2018_rak.pdf`
+- Str. 27: `mamografskih jedinica i to na lokalitetima: Buzet, Labin, Poreč (do kraja lipnja), Pula, Rovinj`
+- Str. 28: `1. Istarski domovi zdravlja Ispostava Labin`
+- Str. 28: `RADS 3 (vjerojatno benigan – rizik maligniteta manji od 2%), dok je u 1,5% žena nalaz BI-`
+- Str. 28: `3 Vjerojatno benigni nalaz – rizik maligniteta manji od 2% - potreban UZV ili`
+- Str. 28: `4 Suspektna promjena – rizik maligniteta 2-94% - odmah potrebna daljnja`
+- Str. 28: `5 Visoko suspektno maligna promjena - rizik maligniteta veći od 94% - odmah`
+## Godina: 2018 — `Izvješća_o_zdravstvenom_stanju_2018\11Prik2018_KVB_i_dijabetes.pdf`
+- Str. 21: `Savjetovališta za prehranu, proširen je na još tri grada (Labin, Pazin i Rovinj) barem 2 puta`
+- Str. 21: `Istarska županija te Gradovi Labin, Pazin i Rovinj. Usluge Savjetovališta su besplatne i nije`
+- Str. 23: `Tablica 2 - Korisnici Savjetovališta za prehranu ZZJZIŽ (Pula, Labin, Pazin i Rovinj)`
+- Str. 24: `Slika 2 - Razlozi dolaska u Savjetovalište za prehranu ZZJZIŽ u 2018.g. (Pula, Labin,`
+## Godina: 2018 — `Izvješća_o_zdravstvenom_stanju_2018\1Prik2018_ustanove_ordinacije_i_radnici.pdf`
+- Str. 5: `Tablica 3 - Privatne zdravstvene ustanove – ljekarne (kraj 2018.)`
+- Str. 5: `Ljekarne RADOŠ - Ljekarna Pazin Pazin 25.rujna 1943. br.42`
+- Str. 5: `- Ljekarna Funtana Funtana Istarska 37`
+- Str. 5: `Ljekarna VALUN – Ljekarna Kaštanjer Pula Zagrebačka 29`
+- Str. 5: `- Ljekarna Kamenjak Pula Kamenjak 3`
+- Str. 5: `- Ljekarna Barban Barban Barban 69`
+- Str. 5: `Ljekarna BOBANOVIĆ VUJNOVIĆ – Ljekarna Pula Pula Monte Paradiso 5a`
+- Str. 5: `- Ljekarna Marčana Marčana Marčana 158 A`
+- Str. 5: `Ljekarne JOUKHADAR (10431 Sveta Nedelja, dr. F.`
+- Str. 5: `-Podružnica Ljekarna Pula`
+- Str. 5: `Ljekarne MIHOVILOVIĆ-MUŠKARDIN – Ljekarna Sveti`
+- Str. 5: `- Ljekarna Bale Bale San Zuian 3`
+- Str. 5: `Ljekarne „VAŠE ZDRAVLJE“ (Zagreb, Utinjska 40)`
+- Str. 5: `-Ljekarna Umag`
+- Str. 5: `Ljekarna Škoko (Požega, Matije Gupca 21)`
+- Str. 5: `Podružnica I Ljekarna Umag`
+- Str. 5: `Ljekarna „SALUS“ (Varaždin, Miroslava Krleže 48)`
+- Str. 5: `- Ljekarnička jedinica VI – Podružnica 4 Poreč`
+- Str. 5: `Ljekarne „VITA“ Poreč – Ljekarna Poreč Poreč Kandlerova 1`
+- Str. 5: `- Ljekarna Tar Tar-Vabriga Brajde 40`
+- Str. 5: `FARMACIA zdrav. ustanova za ljekarn.djel. (Zagreb,`
+- Str. 5: `Ljekarnička jedinica II Kanfanar`
+- Str. 5: `Ljekarne «HRVATIN - KAJFEŠ» Kršan Potpićan, Istarska 2`
+- Str. 5: `- Ljekarna Raša Raša N. Tesle 10`
+- Str. 5: `- Ljekarna Rovinj Rovinj Carrera 22 a`
+- Str. 5: `- Ljekarna Valbruna Rovinj Tina Ujevića 8`
+- Str. 5: `Ljekarne "KAŠTEL FARM“ (Benkovac, Trg K.A.Stepinca 9)`
+- Str. 5: `- podružnica br. 6, Ljekarna Nedešćina`
+- Str. 5: `- podružnica br. 8, Ljekarna Rabac`
+- Str. 5: `- podružnica br.7, Ljekarna Medulin`
+- Str. 5: `Sv. Nedelja`
+- Str. 5: `Labin`
+- Str. 5: `Ljekarne „PRIMA PHARME“ (Zagreb, Capraška 1)`
+- Str. 5: `Ustanova za zdravstvenu njegu u kući Kature Labin Istarska 16`
+- Str. 6: `- Poliklinička jedinica Labin Labin Zelenice 8`
+- Str. 8: `NOWARA MARE d.o.o., za obavljanje fizioterapeut. dj. Labin Rudarska 1`
+- Str. 8: `laboratoriji, privatna praksa ljekarnika, privatna praksa fizioterapeuta i zdravstvene njege u`
+- Str. 8: `44 ostalih specijalističkih ordinacija; dentalnih laboratorija (43 ili12,8%), ljekarni (18 ili`
+- Str. 12: `Vodnjanu, Fažani, Ližnjanu, Marčani i Medulinu,), 4 na Labinštini (po 1 u Labinu, Pićnu,`
+- Str. 12: `primarnoj razini s ukupno 8 timova: 2 u Puli i po 1 u Buzetu, Labinu, Pazinu, Poreču, Rovinju`
+## Godina: 2018 — `Izvješća_o_zdravstvenom_stanju_2018\2_Prik2018__PZZ.pdf`
+- Str. 3: `Zavod za javno zdravstvo Istarske županije prikuplja godišnja izvješća o radu timova`
+- Str. 3: `bolesti i stanja evidentirati jednom godišnje.`
+- Str. 3: `Podaci iz godišnjih izvješća za 2018. godinu su analitički obrađeni i prikazani u ovoj`
+- Str. 3: `Radi usporedbe s podacima o osobama u skrbi dobivenim iz godišnjih izvješća,`
+- Str. 3: `Labin 1.201 1.260 667 6.892 6.808 5.560 10.387 22.388 21.187`
+- Str. 3: `U godišnjim izvješćima prikupljenim iz djelatnosti opće/obiteljske medicine`
+- Str. 3: `godišnje izvješće ni nakon više pisanih i telefonskih kontakata.`
+- Str. 4: `Labinština 13 - 8 6 14`
+- Str. 11: `U godišnjim izvješćima iz zdravstvene zaštite dojenčadi i predškolske djece zabilježen`
+- Str. 11: `pedijatrijska ordinacija nije dostavila godišnje izvješće pa nije uključena u analizu. Zaključen`
+- Str. 11: `Labinština 1 - - 1 1`
+- Str. 15: `Mreži nedostaje 1 pedijatar), zatim Labinštine (31,8%), a najmanje na Puljštini (2,9%).`
+- Str. 44: `Labinština 9 - 9 - 9`
+- Str. 48: `o najveći je tradicionalno na Labinštini 50,6%, a slijedeće su Pazinština 43,5% i`
+- Str. 48: `o najveći je tradicionalno na Labinštini 30,1, Pazinštini 26,9 i Puljštini 22,2, a`
+- Str. 49: `Labinština 1.201 608 50,6 362 30,1`
+- Str. 49: `Labinština 859 342 8 - 34`
+- Str. 49: `o najviše na Puljštini 78,9, Buzeštini 58,4, Pazinštini 48,7, Labinštini 46,8 i Bujštini 40,2,`
+- Str. 49: `su provedbe programa koji se razvijaju u nekim lokalnim zajednicama (npr. Labin zdravi`
+- Str. 49: `Labinština 59,5 46,8 18,9 13,0 21,6`
+- Str. 50: `Labinština 2.569 4.100 1.202 2.312 360 2 209`
+- Str. 52: `prvostupnice sestrinstva: u Ispostavi Buzet 2, Pazin i Rovinj po 4, Labin, Poreč i Umag po 5`
+- Str. 52: `novorođenčadi (8.445 ili 15,9%) te rodiljama i babinjačama (7.334 ili 13,8%).`
+- Str. 52: `Labin 5.922 136 772 114 757 144 3.792 207`
+- Str. 57: `Labin 5 15 5 1 4 5 2`
+- Str. 57: `Najviše intervencija u ordinaciji po osiguraniku imale su ispostave Buzet, Labin i`
+- Str. 57: `Najviše intervencija u kući po osiguraniku imale su ispostave Buzet, Labin i Pula`
+- Str. 58: `Labin 22.388 7.565 33.8 1.026 4.6 596 2.7`
+- Str. 64: `gornjega dišnog`
+- Str. 64: `gornjega dišnog`
+- Str. 64: `Prema godišnjim izvješćima, u sanitetskom prijevoza Istarskih domova zdravlja`
+- Str. 64: `Labin`
+- Str. 66: `spreme. Nezdravstveni radnici (psiholozi), iako predviđeni, nisu evidentirani u godišnjim`
+- Str. 66: `Labin 1 - 1 - 1`
+- Str. 76: `Labin 72 72 66 80 84 6,6`
+- Str. 76: `U promatranom petogodišnjem razdoblju (2014.-2018.) vidljiv je pad broja korisnika`
+- Str. 77: `Labin 10 2,4 1 4,5`
+- Str. 79: `Labin 215 5,6 230 5,5 240 5,2 107 6,6 107 6,6 108 6,5`
+- Str. 82: `Labin 14 3,0 25 4,6 31 4,6`
+## Godina: 2018 — `Izvješća_o_zdravstvenom_stanju_2018\3Prik_2018_SKZZ.pdf`
+- Str. 3: `Zavod za javno zdravstvo Istarske županije prikuplja godišnja izvješća o radu timova`
+- Str. 3: `Podaci iz godišnjih izvješća SKZZ za 2018. godinu su analitički obrađeni i prikazani`
+- Str. 3: `U godišnjim izvješćima iz SKZZ zabilježen je rad 83 timova s punim radnim`
+- Str. 3: `Labinština 1 2 2 (1) - 2 (1)`
+- Str. 3: `Labinština 1 2 2 (1) - 2 (1)`
+- Str. 14: `Labinština 1 - 1 1 -`
+## Godina: 2018 — `Izvješća_o_zdravstvenom_stanju_2018\4_Prik_2018_Bolnice.pdf`
+- Str. 3: `Zavod za javno zdravstvo Istarske županije prikuplja godišnja izvješća o radu bolnica`
+- Str. 3: `Podaci iz godišnjih izvješća o radu bolnica i individualnih prijava o liječenim`
+- Str. 3: `Prikupljena su godišnja izvješća o radu bolnica - GIORB za 2018.godinu iz Opće`
+- Str. 3: `Istarskih domova zdravlja (stacionari u Umagu, Labinu i Pazinu te hemodijalize u Labinu i`
+- Str. 3: `Godišnja zauzetost kreveta bila je za OB Pula 264,2 dana po krevetu, a za Bolnicu`
+- Str. 3: `Rovinj 196,3 dana po krevetu. Godišnja zauzetost kreveta u stacionarima IDZ bila je 275,2`
+- Str. 3: `dana u Labinu, 275,9 dana u Pazinu i 279,7 dana u Umagu.`
+- Str. 3: `Najveća je ukupna godišnja iskorištenost stacionara Umag (76,7%), stacionara Labin`
+- Str. 3: `umrlo 174 osoba: u stacionaru Pazin (68 ili 7,2%), Labin (63 ili 6,7%) i Umag (43 ili 4,6%).`
+- Str. 4: `Labin`
+- Str. 4: `Godišnja zauzetost kreveta*1 244,3 264,2 275,2 257,9 279,7 196,3`
+- Str. 4: `*1 Godišnja zauzetost = b.o. dani / broj kreveta`
+- Str. 4: `Godišnja`
+- Str. 5: `internoj (6,1 dana), pedijatriji (5,8 dana) i neurologiji (4,2 dana). Najveća je ukupna godišnja`
+- Str. 5: `(112,8%). Najmanja je iskorištenost oftalmologije OB Pula (43,3%) i hemodijalize Labin`
+- Str. 5: `Dnevna Godišnja liječenja`
+- Str. 5: `- Labin 11 1.856 1.853 46,4 5,1 168,7 1,0`
+- Str. 5: `(stacionari u Umagu, Labinu i Pazinu te hemodijalize u Labinu i Umagu). U NAJS su učitane`
+- Str. 9: `stacionaru Labin 295 (29,1%), stacionaru Pazin 331 (32,6%), stacionaru Umag 388 (38,3%).`
+- Str. 9: `(Labin, Pazin i Umag) u 2018. godini`
+- Str. 9: `X Bolesti dišnog sustava 72 7,1 26 46 1.359 18,9`
+## Godina: 2018 — `Izvješća_o_zdravstvenom_stanju_2018\5Prik2018_epidem.pdf`
+- Str. 3: `Labinštine (24,2/1.000), slijedi Rovinjština (19,4/1.000), Pazinština (17,0/1.000), Poreština`
+- Str. 3: `BOLEST Ukupno Buzet Labin Pazin Poreč Pula Rovinj Umag`
+- Str. 3: `(statistika u nizu) Državnog zavoda za statistiku RH (6.285 na Buzeštini, 21.483 na Labinštini, 17.385 na`
+- Str. 10: `Godina Ukupno Buzet Labin Pazin Poreč Pula Rovinj Umag`
+- Str. 11: `broj prijava s područja Puljštine (697 osobe, 26,0%) i Labinštine (613 osoba, 22,8%).`
+- Str. 11: `Ukupno Buzet Labin Pazin Poreč Pula Rovinj Umag`
+- Str. 13: `novorođenčadi protiv tuberkuloze (99,4%), docjepljivanju protiv difterije i tetanusa (96,7%)`
+- Str. 13: `docjepljivanju 60-godišnjaka protiv tetanusa pa tako u IŽ iznosi 29,0%.`
+- Str. 13: `U 2018. godini najbolji obuhvat cijepljenja bio je na području Labinštine, Poreštine i`
+- Str. 13: `cjepnog obuhvata ispod 80%, osim cijepljenja novorođenčadi protiv tuberkuloze (98,6%), a`
+- Str. 13: `godišnjaka protiv tetanusa, Pazinština je najbolja (65,5%), a slijede Bujština (47,1%) i`
+- Str. 14: `Ukupno Buzet Labin Pazin Poreč Pula Rovinj Umag`
+- Str. 14: `respiratornih infekcija (za 14,1%) te infekcija središnjeg živčanog sustava (za 3,4%),`
+- Str. 14: `enteralnih (10,2%) i respiratornih virusa (10,2%), a najveći pad kod virološke serologije (za`
+- Str. 19: `Raša`
+- Str. 19: `01 Most Raša - - - - - - I KAT. I KAT.`
+- Str. 19: `Pićan`
+- Str. 19: `Sv. Nedelja`
+- Str. 19: `Labina (prva godina mjerenja). U ukupnom peludnom spektru prevladava pelud drveća (Pula`
+- Str. 19: `83,2%, Pazin 87,2%, Labin 90,1%), slijedi korov (Pula 14,2%, Pazin 8,2% i Labin 7,9%), a`
+- Str. 19: `najmanji je udio trava (Pula 2,4%, Pazin 4,2%, Labin 1,5%).`
+- Str. 20: `Pazinu i Labinu u 2018. godini`
+- Str. 20: `Labin`
+- Str. 20: `Najviše koncentracije peludi u Labinu zabilježene su u travnju (52.798 pz/m3),`
+- Str. 21: `Pazinu i Labinu`
+- Str. 21: `Labin 15.265 1.837 16.55352.798 8.827 1.605 1.564 3.638 952 204 834 62`
+- Str. 22: `Najzastupljenija u Labinu bila je umjereno alergogena pelud čempresa s 43,2%`
+- Str. 22: `grada Labina tijekom 2018. godine`
+- Str. 24: `vodoopskrbnoj mreži u sva 3 vodoopskrbna sustava (Vodovod Pula, Vodovod Labin i Istarski`
+- Str. 24: `- Vodovod Labin 60 12 72 - -`
+- Str. 24: `provodi se putem godišnjih Županijskih programa i programa Hrvatskih voda. Programima su`
+- Str. 24: `ispituju četiri puta godišnje osim akumulacije koja se ispituje mjesečno. Iz tehničkih razloga u`
+- Str. 25: `godine. Izvori i bunari ispitani su četiri puta godišnje u različitim hidrološkim razdobljima, a`
+- Str. 25: `mjerna mjesta akumulacije 9 puta godišnje.`
+- Str. 25: `osiguravaju alternativni izvori vode za građane (Vodovod Labin).`
+- Str. 25: `onečišćenja (11). U izračun godišnje ocjene se ne uzimaju podaci iznenadnih onečišćenja (dok`
+- Str. 26: `godišnjoj ocjeni`
+- Str. 26: `Godišnja ocjena plaža`
+- Str. 26: `Kršan 3 30 1 1 1 -`
+- Str. 26: `Labin 9 90 9 - - -`
+## Godina: 2018 — `Izvješća_o_zdravstvenom_stanju_2018\6Prik2018_turisti.pdf`
+- Str. 3: `Zavod za javno zdravstvo Istarske županije prikupio je godišnja izvješća o radu`
+- Str. 3: `Labinština dolasci 306.101 15.211 290.890`
+- Str. 3: `ambulanti: 7 turističkih ambulanti pri IDZ u Puli, Rovinju, Poreču (po 2) i Labinu (1), te 3`
+- Str. 4: `Labinština 1`
+## Godina: 2018 — `Izvješća_o_zdravstvenom_stanju_2018\8prik2018_stanovn.pdf`
+- Str. 7: `(prosječna godišnja stopa -3,2/1000) izgubljeno je, zbog viška umrlih nad rođenima, 3.298`
+- Str. 7: `Novigrad, Poreč i Vodnjan, općine Brtonigla, Kaštelir-Labinci, Motovun, Sveti Petar u šumi,`
+- Str. 7: `U zadnjem petogodišnjem razdoblju (prosjek 2014.-2018.g.) pozitivan prirodni`
+- Str. 8: `b.o.Labin 161 269 -108 59,9 165,8 275,2 -113,8 60,3`
+- Str. 8: `grad Labin 76 149 -73 51,0 82,0 136,2 -60,8 60,2`
+- Str. 8: `Kršan 27 35 -8 77,1 25,6 36,6 -10,6 70,1`
+- Str. 8: `Pićan 17 21 -4 81,0 16,0 23,0 -7,0 69,7`
+- Str. 8: `Raša 25 34 -9 73,5 21,7 45,0 -22,0 48,3`
+- Str. 8: `Sv.Nedelja 16 30 -14 53,3 21,0 34,4 -13,4 61,0`
+- Str. 8: `Kaštelir -Labinci 19 17 2 111,8 14,0 19,0 -5,0 73,7`
+- Str. 10: `(negativni su i prirodni prirast i promjena, te je na dijelu emigracija), u 5 (Pula, Kršan,`
+- Str. 10: `(Sveta Nedelja, Sveti Lovreč, Višnjan, Svetvinčenat) slaba regeneracija stanovništva`
+- Str. 10: `stagnira, Buzeštini (-2,6%) - obje JLS i najveći pad na Labinštini (-4,9%) u svim JLS osim`
+- Str. 10: `Labin (-6,2%). Porast stanovništva bilježi 14 općina, stagnira 5 općina, a pad stanovništva`
+- Str. 10: `Oprtalj (-9,6%), Cerovlje (-8,6%), Raša (-7,6%) i Grožnjan (-7,3%).`
+- Str. 10: `Grožnjan i Raša). Većina (8/14) JLS s negativnim saldom migracija ima pozitivan saldo`
+- Str. 11: `Labinština -865 -3,8 21.483 -4,9 R2 E4 -303 -154 30`
+- Str. 11: `Labin -468 -4,0 10.922 -6,2 R2 E4 -275 -194 -32`
+- Str. 11: `Kršan -93 -3,2 2.871 -2,7 R1 I4 1 -47 63`
+- Str. 11: `Pićan -41 -2,2 1.750 -4,2 R2 E4 -43 -30 -2`
+- Str. 11: `Raša -163 -5,1 2.942 -7,6 R3 E4 -97 -21 -9`
+- Str. 11: `Sveta Nedelja -100 -3,3 2.998 0,4 S I3 111 138 10`
+- Str. 11: `Kaštelir-Labinci -27 -1,8 1.496 2,3 P4 I2 63 0 44`
+## Godina: 2018 — `Izvješća_o_zdravstvenom_stanju_2018\9_Prik2018_socijala.pdf`
+- Str. 8: `stanovniku IŽ (uključen i županijski proračun) iznosio je ukupno 17.663,34 kn ili godišnje`
+- Str. 8: `ili godišnje 4.506,25 kn), a najniži u općini Karojba (6.511,04 ili godišnje 1.302,21 kn).`
+- Str. 8: `Porezni prihodi po stanovniku lokalnih jedinica iznosi 14.177,29 kn ili godišnje 2.835,46 kn.`
+- Str. 8: `Kaštelir-Labinci`
+- Str. 8: `Labin`
+- Str. 8: `Raša`
+- Str. 8: `Sveta Nedelja`
+- Str. 8: `Kršan`
+- Str. 8: `Pićan`
+- Str. 10: `Puli (procjena oko 5,4%), a slijedi Labin (oko 4,6%) i Poreč (oko 4,6%). Najmanja stopa`
+- Str. 11: `Labin ukupno 912 848 696 482 463 4,6*`
+## Godina: 2019 — `Izvješća_o_zdravstvenom_stanju_2019\10Prik2019_rak.pdf`
+- Str. 34: `3 Vjerojatno benigni nalaz – rizik maligniteta manji od 2% - potreban UZV ili`
+- Str. 34: `4 Suspektna promjena – rizik maligniteta 2-94% - odmah potrebna daljnja`
+- Str. 34: `5 Visoko suspektno maligna promjena - rizik maligniteta veći od 94% - odmah`
+- Str. 34: `mamografskih jedinica i to na lokalitetima: Buzet, Labin, Pula, Rovinj i Umag.`
+- Str. 34: `1. Istarski domovi zdravlja Ispostava Labin`
+## Godina: 2019 — `Izvješća_o_zdravstvenom_stanju_2019\1Prik2019_ustanove_ordinacije_i_radnici.pdf`
+- Str. 5: `Tablica 3 - Privatne zdravstvene ustanove – ljekarne (kraj 2019.)`
+- Str. 5: `Ljekarne RADOŠ - Ljekarna Pazin Pazin 25.rujna 1943. br.42`
+- Str. 5: `- Ljekarna Funtana Funtana Istarska 37`
+- Str. 5: `Ljekarna VALUN – Ljekarna Kaštanjer Pula Zagrebačka 29`
+- Str. 5: `- Ljekarna Kamenjak Pula Kamenjak 3`
+- Str. 5: `- Ljekarna Barban Barban Barban 69`
+- Str. 5: `Ljekarna BOBANOVIĆ VUJNOVIĆ – Ljekarna Pula Pula Monte Paradiso 5a`
+- Str. 5: `- Ljekarna Marčana Marčana Marčana 158 A`
+- Str. 5: `Ljekarne JOUKHADAR (10431 Sveta Nedelja, dr. F. Tuđmana 3)`
+- Str. 5: `-Podružnica Ljekarna Pula Pula Valturska 8`
+- Str. 5: `Ljekarne MIHOVILOVIĆ-MUŠKARDIN – Ljekarna Sveti Vid Rovinj Rovinj Istarska 43`
+- Str. 5: `- Ljekarna Bale Bale San Zuian 3`
+- Str. 5: `Ljekarne „VAŠE ZDRAVLJE“ (Zagreb, Utinjska 40)`
+- Str. 5: `-Ljekarna Umag Umag Jadranska cesta 22`
+- Str. 5: `Ljekarna Škoko (Požega, Matije Gupca 21)`
+- Str. 5: `- Podružnica I Ljekarna Umag Umag Trgovačka 4 D`
+- Str. 5: `Ljekarna „SALUS“ (Varaždin, Miroslava Krleže 48)`
+- Str. 5: `- Ljekarnička jedinica VI – Podružnica 4 Poreč Poreč Mate Vlašića 26/47`
+- Str. 5: `Ljekarne „VITA“ Poreč – Ljekarna Poreč Poreč Kandlerova 1`
+- Str. 5: `- Ljekarna Tar Tar-Vabriga Brajde 40`
+- Str. 5: `FARMACIA zdrav. ustanova za ljekarn.djel. (Zagreb, Miramarska 23)`
+- Str. 5: `- Ljekarnička jedinica II Kanfanar Kanfanar Trg Marka Zelka 7`
+- Str. 5: `Ljekarne «HRVATIN - KAJFEŠ» Kršan Potpićan, Istarska 2`
+- Str. 5: `- Ljekarna Raša Raša N. Tesle 10`
+- Str. 5: `- Ljekarna Rovinj Rovinj Carrera 22 a`
+- Str. 5: `- Ljekarna Valbruna Rovinj Tina Ujevića 8`
+- Str. 5: `Ljekarne "KAŠTEL FARM“ (Benkovac, Trg K.A.Stepinca 9)`
+- Str. 5: `- podružnica br. 6, Ljekarna Nedešćina Sv. Nedelja Štrmac 112`
+- Str. 5: `- podružnica br. 8, Ljekarna Rabac Labin Rabac, O M Tita 24`
+- Str. 5: `- podružnica br.7, Ljekarna Medulin Medulin Osipovica 1/E`
+- Str. 5: `- podružnica br.14, Ljekarna Fažana Fažana Valbandon, Fažanska c. 84`
+- Str. 5: `Ljekarne „PRIMA PHARME“ (Zagreb, Capraška 1)`
+- Str. 5: `Ustanova za zdravstvenu njegu u kući Kature Labin Istarska 16`
+- Str. 6: `- Poliklinička jedinica Labin* Labin Zelenice 8`
+- Str. 8: `NOWARA MARE d.o.o., za obavljanje fizioterapeut. dj. Labin Rudarska 1`
+- Str. 8: `- Poslovna jedinica Rabac Labin Rabac, Mediteranska 1`
+- Str. 12: `Fažani, Ližnjanu, Marčani i Medulinu,), 4 na Labinštini (po 1 u Labinu, Pićnu, Raši i Sv.`
+- Str. 12: `primarnoj razini s ukupno 8 timova: 2 u Puli i po 1 u Buzetu, Labinu, Pazinu, Poreču, Rovinju`
+- Str. 12: `Ugovoreno je ukupno 56 ljekarni.`
+- Str. 14: `40 timova T1 (10 u Puli i po 5 u Rovinju, Poreču, Umagu, Pazinu, Buzetu i Labinu); 5 timova`
+## Godina: 2019 — `Izvješća_o_zdravstvenom_stanju_2019\2_Prik2019__PZZ_dopuna_CEZIH.pdf`
+- Str. 3: `Zavod za javno zdravstvo Istarske županije prikuplja godišnja izvješća o radu timova`
+- Str. 3: `bolesti i stanja evidentirati jednom godišnje.`
+- Str. 3: `Podaci iz godišnjih izvješća za 2019. godinu su analitički obrađeni i prikazani u ovoj`
+- Str. 3: `Radi usporedbe s podacima o osobama u skrbi dobivenim iz godišnjih izvješća,`
+- Str. 3: `Labin 1.165 1.294 680 6.866 6.704 5.659 10.344 22.368 21.203`
+- Str. 3: `U godišnjim izvješćima prikupljenim iz djelatnosti opće/obiteljske medicine`
+- Str. 3: `uključene dvije privatne neugovorne ordinacije opće medicine, jer nisu dostavile godišnje`
+- Str. 4: `Labinština 13 - 5 8 13`
+- Str. 13: `U godišnjim izvješćima iz zdravstvene zaštite dojenčadi i predškolske djece zabilježen`
+- Str. 13: `pedijatrijska ordinacija nije dostavila godišnje izvješće pa nije uključena u analizu.`
+- Str. 13: `Labinština 1 - - 1 1`
+- Str. 19: `Mreži nedostaje 1 pedijatar), zatim Labinštine (28,8%), a najmanje na Puljštini (1,8%).`
+- Str. 52: `Labinština 9 - 9 - 9`
+- Str. 58: `o najveći je tradicionalno na Labinštini 53,0%, a slijedeće su Pazinština 42,6% i`
+- Str. 58: `o najveći je na Labinštini 30,9, Pazinštini 28,7, Puljštini 22,9 i Buzeštini 20,7, a`
+- Str. 59: `Labinština 1.165 617 53,0 360 30,9`
+- Str. 59: `Labinština 821 401 9 - 27`
+- Str. 59: `o najviše na Buzeštini 65,2, Pazinštini 49,9, Puljštini 43,9, Labinština i Bujština 39,7,`
+- Str. 59: `su provedbe programa koji se razvijaju u nekim lokalnim zajednicama (npr. Labin zdravi`
+- Str. 59: `Labinština 58,3 39,7 17,5 12,3 19,4`
+- Str. 60: `Labinština 2.609 3.911 1.035 2.152 433 1 290`
+- Str. 62: `prvostupnice sestrinstva: u Ispostavi Buzet 2, Pazin i Rovinj po 4, Labin, Poreč i Umag po 5`
+- Str. 62: `novorođenčadi (8.351 ili 15,2%) te rodiljama i babinjačama (7.347 ili 13,4%).`
+- Str. 62: `Labin 10.098 214 1256 85 1228 206 5.748 1361`
+- Str. 67: `Labin 3 18 3 1 7 7 3`
+- Str. 67: `osiguranik došao je u ordinaciju), Umag i Labin (svaki četvrti) te Pazin (svaki peti`
+- Str. 67: `Najviše intervencija u kući po osiguraniku imale su ispostave Pula i Labin, a`
+- Str. 68: `Labin 22.368 5.635 25,2 1.035 4,6 572 2,6`
+- Str. 75: `Labin`
+- Str. 75: `U promatranom desetogodišnjem razdoblju broj sanitetskih prijevoza je u porastu, a u`
+- Str. 76: `spreme. Nezdravstveni radnici (psiholozi), iako predviđeni, nisu evidentirani u godišnjim`
+- Str. 76: `Labin 1 - 1 - 1`
+- Str. 86: `Labin 72 66 80 84 80 6,4`
+- Str. 86: `U promatranom petogodišnjem razdoblju (2015.-2019.) vidljiv je trend pada broja`
+- Str. 87: `Labin 17 4,4 1 5,3`
+- Str. 89: `Labin 230 5,5 240 5,2 257 5,1 107 6,6 108 6,5 109 6,5`
+- Str. 89: `Dugogodišnjom provedbom testiranja na krvlju prenosive bolesti, cijepljenjem`
+- Str. 92: `Labin 25 4,6 31 4,6 29 4,4`
+## Godina: 2019 — `Izvješća_o_zdravstvenom_stanju_2019\3Prik_2019_SKZZ.pdf`
+- Str. 3: `Zavod za javno zdravstvo Istarske županije prikuplja godišnja izvješća o radu timova`
+- Str. 3: `Podaci iz godišnjih izvješća SKZZ za 2019. godinu su analitički obrađeni i prikazani`
+- Str. 3: `U godišnjim izvješćima iz SKZZ zabilježen je rad 77 (lani 83) timova s punim radnim`
+- Str. 3: `Labinština 1 2 2 (1) 1 (1) 1`
+- Str. 3: `Labinština 1 2 2 (1) 1 (1) 1`
+- Str. 14: `gornjega dišnog`
+- Str. 14: `gornjega dišnog sustava`
+- Str. 14: `perinatalnom`
+- Str. 14: `Prijelomi Sx2 1,4 Novotvorine in situ i dobroćudne n. D00-D48 2,2 Zloćudna novotvorina dojke C50 1,9 Glaukom H40-H42 2,9`
+- Str. 14: `1,4 Zloćudna novotvorina dojke C50 2,9`
+- Str. 14: `Labinština 1 - 1 1`
+## Godina: 2019 — `Izvješća_o_zdravstvenom_stanju_2019\4_Prik_2019_Bolnice.pdf`
+- Str. 3: `Zavod za javno zdravstvo Istarske županije prikuplja godišnja izvješća o radu bolnica`
+- Str. 3: `Podaci iz godišnjih izvješća o radu bolnica i individualnih prijava o liječenim`
+- Str. 3: `Prikupljena su godišnja izvješća o radu bolnica - GIORB za 2019.godinu iz Opće`
+- Str. 3: `Istarskih domova zdravlja (stacionari u Umagu, Labinu i Pazinu te hemodijalize u Labinu i`
+- Str. 3: `Godišnja zauzetost kreveta bila je za OB Pula 243,2 dana po krevetu, a za Bolnicu`
+- Str. 3: `Rovinj 197,9 dana po krevetu. Godišnja zauzetost kreveta u stacionarima IDZ bila je 285,8`
+- Str. 3: `dana u Labinu, 284,2 dana u Pazinu i 283,8 dana u Umagu.`
+- Str. 3: `Najveća je ukupna godišnja iskorištenost stacionara Labin (78,3%), stacionara Pazin`
+- Str. 3: `umrlo 202 osoba: u stacionaru Pazin (96 ili 9,6%), Labin (64 ili 6,5%) i Umag (42 ili 4,3%).`
+- Str. 4: `Labin`
+- Str. 4: `Godišnja zauzetost kreveta*1 234,0 243,2 285,8 284,2 283,8 197,9`
+- Str. 4: `*1 Godišnja zauzetost = b.o. dani / broj kreveta`
+- Str. 4: `Godišnja`
+- Str. 5: `pedijatriji (5,5 dana), internoj (5,2 dana) i neurologiji (3,9 dana). Najveća je ukupna godišnja`
+- Str. 5: `(118,7%). Najmanja je iskorištenost hemodijalize Labin (42,3%) i pedijatrije OB Pula`
+- Str. 5: `Dnevna Godišnja liječenja`
+- Str. 5: `- Labin 11 1.700 1.700 42,3 4,7 154,5 1,0`
+- Str. 5: `(stacionari u Umagu, Labinu i Pazinu te hemodijalize u Labinu i Umagu). U NAJS su učitane`
+- Str. 9: `stacionaru Labin 273 (27,7%), stacionaru Pazin 380 (38,5%), stacionaru Umag 333 (33,8%).`
+- Str. 9: `(Labin, Pazin i Umag) u 2019. godini`
+- Str. 9: `X Bolesti dišnog sustava 34 3,4 15 19 484 14,2`
+- Str. 9: `(6,6%), novorođenčad prema mjestu rođenja (5,3%), jednoplodni spontani porođaj (3,3%),`
+## Godina: 2019 — `Izvješća_o_zdravstvenom_stanju_2019\5Prik2019_epidem.pdf`
+- Str. 3: `kliconoštva (stopa 15,7/1.000 stanovnika), najviše na području Labinštine (31,0/1.000),`
+- Str. 3: `BOLEST Ukupno Buzet Labin Pazin Poreč Pula Rovinj Umag`
+- Str. 3: `(statistika u nizu) Državnog zavoda za statistiku RH (6.285 na Buzeštini, 21.483 na Labinštini, 17.385 na`
+- Str. 9: `Godina Ukupno Buzet Labin Pazin Poreč Pula Rovinj Umag`
+- Str. 9: `(statistika u nizu) Državnog zavoda za statistiku RH (6.394 na Buzeštini, 22.063 na Labinštini, 17.566 na`
+- Str. 10: `broj prijava s područja Labinštine (833 osoba, 34,9%) i Puljštine (515 osobe, 21,6%).`
+- Str. 10: `Ukupno Buzet Labin Pazin Poreč Pula Rovinj Umag`
+- Str. 12: `Labin Obitelj Svrab Sarcoptes scabiei 6`
+- Str. 12: `Raša Dječji vrtić Svrab Sarcoptes scabiei 6`
+- Str. 12: `Labin Zdravstvena ustanova Akutni gastroenteritis nepoznat 16`
+- Str. 12: `Raša Obitelj Salmoneloza Salm. stanleyville 4`
+- Str. 12: `Labin Dječji vrtić Enterobijaza Ent. vermicularis 8`
+- Str. 12: `Labin Obitelj Svrab Sarcoptes scabiei 3`
+- Str. 12: `Labin Radnici na zajedničk.stanovanju Svrab Sarcoptes scabiei 3`
+- Str. 14: `U 2019. godini najbolji obuhvat cijepljenja bio je na području Labinštine (cjepni`
+- Str. 14: `Ukupno Buzet Labin Pazin Poreč Pula Rovinj Umag`
+- Str. 14: `respiratornih (za 2,3%), urogenitalnih (9,5%) i infekcija središnjeg živčanog sustava (za`
+- Str. 14: `(12,6%), a najveći pad kod dijagnostike respiratornih virusa (za 78,3%). Broj pretraga je u`
+- Str. 19: `Raša`
+- Str. 19: `01 Most Raša I KAT. - - - - - I KAT. I KAT.`
+- Str. 19: `Pićan`
+- Str. 19: `Sv. Nedelja`
+- Str. 19: `Labina. U ukupnom peludnom spektru prevladava pelud drveća (Pula 86,4%, Pazin 67,1%,`
+- Str. 19: `Labin 86,7%), slijedi korov (Pula 11,9%, Pazin 24,0% i Labin 11,4%), a najmanji je udio`
+- Str. 19: `trava (Pula 1,7%, Pazin 8,9%, Labin 1,9%).`
+- Str. 20: `Pazinu i Labinu u 2019. godini`
+- Str. 20: `Labin`
+- Str. 20: `Najviše koncentracije peludi u Labinu zabilježene su u ožujku (25.498 pz/m3), veljači`
+- Str. 20: `Pazinu i Labinu`
+- Str. 20: `Labin 193 23.303 25.498 9.509 3.353 4.791 2.216 2.755 1014 374 743 195`
+- Str. 22: `Najzastupljenija u Labinu bila je umjereno alergogena pelud čempresa s 58,8%`
+- Str. 22: `grada Labina tijekom 2019. godine`
+- Str. 22: `Labin i Istarski vodovod Buzet) u svih 12 zona opskrbe. U sklopu monitoringa u javnom`
+- Str. 23: `- Vodovod Labin 60 13 73 1 1,3`
+- Str. 23: `provodi se putem godišnjih Županijskih programa i programa Hrvatskih voda. Programima su`
+- Str. 23: `se ispituju četiri puta godišnje osim akumulacije koja se ispituje mjesečno. Iz tehničkih`
+- Str. 23: `ispitani su četiri puta godišnje u različitim hidrološkim razdobljima, a mjerna mjesta`
+- Str. 23: `akumulacije 10 puta godišnje.`
+- Str. 23: `osiguravaju alternativni izvori vode za građane (Vodovod Labin).`
+- Str. 25: `godišnjoj ocjeni`
+## Godina: 2019 — `Izvješća_o_zdravstvenom_stanju_2019\6Prik2019_turisti1.pdf`
+- Str. 3: `Zavod za javno zdravstvo Istarske županije prikupio je godišnja izvješća o radu`
+- Str. 3: `Labinština dolasci 310.547 17.304 293.243`
+- Str. 3: `ambulanti: 4 turističkih ambulanti pri IDZ u Puli, Rovinju, Poreču i Labinu, te 4 privatne`
+- Str. 3: `Labinštine (Rabac) koje rade u turističkim naseljima odnosno prema njihovom navodu`
+- Str. 4: `Labinština 2`
+## Godina: 2019 — `Izvješća_o_zdravstvenom_stanju_2019\8prik2019_stanovn.pdf`
+- Str. 9: `b.o.Labin 165 312 -147 52,9 159,6 285,4 -125,8 55,9`
+- Str. 9: `grad Labin 68 163 -95 41,7 73,6 144,2 -70,6 51,0`
+- Str. 9: `Kršan 33 51 -18 64,7 27 42 -15 64,3`
+- Str. 9: `Pićan 17 22 -5 77,3 15,8 22,4 -6,6 70,5`
+- Str. 9: `Raša 24 38 -14 63,2 21,4 42,6 -21,2 50,2`
+- Str. 9: `Sv.Nedelja 23 38 -15 60,5 21,8 34,2 -12,4 63,7`
+- Str. 9: `Kaštelir -Labinci 14 15 -1 93,3 14,4 17,8 -3,4 80,9`
+- Str. 11: `zabilježena je, osim u IŽ, i u 7 JLS (Buzet, Sv. Nedelja, Sv. Lovreč, Sv. Petar u šumi,`
+- Str. 11: `Bujštini, 1/2 na Buzeštini, 4/5 na Labinštini, 5/8 na Pazinštini, 2/8 na Puljštini), a od toga 11`
+- Str. 11: `(3/6 JLS na Bujštini, 1/2 na Buzeštini, 3/5 na Labinštini, 3/8 na Pazinštini, 1/8 na Puljštini), a`
+- Str. 11: `u 4 JLS (Pula, Kršan, Karojba, Lupoglav) odvija se vrlo slaba regeneracija stanovništva`
+- Str. 11: `Lanišće bilježi veliki pad stanovništva (-23,7%), a najveći pad je na Labinštini (-5,5%) i to u`
+- Str. 11: `5,9%), a jaka depopulacija u Labinu (-7,3%). Porast stanovništva bilježi 14 općina, stagnira 6`
+- Str. 11: `Oprtalj (-10,2%), Grožnjan (-9,1%), Raša (-8,0%), Barban (-7,4%) i Labin (-7,3%).`
+- Str. 12: `Labinština 22.590 21.339 -5,5 R2 -1.012 -4,5 -300 -1,3 E4`
+- Str. 12: `Labin 11.642 10.794 -7,3 R3 -563 -4,8 -308 -2,6 E4`
+- Str. 12: `Kršan 2.951 2.852 -3,4 R2 -111 -3,8 0 0,0 I4`
+- Str. 12: `Pićan 1.827 1.756 -3,9 R2 -46 -2,5 -32 -1,8 E4`
+- Str. 12: `Raša 3.183 2.928 -8,0 R3 -177 -5,6 -97 -3,0 E4`
+- Str. 12: `Sveta Nedelja 2.987 3.009 0,7 S -115 -3,9 137 4,6 I3`
+- Str. 12: `Kaštelir-Labinci 1.463 1.518 3,8 P3 -28 -1,9 86 5,9 I2`
+- Str. 14: `Labinština -300 -170 24 -154`
+- Str. 14: `Labin -308 -225 -45 -38`
+- Str. 14: `Kršan - -62 67 -5`
+- Str. 14: `Pićan -32 -24 -1 -7`
+- Str. 14: `Raša -97 -20 -5 -72`
+- Str. 14: `Sveta Nedelja 137 161 8 -32`
+- Str. 14: `Kaštelir-Labinci 86 9 50 27`
+## Godina: 2019 — `Izvješća_o_zdravstvenom_stanju_2019\9_Prik2019_socijala.pdf`
+- Str. 8: `stanovniku IŽ (uključen i županijski proračun) iznosio je ukupno 18.290,62 kn ili godišnje`
+- Str. 8: `godišnje 4.771,72 kn), a najniži u općini Karojba (7.055,07 ili godišnje 1.411,01 kn). Porezni`
+- Str. 8: `prihodi po stanovniku lokalnih jedinica iznosi 14.805,40 kn ili godišnje 2.961,08 kn. Od 41`
+- Str. 8: `Kaštelir-Labinci`
+- Str. 8: `Labin`
+- Str. 8: `Raša`
+- Str. 8: `Sveta Nedelja`
+- Str. 8: `Kršan`
+- Str. 8: `Pićan`
+- Str. 11: `Puli (procjena oko 5,5%), a slijedi Labin (oko 3,8%). Najmanja stopa nezaposlenosti je u`
+- Str. 11: `Labin ukupno 848 696 482 463 385 3,8*`
+## Godina: 2025 — `Prikaz_2025\1. Ustanove, ordinacije i radnici u zdravstvu.pdf`
+- Str. 5: `Tablica 2 - Privatne zdravstvene ustanove – ljekarne (kraj 2025.)`
+- Str. 5: `1. Ljekarne RADOŠ - Ljekarna Pazin Pazin 25.rujna br.42`
+- Str. 5: `- Ljekarna Funtana Funtana Istarska 37`
+- Str. 5: `2. Ljekarna VALUN – Ljekarna Kaštanjer Pula Santoriova 28`
+- Str. 5: `- Ljekarna Kamenjak Pula Kamenjak 3`
+- Str. 5: `- Ljekarna Barban Barban Barban 69`
+- Str. 5: `3. Ljekarna BOBANOVIĆ VUJNOVIĆ – Ljekarna Pula Pula Monte Paradiso 5a`
+- Str. 5: `- Ljekarna Marčana Marčana Marčana 158 A`
+- Str. 5: `4. Ljekarne JOUKHADAR (10431 Sveta Nedelja, dr. F. Tuđmana 3)`
+- Str. 5: `-Podružnica Ljekarna Pula Pula Valturska 8`
+- Str. 5: `5. Ljekarne MIHOVILOVIĆ-MUŠKARDIN – Ljekarna Sveti Vid Rovinj Rovinj Istarska 43`
+- Str. 5: `- Ljekarna Bale Bale San Zuian 3`
+- Str. 5: `6. Ljekarne „VAŠE ZDRAVLJE“ (Zagreb, Utinjska 40)`
+- Str. 5: `- Ljekarna Umag Umag Jadranska 18`
+- Str. 5: `- Ljekarna Rovinjsko selo Rovinj Rovinjsko Selo, Sv. Antona 48`
+- Str. 5: `7. Ljekarna Škoko (Požega, Matije Gupca 21)`
+- Str. 5: `- Podružnica i Ljekarna Umag`
+- Str. 5: `- Podružnica i Ljekarna Poreč`
+- Str. 5: `8. Ljekarna „SALUS“ (Varaždin, Miroslava Krleže 48)`
+- Str. 5: `- Ljekarnička jedinica VI – Podružnica 4 Poreč Poreč Mate Vlašića 26/47`
+- Str. 5: `9. Ljekarne „VITA“ Poreč – Ljekarna Poreč Poreč Kandlerova 1`
+- Str. 5: `- Ljekarna Tar Tar-Vabriga Brajde 40`
+- Str. 5: `10. FARMACIA zdrav. ustanova za ljekarn.djel. (Zagreb, Miramarska 23)`
+- Str. 5: `- - Ljekarnička jedinica II Kanfanar Kanfanar Trg Marka Zelka 7`
+- Str. 5: `11. Ljekarne «HRVATIN - KAJFEŠ» - ljekarna Potpićan Kršan Potpićan, Istarska 2`
+- Str. 5: `- Ljekarna Raša Raša N. Tesle 10`
+- Str. 5: `- Ljekarna Rovinj Rovinj Carrera 22 a`
+- Str. 5: `- Ljekarna Valbruna Rovinj Tina Ujevića 18`
+- Str. 5: `12. Ljekarne "KAŠTEL FARM“ (Benkovac, Trg K.A.Stepinca 9)`
+- Str. 5: `- podružnica br. 6, Ljekarna Nedešćina Sv. Nedelja Štrmac 112`
+- Str. 5: `- podružnica br. 8, Ljekarna Rabac Labin Rabac, O M Tita 24`
+- Str. 5: `- podružnica br.7, Ljekarna Medulin Medulin Osipovica 1/E`
+- Str. 5: `- podružnica br.14, Ljekarna Fažana`
+- Str. 5: `- podružnica br.10, Ljekarna Pula`
+- Str. 5: `- podružnica br.15, Ljekarna Labinci Kaštelir-Labinci Labinci 107`
+- Str. 5: `- podružnica br.16, Ljekarna Tinjan Tinjan Tinjan 74 c`
+- Str. 5: `13. Ljekarne „PRIMA PHARME“ (Zagreb, Capraška 1)`
+- Str. 5: `14. Ljekarne DAMAŠKA - Ljekarna Pula Pula Lj. Posavskog 11`
+- Str. 6: `2. Ustanova za zdravstvenu njegu u kući Kature Labin Istarska 16`
+- Str. 8: `10. LABIN DENT D.O.O., opća dentalna medicina Labin Rudarska 8`
+## Godina: 2025 — `Prikaz_2025\2. Primarna zdravstvena zaštita.pdf`
+- Str. 3: `bolesti gornjeg respiratornog trakta iako se mogu pojaviti više puta godišnje, analizirane`
+- Str. 3: `NZZJZIŽ je prikupio godišnja izvješća o radu neugovornih timova ranije navedenih`
+- Str. 3: `bolesti i stanja evidentirati jednom godišnje. Podaci iz godišnjih izvješća za 2025. godinu su`
+- Str. 3: `Radi usporedbe s podacima o osobama u skrbi dobivenim iz godišnjih izvješća,`
+- Str. 3: `Labin 1.022 1.246 746 6.100 6.115 6.314 9.935 21.543`
+- Str. 28: `24,8% djece na Poreštini, 15,2% Buzeštini, 11,0% Labinštini, 7,4% Rovinjštini, 4,1%`
+- Str. 28: `Labinu, Pazinu, Puli, Rovinju, Umagu.)`
+- Str. 71: `Iako i lokalno stanovništvo koristi usluge neugovornih ordinacija, njih iz godišnjih`
+- Str. 71: `Prema dostavljenim godišnjim izvješćima o radu u djelatnosti za liječenje usta i zubi,`
+- Str. 71: `Labinština 4 8 8 - - 9 -`
+- Str. 71: `Labinština 3.255 39 194 2.443 579`
+- Str. 72: `prvostupnice sestrinstva: u Ispostavi Buzet 2, Pazin i Rovinj 4, Labin, Poreč i Umag po 5 te`
+- Str. 72: `babinjačama (7.409 ili 17,4%), novorođenčadi i dojenčadi (7.026 ili 16,5%).`
+- Str. 73: `Labin 5.067 80 579 29 407 74 3.146 752`
+- Str. 73: `novorođenčad`
+- Str. 77: `Labin 5 20 5 3 7 5 4`
+- Str. 78: `intervencija na 100 osiguranika), Labin (24,1),Umag (21,2) i Pazin (15,9). Ove ispostave`
+- Str. 78: `Najviše intervencija u kući po osiguraniku imale su ispostave Pula, Labin, Poreč,`
+- Str. 78: `Labin 21.543 5.183 24,1 1.368 6,4 807 3,7`
+- Str. 85: `Labin`
+- Str. 85: `* Broj stanovnika Procjena 31.12.2024. DZS (6.530 na Buzeštini, 20.749 na Labinštini, 17.174 na Pazinštini,`
+- Str. 85: `U promatranom desetogodišnjem razdoblju broj sanitetskih prijevoza je u porastu`
+- Str. 85: `Prema dostavljenim godišnjim izvješćima o radu u djelatnosti medicine rada, radilo je`
+- Str. 86: `Labin 1 - 1 - 1`
+- Str. 96: `Labin 64 90 107 113 114 117 6`
+- Str. 96: `U promatranom šestogodišnjem razdoblju (2020.-2025.) vidljiv je trend pada broja`
+- Str. 97: `Labin 33 4,7 - -`
+- Str. 99: `Labin 355 4,9 396 5,0 429 4,9 109 6,3 110 6,3 110 6,3`
+- Str. 102: `Labin 36 4,2 61 5,5 60 4,6 60 4,4 63 4,4`
+## Godina: 2025 — `Prikaz_2025\3. Specijalističko-konzilijarna zdravstvena zaštita.pdf`
+- Str. 3: `Nastavni zavod za javno zdravstvo Istarske županije prikuplja godišnja izvješća o`
+- Str. 3: `Podaci iz godišnjih izvješća SKZZ za 2025. godinu su analitički obrađeni i prikazani`
+- Str. 3: `U godišnjim izvješćima iz liječničkih ordinacija u SKZZ zabilježen je rad 72 (lani 75)`
+- Str. 3: `Labinština 1 2 2 (-) - 2`
+- Str. 3: `Labinština - 1 - (1) - (1) -`
+- Str. 3: `Labinština 1 3 2 (1) -(1) 2 (-)`
+- Str. 14: `nastala u perinatalnom`
+- Str. 14: `gornjega dišnog`
+- Str. 14: `1,9 Zloćudna novotvorina dojke C50 1,8 Dijabetes melitus E10-E14 2,5`
+- Str. 14: `gornjega dišnog sustava`
+- Str. 14: `Labinština 1 - 1 1`
+## Godina: 2025 — `Prikaz_2025\4. Bolnička zdravstvena zaštita.pdf`
+- Str. 3: `Nastavni zavod za javno zdravstvo Istarske županije prikuplja godišnja izvješća o`
+- Str. 3: `zbirno, godišnje izvješće koje prikazuje stanje na 31. prosinca tekuće godine`
+- Str. 3: `Podaci iz godišnjih izvješća o radu bolnica i individualnih prijava o liječenim`
+- Str. 3: `Od 2025. godine za izračun pokazatelja korištena su dva izvora podataka: Godišnje`
+- Str. 3: `Godišnja zauzetost kreveta bila je za OB Pula 235,0 dana po krevetu, a za Bolnicu`
+- Str. 3: `Rovinj 202,6 dana po krevetu. Godišnja zauzetost kreveta u stacionarima IDZ bila je 211,1`
+- Str. 3: `dana u Labinu, 220,7 dana u Pazinu i 214,6 dana u Umagu.`
+- Str. 3: `Najveća je ukupna godišnja iskorištenost OB Pula (64,4%), stacionara Pazin (60,5%),`
+- Str. 3: `stacionara Umag (58,8%), stacionara Labin (57,8%), a najmanja Bolnice Rovinj (55,5%).`
+- Str. 4: `umrlo 265 osoba: u stacionaru Pazin 109 (10,6%), Labin 94 (9,2%) i Umag 62 (6,1%).`
+- Str. 4: `Labin`
+- Str. 4: `Godišnja zauzetost kreveta*1 223,1 235,0 211,1 220,7 214,6 202,6`
+- Str. 4: `*1 Godišnja zauzetost = b.o. dani / broj kreveta`
+- Str. 4: `Izvor podataka: Godišnje izvješće o radu stacionarne zdravstvene ustanove (za posteljne kapacitete) i baza`
+- Str. 4: `Izvor podataka: Godišnje izvješće o radu stacionarne zdravstvene ustanove (za posteljne kapacitete) i baza`
+- Str. 5: `Godišnja`
+- Str. 5: `Izvor podataka: Godišnje izvješće o radu stacionarne zdravstvene ustanove (za posteljne kapacitete) i baza`
+- Str. 5: `dana). Najveća je ukupna godišnja iskorištenost u IŽ kod neurologije (379,3%), interne`
+- Str. 5: `Labin (41,2%) i ginekologije OB Pula (84,0%).`
+- Str. 5: `Odjel Broj kreveta Broj dana liječenja Broj dolazaka Iskorištenost % Zauzetost Prosječna dužina liječenja Dnevna Godišnja`
+- Str. 5: `- Labin 11 1.655 1.655 41,2 4,5 150,5 1,0`
+- Str. 5: `Izvor podataka: Godišnje izvješće o radu stacionarne zdravstvene ustanove (za posteljne kapacitete) i baza`
+- Str. 9: `stacionaru Labin 316 (31,0%), stacionaru Pazin 346 (34,0%) i stacionaru Umag 357 (35,0%).`
+- Str. 9: `(Labin, Pazin i Umag) u 2025. godini`
+- Str. 9: `X Bolesti dišnog sustava 28 2,7 18 10 416 14,9`
+- Str. 9: `X Bolesti dišnog sustava 2 0,1 1 1 42 21,0`
+## Godina: 2025 — `Prikaz_2025\5. Zarazne bolesti, cijepljenje, mikrobiološki i zdravstveno-ekološki pokazatelji, hrana i prehrana.pdf`
+- Str. 3: `Labinština (29,4/1.000), Bujština (23,6/1.000), Pazinština (23,5/1.000) i Poreština`
+- Str. 3: `BOLEST Ukupno Buzet Labin Pazin Poreč Pula Rovinj Umag`
+- Str. 3: `* Broj stanovnika Procjena 31.12.2024. DZS (6.530 na Buzeštini, 20.749 na Labinštini, 17.174 na Pazinštini,`
+- Str. 10: `Puljštine, 4 na području Rovinjštine te po 1 na području Labinštine, Pazinštine, Poreštine i`
+- Str. 10: `Godina Ukupno Buzet Labin Pazin Poreč Pula Rovinj Umag`
+- Str. 10: `* Broj stanovnika Procjena 31.12.2024. DZS (6.530 na Buzeštini, 20.749 na Labinštini , 17.174 na Pazinštini,`
+- Str. 11: `Ukupno Buzet Labin Pazin Poreč Pula Rovinj Umag`
+- Str. 13: `Labin Dom za starije osobe Svrab Sarcoptes Scabiei 10`
+- Str. 13: `novorođenčadi protiv tuberkuloze ( 95,6%). Kod ostalih primovakcinacija, cjepni obuhvat je`
+- Str. 13: `godišnjaka protiv tetanusa, pa tako u IŽ iznosi 6,2%.`
+- Str. 15: `Ukupno Buzet Labin Pazin Poreč Pula Rovinj Umag`
+- Str. 15: `3,1%). U padu su pretrage iz područja infekcija središnjeg živčanog sustava (za 57,9%),`
+- Str. 15: `respiratornih infekcija (za 40,5%), anaerobnih bakterija (za 15,5%) i dijagnostike sepse (za`
+- Str. 21: `Labina i Poreča. U ukupnom peludnom spektru prevladava pelud drveća (Poreč 94,5%, Labin`
+- Str. 21: `u Labinu (4,9%) i Poreču (2,1%). Najmanji je udio peludi korova u Puli (3,3%) i Pazinu`
+- Str. 21: `(4,6%), a trava u Labinu (2,9%) i Poreču (2,2%).`
+- Str. 21: `Pazinu, Labinu i Poreču u 2025. godini`
+- Str. 21: `Labin`
+- Str. 22: `Najviše koncentracije peludi u Labinu zabilježene su u travnju (12.975 pz/m3 od čega`
+- Str. 22: `Puli, Pazinu i Labinu u 2025. godini`
+- Str. 22: `Labin 525 9.315 11.274 12.975 5.193 1.976 424 460 222 37 1413 87`
+- Str. 23: `Najzastupljenija u Labinu bila je umjereno alergogena pelud čempresa s 49,1%`
+- Str. 24: `grada Labina tijekom 2025. godine`
+- Str. 24: `vodoopskrbnoj mreži u sva 3 vodoopskrbna sustava (Vodovod Pula, Vodovod Labin i Istarski`
+- Str. 24: `vodovod Buzet) u 9 zona opskrbe, prema Godišnjem planu državnog monitoringa vode`
+- Str. 25: `- ZO Fonte Gaja Kokoti Vodovod Labin 42 6 48 - -`
+- Str. 25: `- ZO Kožljak Vodovod Labin 24 3 27 - -`
+- Str. 25: `- ZO Plomin Vodovod Labin 8 2 10 - -`
+- Str. 25: `godišnje ocjene se ne uzimaju podaci iznenadnih onečišćenja (dok je na snazi zabrana`
+- Str. 26: `godišnjoj ocjeni`
+- Str. 26: `Godišnja ocjena plaža`
+- Str. 26: `Kršan 3 30 2 1 - -`
+- Str. 26: `Labin 9 90 9 - - -`
+- Str. 26: `Raša 8 82 7 1 - -`
+- Str. 26: `Tablica 2 - Standardi za godišnju i konačnu ocjenu kakvoće mora`
+- Str. 26: `Godišnja ocjena plaža (mjernih mjesta) u IŽ pokazuje da izvrsnu kakvoću mora ima`
+- Str. 26: `Tablica 3 - Struktura godišnjih ocjena kakvoća mora na plažama 2016. – 2025.g.`
+- Str. 28: `Mjerenjem je obuhvaćeno 6 gradova (Pula, Pazin, Rovinj, Poreč, Umag, Labin), u`
+- Str. 29: `mjestima u: ulica Istarska u Rovinju (za 10,0 dB(A)), ulica Zelenice - Centar u Labinu (za 9,8`
+- Str. 29: `za noćni period izmjerena su na mjernim mjestima u: ulica Zelenice - Centar u Labinu (za 8,3`
+## Godina: 2025 — `Prikaz_2025\6. Zdravstvena zaštita turista.pdf`
+- Str. 3: `Nastavni zavod za javno zdravstvo Istarske županije prikupio je godišnja izvješća o`
+- Str. 3: `Labinština dolasci 303.072 34.626 268.446`
+- Str. 3: `Prikupljena su godišnja izvješća za 2025. godinu od 17 timova turističkih ambulanti`
+- Str. 3: `Rovinjštini (2 u Rovinju), 2 na Bujštini (1 u Umagu i 1 u Brtonigli) i 2 na Labinštini (1 Labin,`
+- Str. 4: `Tablica 1 - Lokaliteti i broj timova turističkih ambulanti koje su dostavile godišnja`
+- Str. 4: `Labinština 2 2 -`
