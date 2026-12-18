@@ -1,0 +1,104 @@
+Return-Path: <>
+X-Original-To: dosje.koromacno@proton.me
+Delivered-To: dosje.koromacno@proton.me
+Received: from OSPPR02CU001.outbound.protection.outlook.com
+ (mail-norwayeastazhn15013061.outbound.protection.outlook.com [52.102.179.61]) (using
+ TLSv1.3 with cipher TLS_AES_256_GCM_SHA384 (256/256 bits)
+  key-exchange secp256r1 server-signature RSA-PSS (4096 bits) server-digest SHA512) (No
+ client certificate requested) by mailinosl110.protonmail.ch (Postfix) with ESMTPS id
+ 4jnkJ52Fl5z5c for <dosje.koromacno@proton.me>; Mon, 14 Dec 2026 02:13:57 +0000 (UTC)
+Received: from VI3PR09MB294200.eurprd09.prod.outlook.com (2603:10a6:800:384::20) by
+ MMZPR09MB440355.eurprd09.prod.outlook.com (2603:10a6:190:4a::12) with Microsoft SMTP
+ Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.21.709.15;
+ Mon, 14 Dec 2026 02:13:54 +0000
+Received: from VI3PR09MB294200.eurprd09.prod.outlook.com ([::1]) by
+ VI3PR09MB294200.eurprd09.prod.outlook.com ([fe80::2738:b35c:cf3f:7146%6]) with Microsoft
+ SMTP Server id 15.21.0688.013; Mon, 14 Dec 2026 02:13:54 +0000
+Authentication-Results: mail.protonmail.ch; dmarc=pass (p=none dis=none)
+ header.from=mzozt.hr
+Authentication-Results: mail.protonmail.ch; spf=pass
+ smtp.helo=OSPPR02CU001.outbound.protection.outlook.com
+Authentication-Results: mail.protonmail.ch; arc=pass smtp.remote-ip=52.102.179.61
+ arc.chain=:microsoft.com
+Authentication-Results: mail.protonmail.ch; dkim=pass (2048-bit key) header.d=mzozt.hr
+ header.i=@mzozt.hr header.b="TsPwaxzd"
+Authentication-Results: mx.microsoft.com 1; dkim=none (message not signed)
+ header.d=none;dmarc=none action=none header.from=mzozt.hr;
+Arc-Seal: i=1; a=rsa-sha256; s=arcselector10001; d=microsoft.com; cv=none;
+ b=GpgvhI7atvMDjqazeCSe8BtB49XorwHCDUtVywSnMbG8XW0B8CXVXOJXt43cS5PJ6KMlAlUnn+WXbrFRDIPkQ70UKcZTyJYdzRh9I81CfR8UaENjSYHNh8ylnGjfw3Ib9sUpVnFqPgj7EfO3LrKFTeEa1lTOxNtZBU/dpSXaBh9aesGMS0hH6rDz6RNw1bYDfVOvk7CaGvCjf3EsG8KcGuwIH4ZHSiTOjS7g8ShiqMBcgnGAqGOyuEsLye9JPUxmogxVqD65FQhtAMojy3tF6ZD8y0korC4tz+3cYJh6ojFFy8SBaazw5f2kb1yF7s+4YCWF7fp+Q4iibdGZD6ExTA==
+Arc-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=microsoft.com;
+ s=arcselector10001;
+ h=From:Date:Subject:Message-ID:Content-Type:MIME-Version:X-MS-Exchange-AntiSpam-MessageData-ChunkCount:X-MS-Exchange-AntiSpam-MessageData-0:X-MS-Exchange-AntiSpam-MessageData-1;
+ bh=o9wn/ZglV6UmBHXKYNB40Aq6zfqXahYhpbXgPBV8HkI=;
+ b=XbCrj07zAeG8csncP2MPSExtCeN2oxrSq7VotTBtFmWyA06Gc9H6wtJf0mItAvdm66xZGFSRePB6wx3+XywQSwdwgOYPrvlmoXQkHG1SUQXKpBtGb1JU60T9r9AsHo3Ob7xEaBgcOztSk/xGq1eDsvknIiJnBm6CCdeHsnSGRRD/D/n/JcfGDJz2x/DxaNwAvF660VxVNJkL5zSbWm34CFZYAzICD9S6Bvrbcyt8sZZSYKtD1/TLmrr58cXSeYVzLzIxiZFraJlhh7oYtZTD2TrdBXD2mVRGn5FQzOEkuRKZnIFkeaxOYRmvKls5vydTNGQ91LP2B6pV4PQc4UCQTw==
+Arc-Authentication-Results: i=1; mx.microsoft.com 1; spf=none; dmarc=pass action=none
+ header.from=mzozt.hr; dkim=pass header.d=mzozt.hr; arc=none
+Dkim-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=mzozt.hr; s=selector2;
+ h=From:Date:Subject:Message-ID:Content-Type:MIME-Version:X-MS-Exchange-SenderADCheck;
+ bh=o9wn/ZglV6UmBHXKYNB40Aq6zfqXahYhpbXgPBV8HkI=;
+ b=TsPwaxzdBqMStVUvkZMUWPVQBOGaU13CRfxCRLDijSknBu2yD58vXLjCbFGTMtDMvKfLJIiyPDaT36ix45vv4m60yN8rLT6t7iY6l2tr4lrY/KHfXX47R0LPJG0/wbqGc/IfN0Lm7+UPmXI4zpX7/hxGo0f0uR6zuAh3S3W7r5YrZ0MLbEGZeRX/4nPgIck98h7hvgVhRn1oziIBWPPxsLK66ZmPhkDpKt+RkGSo+7jeBJX3EhLqHF0CVq5R0FW/t8xTOuOymqC+s86AOr72xwHnhwHVxkiV8m1XTTUOj7b+mTWyYikpqUcuLag8DBWPfHS+yU+3BqunuNqxvVALpQ==
+From: Pisarnica MZOZT <pisarnica@mzozt.hr>
+To: "dosje.koromacno" <dosje.koromacno@proton.me>
+Subject: =?utf-8?Q?Automatic_reply:_Predmet:_Zahtjev_za_pristup_informacijama_=E2=80=93_dostava_nedostaju=C4=87ih_izvornih_dokumenata_(TOC_i_Hg,=EF=B8=8E_Holcim_Koroma=C4=8Dno)?=
+Thread-Topic: =?utf-8?Q?Predmet:_Zahtjev_za_pristup_informacijama_=E2=80=93_dostava_nedostaju=C4=87ih_izvornih_dokumenata_(TOC_i_Hg,=EF=B8=8E_Holcim_Koroma=C4=8Dno)?=
+Thread-Index: AQHdi3DEAAMYK+o4AUOwvJrgru9cvrdbyqha
+Date: Mon, 14 Dec 2026 02:13:54 +0000
+Message-Id: <99120e4d59c44be2bf9fec6adbca81ca@VI3PR09MB294200.eurprd09.prod.outlook.com>
+References: <VtvsbjgY2m1tDMzYbwpl-WK4WLqxfhdOsTbYqGH0XfC401NS4euBStA34xtBRYxgfmdQl2WbadBdlKaDjptELUsx_1lCVcfMqwqSqWF-VGc=@proton.me>
+In-Reply-To: <VtvsbjgY2m1tDMzYbwpl-WK4WLqxfhdOsTbYqGH0XfC401NS4euBStA34xtBRYxgfmdQl2WbadBdlKaDjptELUsx_1lCVcfMqwqSqWF-VGc=@proton.me>
+X-Auto-Response-Suppress: All
+X-Ms-Exchange-Inbox-Rules-Loop: pisarnica@mzozt.hr
+X-Ms-Exchange-Parent-Message-Id: <VtvsbjgY2m1tDMzYbwpl-WK4WLqxfhdOsTbYqGH0XfC401NS4euBStA34xtBRYxgfmdQl2WbadBdlKaDjptELUsx_1lCVcfMqwqSqWF-VGc=@proton.me>
+Auto-Submitted: auto-generated
+X-Ms-Exchange-Generated-Message-Source: Mailbox Rules Agent
+X-Ms-Publictraffictype: Email
+X-Ms-Traffictypediagnostic: VI3PR09MB294200:EE_|MMZPR09MB440355:EE_
+X-Ms-Office365-Filtering-Correlation-Id: e245f935-9391-4b33-69d6-08df5987e784
+X-Ms-Exchange-Senderadcheck: 1
+X-Ms-Exchange-Antispam-Relay: 0
+X-Microsoft-Antispam: BCL:0;ARA:13230040|50650200027|1800799024|10070799003|376014|366016|19092799006|18002099003|22082099003|10067099003|261021135927099003|261026140227099003|261022105027099003|261028144727099003|5133699003|56012099006|8096899003|12063799003|80100003;
+X-Microsoft-Antispam-Message-Info: ZkOVLCyYdNq/g3l8O+SiJ7ApYhuZ96x2691rkhRWi4ES5VJQ1gOyG/MvZGtNfHdxWdKzy0b9L+HH38KpNzYxKK8BBTIf4FMPjnSrYWtyg48e1VgHajjlTMi+QPFRRaQmldfaP+SaCrHI8p9TeyxhG6hrPtBpmzsE3XYiyztCt7OKKXFeBLY0/VKSAAkj0by3ZGq4MV9Iux54SP2L7i7riVq5jeM1IAaAOBnZHcQ6AiGOyXCp8GjI4YqrIkHpQ13WBse/kwsh+3+qImF84lb+aMfosuI6ww/au9Appo4Qsyd0hTKKHsJlBeaB1yHWeJ3uqGK1AHjMlcPlnabowSJfu9Frw+YP0+VtitI0VswDh6Cu38LtmIWBQMRp/NBOZQ3jeKKQ0lkfEz/mMrHg/9b1cvWze+uiA3/S7nD3fxXmyxQjQW6w8DTprpA7Bg+ShD5qB8PAyDwGdjF8XIZmB26Na+HLCjI+oi8c8JP48ecS7XrBq0XrvyYoC+Vdkyi3zPCUfosdbld10nwNdhWO5VfxqtAsP/lqhcntWC565S0Py1r9i0KhPqPyU/U3a3KY3QBtEtdgvpPm6IDKMgjh+KXwnUL7Pm5mBoDEYxteU3fSIas=
+X-Forefront-Antispam-Report: CIP:255.255.255.255;CTRY:;LANG:hr;SCL:1;SRV:;IPV:NLI;SFV:NSPM;H:VI3PR09MB294200.eurprd09.prod.outlook.com;PTR:;CAT:NONE;SFS:(13230040)(50650200027)(1800799024)(10070799003)(376014)(366016)(19092799006)(18002099003)(22082099003)(10067099003)(261021135927099003)(261026140227099003)(261022105027099003)(261028144727099003)(5133699003)(56012099006)(8096899003)(12063799003)(80100003);DIR:OUT;SFP:1501;
+X-Ms-Exchange-Antispam-Messagedata-Chunkcount: 1
+X-Ms-Exchange-Antispam-Messagedata-0: oBH3SLD8dJpCR6F1+A6c5EWwZEGJdysv3MlhfRlzQpvYQ258LWGBizCY3Yd3LzfkXO/Q1M2Em/geBxXnnAKCRI9LYiaHA5bXeohzFttCXL5kbpmJClyhnTvWlCgOAxveXezqN5EpK41JWYtV75NK4UqmO6/lTmsKS/BdqzfEY3FnIVfimBF52VmqEh37X3XarbC7JUL+RianDx8aHpK/Dz+NycSpSpJPOzQ7Ir+FNKLPf2FCWHs32iZMFzN9ZQVUcGQKuAKDzKjMt5UzXZcHMg5RmAZhO5hfFH5WCxaSAnVJjYHbOXxGZ4A/ffMgqVjbKPCzsOshupZU4RxH1uGE5a70EzX0e68neDGr3hRk81WA+QGdC9yqNhFNz8vlswqghrp38nNpAQDI1cpfqdVVrnbEWcx4QjKkKkF/Up9UhNyknulp3iI6s7LhsdvRmrsp
+Content-Type: multipart/mixed;boundary=---------------------c97797d912fa009424cd83e3fee982c6
+Mime-Version: 1.0
+X-Originatororg: mzozt.hr
+X-Ms-Exchange-Crosstenant-Authas: Internal
+X-Ms-Exchange-Crosstenant-Authsource: VI3PR09MB294200.eurprd09.prod.outlook.com
+X-Ms-Exchange-Crosstenant-Network-Message-Id: e245f935-9391-4b33-69d6-08df5987e784
+X-Ms-Exchange-Crosstenant-Originalarrivaltime: 14 Dec 2026 02:13:54.9269 (UTC)
+X-Ms-Exchange-Crosstenant-Fromentityheader: Hosted
+X-Ms-Exchange-Crosstenant-Id: 7e7a798d-4af1-443f-8154-307a50f800ca
+X-Ms-Exchange-Transport-Crosstenantheadersstamped: MMZPR09MB440355
+X-Pm-Spam: 0yezJI6cihyJeYR3pi42biOpJJvbmsCIeI1msjN3X3blJp7IjSlBITQ0iz0iOCNiwJPU
+ FQF9RUVkEUNUSUSO9owIjSCJLUIy6uETLSOiwRlX2nnVYXl2ui8mZnOisJPUF6CIReJypnFWbVZu91
+ lYWijoIaNH0rNWY2XpZVfbmuHVdZRWffVHcjMyAEwNjijgMLJCtslWYzXwN9tcll2RbbIC6h1mIWaz
+ wItcHwTILMYjwxETNnL0BwiIipWFbb8FzfJHcHcvJI6YiiCwMbFWplRHbHefR1iZWkWRZa5Wnv12XG
+ ZsVoiIj0W5aZxmvvQXYXbsVlsdGnW5adFWs1UWLXLtNxsYWiiwIc9FztFGcjIwoAwLjzTINNQj20cD
+ OzMzUg5MjiiwNc9FztFGc2XhJUic2ujAOMAD12MjMDN4YQzNzyTMNOkD2wJCL3X3NRjaX0F9ab91wz
+ lGaGaulI6ZywC4MMYD34AzNzMwEcxNjwTUMNgj0yJCLWdf5Ftbm6SIZIFmsm1CbWZ0FJldXwy1cd9V
+ z0l2d2Yig19fXzCJLclmkiojImNxIUwZjkTZZMBzj3ETMDNwMYxMj5zcNI1n9
+X-Pm-Origin: external
+X-Pm-Transfer-Encryption: TLSv1.3 with cipher TLS_AES_256_GCM_SHA384 (256/256 bits)
+X-Pm-Content-Encryption: on-delivery
+X-Pm-Spamscore: 0
+X-Pm-Spam-Action: inbox
+
+-----------------------c97797d912fa009424cd83e3fee982c6
+Content-Type: multipart/related;boundary=---------------------95f9a3a79dcfcdf89a3677a9f12f1e51
+
+-----------------------95f9a3a79dcfcdf89a3677a9f12f1e51
+Content-Type: text/html;charset=utf-8
+Content-Transfer-Encoding: base64
+
+PGh0bWw+CjxoZWFkPgo8bWV0YSBodHRwLWVxdWl2PSJDb250ZW50LVR5cGUiIGNvbnRlbnQ9InRl
+eHQvaHRtbDsgY2hhcnNldD11dGYtOCI+CjwvaGVhZD4KPGJvZHk+ClBvxaF0b3ZhbmksPGJyPgpw
+b3R2csSRdWplbW8gcHJpbWl0YWsgVmHFoWUgZWxla3Ryb25pxI1rZSBwb8WhdGUuPGJyPgo8YnI+
+ClMgcG/FoXRvdmFuamVtLDxicj4KPGJyPgpSRVBVQkxJS0EgSFJWQVRTS0E8YnI+Ck1pbmlzdGFy
+c3R2byB6YcWhdGl0ZSBva29sacWhYSBpIHplbGVuZSB0cmFuemljaWplPGJyPgpQaXNhcm5pY2E8
+YnI+ClJhZG5pxI1rYSBjZXN0YSA4MDxicj4KMTAgMDAwIFphZ3JlYjxicj4KZS1tYWlsOiBwaXNh
+cm5pY2FAbXpvenQuaHIgPGJyPgpodHRwczovL216b3p0Lmdvdi5oci8KPC9ib2R5Pgo8L2h0bWw+
+Cg==
+-----------------------95f9a3a79dcfcdf89a3677a9f12f1e51--
+-----------------------c97797d912fa009424cd83e3fee982c6--
