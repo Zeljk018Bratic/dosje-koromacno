@@ -1,4 +1,42 @@
 {
-  "izvor": "ISZZ id=40 (E-215) — Koromačno",
-  "status": "nema_podataka"
+  "izvor_datoteka": "dosje-koromacno\\Mobilna\\iszz_out\\all_hourly.csv",
+  "postaja": "Koromačno (ISZZ id=40 · E-215)",
+  "razdoblje_od": "2026-09-13 00:00:00",
+  "razdoblje_do": "2026-10-29 00:00:00",
+  "ukupno_satnih_mjerenja": 1071,
+  "negativne_vrijednosti": 0,
+  "prosjek_mg_m3": 0.1515,
+  "medijan_mg_m3": 0.156,
+  "p95_mg_m3": 0.198,
+  "p99_mg_m3": 0.217,
+  "max_satni_mg_m3": 0.257,
+  "max_8h_klizni_mg_m3": 0.2161,
+  "prekoracenja_8h_gv_10mg": 0,
+  "top_5_satnih_vrhova": [
+    {
+      "Datum": "2026-10-05",
+      "Vrijednost": 0.257,
+      "rolling_8h": 0.203375
+    },
+    {
+      "Datum": "2026-09-24",
+      "Vrijednost": 0.246,
+      "rolling_8h": 0.21112499999999998
+    },
+    {
+      "Datum": "2026-09-24",
+      "Vrijednost": 0.245,
+      "rolling_8h": 0.216125
+    },
+    {
+      "Datum": "2026-09-24",
+      "Vrijednost": 0.245,
+      "rolling_8h": 0.20950000000000002
+    },
+    {
+      "Datum": "2026-09-24",
+      "Vrijednost": 0.24,
+      "rolling_8h": 0.207125
+    }
+  ]
 }
