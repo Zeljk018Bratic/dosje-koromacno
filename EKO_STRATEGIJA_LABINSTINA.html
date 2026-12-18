@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EKO-PRAVNI STRATEŠKI DOSJE | @BajteBrothers</title>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --container-bg: #1e1e1e;
+            --text-primary: #e0e0e0;
+            --text-secondary: #b0b0b0;
+            --accent-blue: #4da6ff;
+            --accent-orange: #ff9933;
+            --accent-red: #ff4444;
+            --border-color: #333333;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: var(--container-bg);
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.6);
+            border: 1px solid var(--border-color);
+        }
+
+        header {
+            text-align: center;
+            border-bottom: 2px solid var(--accent-blue);
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            color: var(--accent-blue);
+            font-size: 2.2em;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .subtitle {
+            color: var(--text-secondary);
+            font-size: 1.1em;
+            font-weight: 300;
+        }
+
+        .author {
+            color: var(--accent-orange);
+            font-weight: bold;
+            margin-top: 10px;
+            font-size: 0.9em;
+            letter-spacing: 2px;
+        }
+
+        .disclaimer {
+            background-color: rgba(255, 68, 68, 0.1);
+            border-left: 4px solid var(--accent-red);
+            padding: 20px;
+            margin: 30px 0;
+            border-radius: 4px;
+        }
+
+        .disclaimer h3 {
+            color: var(--accent-red);
+            margin-top: 0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        h2 {
+            color: var(--accent-orange);
+            border-left: 4px solid var(--accent-orange);
+            padding-left: 15px;
+            margin-top: 40px;
+            font-size: 1.5em;
+        }
+
+        h3 {
+            color: var(--text-primary);
+            font-size: 1.2em;
+            margin-top: 25px;
+        }
+
+        p {
+            margin-bottom: 15px;
+            color: var(--text-secondary);
+        }
+
+        ul {
+            color: var(--text-secondary);
+            margin-bottom: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        strong {
+            color: var(--text-primary);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+            background-color: #252525;
+            border-radius: 6px;
+            overflow: hidden;
+        }
+
+        th, td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        th {
+            background-color: #2a2a2a;
+            color: var(--accent-blue);
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.9em;
+        }
+
+        tr:hover {
+            background-color: #2f2f2f;
+        }
+
+        .flowchart {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin: 30px 0;
+        }
+
+        .flow-step {
+            background-color: #252525;
+            border: 1px solid var(--accent-blue);
+            border-radius: 6px;
+            padding: 20px;
+            flex: 1;
+            min-width: 180px;
+            text-align: center;
+            position: relative;
+            transition: transform 0.2s;
+        }
+
+        .flow-step:hover {
+            transform: translateY(-3px);
+            background-color: #2a2a2a;
+        }
+
+        .flow-step h4 {
+            color: var(--accent-blue);
+            margin-top: 0;
+            margin-bottom: 10px;
+        }
+
+        .flow-step::after {
+            content: '→';
+            position: absolute;
+            right: -15px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--accent-orange);
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .flow-step:last-child::after {
+            content: '';
+        }
+
+        .warning-box {
+            background-color: rgba(255, 153, 51, 0.1);
+            border: 1px solid var(--accent-orange);
+            padding: 20px;
+            border-radius: 6px;
+            margin: 20px 0;
+        }
+
+        .warning-box strong {
+            color: var(--accent-orange);
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border-color);
+            color: #666;
+            font-size: 0.85em;
+        }
+
+        /* Print Styles */
+        @media print {
+            body { background-color: white; color: black; }
+            .container { box-shadow: none; border: none; max-width: 100%; padding: 0; }
+            h1, h2, h3, th { color: black !important; }
+            .disclaimer { border: 1px solid black; background-color: #f9f9f9; color: black; }
+            .flow-step { border: 1px solid black; break-inside: avoid; }
+            .flow-step::after { content: '→'; color: black; }
+        }
+
+        /* Mobile Responsiveness */
+        @media (max-width: 768px) {
+            .container { padding: 20px; }
+            h1 { font-size: 1.6em; }
+            .flowchart { flex-direction: column; }
+            .flow-step::after {
+                content: '↓';
+                right: 50%;
+                top: 100%;
+                transform: translateX(50%);
+                margin-top: 5px;
+            }
+            table { display: block; overflow-x: auto; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>EKO-PRAVNI STRATEŠKI DOSJE</h1>
+        <div class="subtitle">EKO-POLITIČKA ANALIZA I STRATEGIJA ZAŠTITE LABINŠTINE</div>
+        <div class="subtitle">Slučaj "KOdeCO Net Zero": proceduralna raščlamba i pravni mehanizmi obustave industrijskog pritiska</div>
+        <div class="author">Made & created by @BajteBrothers</div>
+    </header>
+
+    <div class="disclaimer">
+        <h3>⚠ PRAVNA NAPOMENA (DISCLAIMER) — AUTORSKI RAD</h3>
+        <p>Ovaj dokument i svi njegovi dijelovi predstavljaju autorski rad namijenjen isključivo u svrhu informiranja i zaštite javnog interesa. Svi javno dostupni podaci, uključujući one s repozitorija na GitHubu (dosje-koromacno), mogu se koristiti isključivo uz obavezno i jasno navođenje izvora. Svako neovlašteno presretanje, zloupotreba, preoblikovanje ili komercijalna distribucija bez privole podliježe pravnoj odgovornosti. Sve strane pozivaju se na odgovorno postupanje, s obzirom na to da digitalni tragovi i zapisi ostaju trajno zabilježeni na poslužiteljima. Radimo transparentno, s potpunim respektom prema zakonitosti i javnom zdravlju.</p>
+    </div>
+
+    <h2>1. KRONOLOGIJA I PROCEDURALNI PROMAŠAJI AKTIVISTA U PAZINU</h2>
+    <p>Pravna i administrativna logika Županijske skupštine u Pazinu u potpunosti je nadvladala ulični aktivizam uslijed zanemarivanja rigidnih birokratskih procedura i formalnih procesnih okvira:</p>
+    
+    <h3>Poslovnička i Zakonska Ograničenja</h3>
+    <p>Fizička prisutnost građana u sabornici ne daje automatsko pravo glasa niti predlaganja akata. Sukladno Zakonu o lokalnoj i područnoj samoupravi i Poslovniku Skupštine, pravo predlaganja dopuna dnevnog reda imaju samo župan, vijećnici i skupštinski odbori unutar propisanih rokova.</p>
+    
+    <h3>Propušteni Institucionalni Koraci</h3>
+    <p>Propušten je zakonski rok za službeno uvrštavanje točke prije sjednice. Također, zaobiđen je Upravni odjel za održivi razvoj i mehanizmi Zakona o pravu na pristup informacijama, koji čine nužan pravni preduvjet prije radikalizacije na terenu.</p>
+    
+    <p><strong>Uzroci proceduralnog izostanka:</strong> S jedne strane radi se o upravno-pravnom nesnalaženju građanskih inicijativa bez stručne pravne podrške. S druge strane, prebacivanje težišta na ulični i digitalni aktivizam omogućilo je širi medijski odjek i mobilizaciju na emotivnom naboju, što bi u suhoparnoj skupštinskoj raspravi izgubilo na dinamici.</p>
+
+    <h2>2. PROMAŠENI FOKUS PRITISKA (PROSVJED U LABINU)</h2>
+    <p>Prebacivanje pritiska na zgradu Grada Labina i zahtjevi za "smjenom" labinskog gradonačelnika predstavljaju pravno-administrativni apsurd i promašenu teritorijalnu geografiju:</p>
+    
+    <h3>Teritorijalna Nenadležnost Grada Labina</h3>
+    <p>Tvornica Holcim nalazi se na području Općine Raša (Koromačno). Grad Labin nema nikakvu izvršnu ni prostorno-plansku nadležnost nad teretom, dozvolama ili prostornim planovima susjedne općine. Targetiranje Labina provedeno je isključivo jer je on ekonomsko i medijsko središte Labinštine sa znatno većom vidljivošću.</p>
+
+    <h2>3. STRATEŠKA TEŽINA PROJEKTA "KOdeCO NET ZERO"</h2>
+    <p>Dok lokalne inicijative fokus stavljaju na prosvjede protiv oporabe otpada, projekt s druge strane uživa najviši institucionalni i financijski legitimitet na državnoj i europskoj razini:</p>
+    <ul>
+        <li><strong>Nacionalni i EU Status:</strong> Projekt nosi status Strateškog investicijskog projekta RH te mu je odobreno sufinanciranje od 116,9 milijuna eura iz EU Inovacijskog fonda.</li>
+        <li><strong>Tehnološki Opseg:</strong> Prvi sustav za hvatanje i skladištenje ugljika (CCS) u Hrvatskoj s ciljem potpune dekarbonizacije tvornice do 2030. godine kroz ukapljivanje CO₂ i pomorski transport do podzemnih skladišta.</li>
+    </ul>
+
+    <h2>4. RAŠČLAMBA NADLEŽNOSTI PO RAZINAMA VLASTI</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Razina Vlasti / Tijelo</th>
+                <th>Stvarna Pravna Nadležnost</th>
+                <th>Uloga u Slučaju Holcim / KOdeCO</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>Ministarstvo zaštite okoliša</strong></td>
+                <td>Izdavanje okolišnih dozvola, procjena utjecaja na okoliš (PUO) i inspekcijski nadzor.</td>
+                <td>Odobrava ključne studije okoliša i obavlja nadzor nad graničnim vrijednostima emisija (GVE).</td>
+            </tr>
+            <tr>
+                <td><strong>Istarska Županija (Pazin)</strong></td>
+                <td>Upravljanje pomorskim dobrom, županijski prostorni plan i koncesije.</td>
+                <td>Daje koncesije na pomorskom dobru od županijskog značaja i usklađuje prostorne planove.</td>
+            </tr>
+            <tr>
+                <td><strong>Općina Raša</strong></td>
+                <td>Prostorni plan uređenja općine (PPUO) i lokalne komunalne dozvole.</td>
+                <td><strong>Ključna karika:</strong> Geografska lokacija tvornice. Određuje namjenu zemljišta i širenje luka.</td>
+            </tr>
+            <tr>
+                <td><strong>Grad Labin</strong></td>
+                <td>Nadležnost isključivo unutar vlastitih administrativnih granica.</td>
+                <td><strong>NEMA NADLEŽNOST</strong> nad Koromačnom, Holcimom niti dozvolama u Općini Raša.</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>5. PRAVNA IZVEDIVOST ZAHTJEVA ZA UKIDANJE KONCESIJA I DOZVOLA</h2>
+    <p>Zahtjevi za hitnim ukinućem ekoloških dozvola i koncesija na pomorskom dobru jednostranim političkim dekretom pravno su neizvedivi bez prethodno dokazanih zakonskih preduvjeta:</p>
+    
+    <h3>Jednostrani Raskid pod Pritiskom</h3>
+    <p>Ukidanje dozvola bez pravomoćnog nalaza inspekcije predstavlja kršenje Zakona o općem upravnom postupku. Izazvalo bi odštetne zahtjeve mjerljive u stotinama milijuna eura te penale i obvezu povrata EU grantova.</p>
+    
+    <h3>Zakoniti Postupak na Temelju Inspekcije</h3>
+    <p>Zahtijeva egzaktne nalaze Državnog inspektorata o kontinuiranom prekoračenju emisija. Ako operater ne otkloni nepravilnosti u zadanom roku, stvara se čist pravni temelj za oduzimanje koncesije bez naknade štete.</p>
+
+    <h2>6. STRATEGIJA I PLAN DJELOVANJA ZA OBUSTAVU IZGRADNJE LUKE</h2>
+    <p>Projekt KOdeCO neraskidivo je vezan uz logistički lanac: ukapljeni CO₂ mora se brodovima transportirati do podzemnih skladišta. Bez nove ili proširene luke, projekt tehnički ne može funkcionirati. Onemogućavanje zahvata zahtijeva tri usklađena pravca:</p>
+    <ul>
+        <li><strong>Pravac A: Prostorno Planiranje (Lokalna razina - Općina Raša):</strong> Vijećnici moraju odbiti izglasavanje izmjena PPUO-a koje prenamjenjuju obalu u industrijsku luku. Bez prostornog plana nema lokacijske dozvole.</li>
+        <li><strong>Pravac B: Rušenje SUO-a (Državna razina - Ministarstvo):</strong> Mobilizacija stručne javnosti radi dokazivanja štete na morski ekosustav (Posidonia) i ishodovanja negativnog rješenja prihvatljivosti.</li>
+        <li><strong>Pravac C: Spor oko Koncesije (Upravni Sud RH):</strong> Pokretanje upravnih sporova protiv odluke Vlade RH ili Županije o dodjeli koncesije pozivajući se na povredu javnog interesa.</li>
+    </ul>
+
+    <h2>7. PROTOKOL JEDNOSTRANOG RASKIDA KONCESIJE NA POMORSKOM DOBRU</h2>
+    <p>Raskid koncesije zbog ekološke ugroze ne može se donijeti arbitratno, već isključivo kroz zakonski definirane protokolarne korake:</p>
+    
+    <div class="flowchart">
+        <div class="flow-step">
+            <h4>1. Inspekcijski Nalaz</h4>
+            <p>Utvrđivanje teške povrede i izdavanje rješenja</p>
+        </div>
+        <div class="flow-step">
+            <h4>2. Službena Opomena</h4>
+            <p>Ostavljanje zakonskog roka za otklanjanje</p>
+        </div>
+        <div class="flow-step">
+            <h4>3. Rješenje o Oduzimanju</h4>
+            <p>Odluka davatelja koncesije sukladno ZPDML-u</p>
+        </div>
+        <div class="flow-step">
+            <h4>4. Upravni Spor</h4>
+            <p>Sudska provjera zakonitosti odluke</p>
+        </div>
+    </div>
+
+    <h2>8. KUMULATIVNI PREDUVJETI ZA ZAUSTAVLJANJE ZAHVATA</h2>
+    <ul>
+        <li><strong>Političko jedinstvo Općine Raša:</strong> Službena odluka vijeća o odbijanju širenja industrijske zone na novu obalu zaljeva.</li>
+        <li><strong>Neovisna ekološka ekspertiza:</strong> Znanstveni dokazi da gradnja luke uzrokuje trajnu degradaciju morskog dna.</li>
+        <li><strong>Registracija zainteresirane javnosti:</strong> Pravovremeno sudjelovanje građana u javnim raspravama radi ostvarivanja procesne legitimacije pred Upravnim sudom.</li>
+    </ul>
+
+    <h2>9. HODOGRAM POSTUPKA PUO I ROKOVI ZA REAKCIJU JAVNOSTI</h2>
+    <p>Postupak Procjene utjecaja na okoliš (PUO) iznimno je formaliziran. Propuštanje zakonskog roka za samo jedan dan trajno ukida mogućnost sudske zaštite.</p>
+    <table>
+        <thead>
+            <tr>
+                <th>Faza Postupka</th>
+                <th>Tko Vodi / Što se događa</th>
+                <th>Zakonski Rok i Akcija Javnosti</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>Faza 1: Pokretanje</strong></td>
+                <td>Holcim predaje Studiju Ministarstvu; osniva se stručno povjerenstvo.</td>
+                <td>Praćenje oglasnih ploča i web stranica Ministarstva/Općine.</td>
+            </tr>
+            <tr>
+                <td><strong>Faza 2: Javni Uvid<br><span style="color:var(--accent-orange)">(KLJUČNI KORAK)</span></strong></td>
+                <td>Studija se izlaže u Općini Raša i na webu. Građani uvidom analiziraju dokument.</td>
+                <td><strong>ROK:</strong> Najmanje 30 dana sukladno čl. 98. Zakona o zaštiti okoliša. Podnošenje pisanih, stručno utemeljenih prigovora.</td>
+            </tr>
+            <tr>
+                <td><strong>Faza 3: Javno Izlaganje</strong></td>
+                <td>Usmena rasprava i prezentacija investitora.</td>
+                <td>Glasno iznošenje argumenata i inzistiranje na unošenju izjava u zapisnik.</td>
+            </tr>
+            <tr>
+                <td><strong>Faza 4: Evaluacija</strong></td>
+                <td>Investitor piše odgovore na primjedbe i izrađuje se konačno Izvješće.</td>
+                <td>Provjera je li investitor adekvatno odgovorio na ekološke prigovore.</td>
+            </tr>
+            <tr>
+                <td><strong>Faza 5: Rješenje & Sud<br><span style="color:var(--accent-red)">(SUDSKA BITKA)</span></strong></td>
+                <td>Ministarstvo izdaje Rješenje o prihvatljivosti zahvata.</td>
+                <td><strong>ROK:</strong> 30 DANA OD OBJAVE. Podnošenje tužbe Upravnom sudu u Rijeci.</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>10. PROCESNA DOKTRINA "ZAINTERESIRANE JAVNOSTI"</h2>
+    <p>Da bi građanin ili udruga imali pravo podnijeti tužbu Upravnom sudu u Fazi 5, moraju imati dokazan pravni interes. Sukladno Aarhuskoj konvenciji i Zakonu o zaštiti okoliša, status ostvaruju samo oni koji su pismeno sudjelovali u Fazi 2 (Javni uvid).</p>
+    
+    <div class="warning-box">
+        <strong>⚠ UPOZORENJE O ELIMINACIJSKOM UVJETU:</strong><br>
+        Ako građanin ne preda pisani prigovor unutar zadanih 30 dana javnog uvida, Upravni sud će u Fazi 5 automatski odbaciti njegovu tužbu kao nedopuštenu, neovisno o težini ekoloških argumenata.
+    </div>
+
+    <h2>11. ZAKLJUČNO STAJALIŠTE I REZIME</h2>
+    <p>Zaštita vode, zemlje i zraka Labinštine zahtijeva hitnu transformaciju uličnog aktivizma u visokostručnu pravno-institucionalnu bitku. Pritisak se mora fokusirati na tijela koja drže stvarne poluge odlučivanja — <strong>Općinsko vijeće Raše, Ministarstvo i Upravni sud</strong> — kroz precizno korištenje alata prostornog planiranja i postupka PUO.</p>
+
+    <footer>
+        <p>KOdeCO Net Zero • Pravno-Analitički Dosje<br>
+        Made & created by @BajteBrothers<br>
+        <em>"Kvaliteta nije čin, to je navika."</em></p>
+    </footer>
+</div>
+
+</body>
+</html>

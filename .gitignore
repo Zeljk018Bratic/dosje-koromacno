@@ -37,3 +37,7 @@ docs/IOZS/*.py
 docs/lucija_nastavi.md
 docs/zppi_fzoeu/
 gradani-odlucuju.html
+_private/
+docs/lucija_nastavi.md
+docs/evidence/Potvrda o zaprimanju_*.eml
+data/mohorovic_iozs_series.json
