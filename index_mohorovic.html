@@ -222,6 +222,7 @@ footer.page-footer a{color:var(--accent);text-decoration:none}
   <a href="#novinski-clanak">Glas Istre 2013.</a>
   <a href="#uzorkovanje">Uzorkovanje</a>
   <a href="#kodeco">KOdeCO</a>
+  <a href="#qaqc-koromacno-e215">QA/QC Zrak</a>
   <a href="#izvori">Izvori</a>
 </nav>
 
@@ -887,6 +888,20 @@ footer.page-footer a{color:var(--accent);text-decoration:none}
     <p class="lead" style="margin-top:1rem">To zatvara status „ČEKA ZPPI“ za mikroregionalnu usporedbu i potvrđuje ono na što je prim. dr. sc. Lucijan Mohorović upozoravao (2008./2013.): nema Agencije za zdrav okoliš IŽ ni sustavne usporedbe industrijski opterećene Labinštine s ostatkom županije.</p>
     <p style="font-size:.85rem;color:var(--muted)">Izvor: ZPPI odgovor NZZJZIŽ, 17. 12. 2026. · Ksenija Jurić, dipl. iur. · Izvadak: <a href="https://github.com/Zeljk018Bratic/dosje-koromacno/blob/main/docs/IOZS/NZZJZIZ_LABINSTINA_1999_2025.md" target="_blank" rel="noopener" style="color:var(--accent)">NZZJZIZ_LABINSTINA_1999_2025.md</a> · <a href="https://github.com/Zeljk018Bratic/dosje-koromacno/blob/main/docs/IOZS/NZZJZIZ_TABLICE_LABIN.csv" target="_blank" rel="noopener" style="color:var(--accent)">NZZJZIZ_TABLICE_LABIN.csv</a></p>
   </div>
+<!-- QA/QC ANALIZA KVALITETE ZRAKA KOROMAČNO (E-215 + Mobilna) -->
+<div class="card" id="qaqc-koromacno-e215" style="margin-top: 1.5rem; border-left: 4px solid #f59e0b;">
+  <p><span class="evidence-level evl-dok">Razina 1 · Dokumentirano (E-215 · ISZZ id=40 + Mobilna)</span></p>
+  <h3>Forenzička QA/QC provjera mjerenja zraka u Koromačnu (13. 09. – 29. 10. 2026.)</h3>
+  <p>Analiza 1.071–1.078 sirovih satnih zapisa fiksne postaje ISZZ (<code>id=40</code>) i usporednih mjerenja mobilne postaje pokazuje da u promatranom jesenskom razdoblju <strong>nema zakonskih prekoračenja</strong> graničnih vrijednosti, ali otkriva tri tehničke nepravilnosti u radu sustava:</p>
+  <ul>
+    <li><strong>46 negativnih satnih očitanja za NO₂ (do −0,552 µg/m³):</strong> Isključivo na kanalu dušikova dioksida bilježe se fizički nemoguće negativne koncentracije u noćnim i ranim jutarnjim satima (02:00–06:00), što upućuje na pomak nulte točke (<em>zero-drift</em>) senzora.</li>
+    <li><strong>Značajno odstupanje NO₂ između fiksne i mobilne postaje:</strong> Mobilna postaja u rujnu bilježi <strong>5,83 µg/m³</strong> naspram <strong>1,89 µg/m³</strong> na ISZZ-u (+208%), a u listopadu <strong>5,31 µg/m³</strong> naspram <strong>2,19 µg/m³</strong> (+142%). Kod SO₂ rezultati su usklađeni (4,86 vs. 6,28 µg/m³ u rujnu; 4,79 vs. 5,76 µg/m³ u listopadu).</li>
+    <li><strong>Sinkronizirani prekid rada svih 6 kanala postaje:</strong> Dana <strong>24. 10. 2026.</strong> svih šest mjernih kanala (CO, NO₂, O₃, PM₁₀, PM₂.₅, SO₂) istodobno je izvan pogona <strong>17 sati</strong> (dostupno samo 7 sati), uz manje sinkronizirane prekide 21. 10. (3–4 h) i 29. 10. (4–5 h).</li>
+  </ul>
+  <p style="font-size: 0.8rem; opacity: 0.85; margin-top: 0.5rem;">
+    Izvori: <a href="data/CO_KOROMACNO_E215_ANALIZA.json">CO_KOROMACNO_E215_ANALIZA.json</a> · <a href="data/ISZZ_KOROMACNO_SVI_POLUTANTI_QAQC.json">ISZZ_KOROMACNO_SVI_POLUTANTI_QAQC.json</a> · <code>Mobilna/iszz_vs_mobile_FINAL.csv</code>
+  </p>
+</div>
 </section>
 
 <section id="dokazni-okvir">
@@ -1283,5 +1298,6 @@ document.querySelectorAll('.biblio-filter button').forEach(btn=>{
 </script>
 </body>
 </html>
+
 
 
