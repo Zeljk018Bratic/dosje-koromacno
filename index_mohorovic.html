@@ -167,7 +167,23 @@ footer.page-footer a{color:var(--accent);text-decoration:none}
   .biblio-table th,.biblio-table td{padding:.4rem .5rem}
 }
 </style>
+
+<style>
+  #zdravstvena-slika-2025-gradjani a,
+  #nzzjziz-serija-1999-2025 a,
+  #qaqc-koromacno-e215 a,
+  #zppi-nzzjziz-2026 a {
+    color: #7dd3fc !important;
+    text-decoration: underline;
+    font-weight: 500;
+  }
+  #zdravstvena-slika-2025-gradjani a:hover,
+  #nzzjziz-serija-1999-2025 a:hover {
+    color: #bae6fd !important;
+  }
+</style>
 </head>
+
 <body>
 
 <header class="hero">
@@ -1298,7 +1314,7 @@ document.querySelectorAll('.biblio-filter button').forEach(btn=>{
     data: {
       labels: godina,
       datasets: [
-        { label: 'Stacionar Labin – ispisani', data: ispisani, borderColor: '#38bdf8', backgroundColor: 'rgba(56,189,248,0.15)', tension: 0.2, spanGaps: true },
+        { label: 'Stacionar Labin – ispisani', data: ispisani, borderColor: '#7dd3fc', borderWidth: 2.5, backgroundColor: 'rgba(125,211,252,0.22)', tension: 0.2, spanGaps: true },
         { label: 'Resp. bolesti (X) – stacionar', data: respX, borderColor: '#f87171', backgroundColor: 'rgba(248,113,113,0.15)', tension: 0.2, spanGaps: true },
         { label: 'Prirodni priraštaj (b.o. Labin)', data: prirastaj, borderColor: '#4ade80', borderDash: [5,5], yAxisID: 'y1', tension: 0.2 }
       ]
