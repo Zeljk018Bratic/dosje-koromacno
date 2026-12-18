@@ -307,7 +307,10 @@ Ova stranica sadrži linkove na vanjske web stranice (npr. službene registre, m
 
 *Posljednje ažuriranje: 12. 12. 2026.*
 
-### Ažuriranje stanja dokaza (18. 12. 2026. · E-216 – E-221)
+### Ažuriranje stanja dokaza (18. 12. 2026. · zaključno s E-338)
+
+- **Poslovne veze i registri EKONERG-a (E-338):** Pohranjena arhivska dopuna o ulozi ovlaštenika EKONERG d.o.o. u projektima Holcim KOdeCO, Gospić (litijeva soda), TE Plomin, Rockwool i nacionalnim inventarima MZOZT-a (docs/Analize/2026-12-18_EKONERG_POSLOVNE_VEZE.md).
+- **EU SEA Direktiva i CEMS mjerenja (E-332 – E-337):** Evidentirana Direktiva 2001/42/EZ (Prilog II. – screening kriteriji u vezi s E-003 i E-216), polusatna CEMS očitanja s ispusta Z1 (16. i 17. 12. 2026. uz ogradu mg/m³ vs. mg/Nm³) te javne izjave i ostavka načelnika Općine Raša.
 - **Zdravstveni pokazatelji Labinštine (1999.–2025.):** Objedinjena 22-godišnja serija NZZJZIŽ-a (`data/mohorovic_iozs_final.json`) potvrđuje kontinuirani prirodni pad (−2.391 stanovnika, 2000.–2019.) i 31,0% udjela Labina u stacionarima IDZ-a u 2025. (`E-217`, `E-221`).
 - **ZPPI trag (17. 12. 2026.):** NZZJZIŽ službeno potvrdio da ne izrađuje usporedne pokazatelje Labin vs. IŽ/RH (`E-216`); rok od 15 dana teče za DZS i HZJZ.
 - **QA/QC kakvoće zraka Koromačno:** Analiza ISZZ (`id=40`) i mobilne postaje bilježi 0 zakonskih prekoračenja u jesen 2026., ali dokumentira 46 negativnih satnih očitanja za NO₂ i 17-satni sinkronizirani prekid svih kanala 24. 10. 2026. (`E-219`, `E-220`).
