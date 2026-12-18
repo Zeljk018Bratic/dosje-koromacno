@@ -1,0 +1,1765 @@
+{
+  "izvor_mapa": "Mobilna\\iszz_out",
+  "polutanti": {
+    "CO": {
+      "broj_sati": 1071,
+      "min": 0.076,
+      "prosjek": 0.152,
+      "p95": 0.198,
+      "max_1h": 0.257,
+      "max_24h": 0.205,
+      "max_8h": 0.23,
+      "negativnih_sati": 0
+    },
+    "NO₂": {
+      "broj_sati": 1034,
+      "min": -0.552,
+      "prosjek": 2.063,
+      "p95": 6.658,
+      "max_1h": 43.442,
+      "max_24h": 7.166,
+      "max_8h": 13.9,
+      "negativnih_sati": 46
+    },
+    "O₃": {
+      "broj_sati": 1027,
+      "min": 36.16,
+      "prosjek": 78.984,
+      "p95": 102.601,
+      "max_1h": 118.493,
+      "max_24h": 103.214,
+      "max_8h": 112.985,
+      "negativnih_sati": 0
+    },
+    "PM₁₀": {
+      "broj_sati": 1078,
+      "min": 1.038,
+      "prosjek": 8.179,
+      "p95": 17.457,
+      "max_1h": 40.713,
+      "max_24h": 16.759,
+      "max_8h": 24.585,
+      "negativnih_sati": 0
+    },
+    "PM₂.₅": {
+      "broj_sati": 1078,
+      "min": 0.504,
+      "prosjek": 4.686,
+      "p95": 10.047,
+      "max_1h": 14.895,
+      "max_24h": 10.706,
+      "max_8h": 12.155,
+      "negativnih_sati": 0
+    },
+    "SO₂": {
+      "broj_sati": 1034,
+      "min": 1.545,
+      "prosjek": 6.116,
+      "p95": 14.567,
+      "max_1h": 52.384,
+      "max_24h": 16.086,
+      "max_8h": 26.019,
+      "negativnih_sati": 0
+    }
+  },
+  "negative_csv": {
+    "ukupno": 46,
+    "po_polutantu": {
+      "NO₂": 46
+    }
+  },
+  "missing_hours_csv": [
+    {
+      "Pollutant": "CO",
+      "Datum": "2026-09-13",
+      "available": 1,
+      "missing": 23
+    },
+    {
+      "Pollutant": "CO",
+      "Datum": "2026-09-14",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "CO",
+      "Datum": "2026-09-15",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "CO",
+      "Datum": "2026-09-16",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "CO",
+      "Datum": "2026-09-17",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "CO",
+      "Datum": "2026-09-18",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "CO",
+      "Datum": "2026-09-19",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "CO",
+      "Datum": "2026-09-20",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "CO",
+      "Datum": "2026-09-21",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "CO",
+      "Datum": "2026-09-22",
+      "available": 22,
+      "missing": 2
+    },
+    {
+      "Pollutant": "CO",
+      "Datum": "2026-09-23",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "CO",
+      "Datum": "2026-09-24",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "CO",
+      "Datum": "2026-09-25",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "CO",
+      "Datum": "2026-09-26",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "CO",
+      "Datum": "2026-09-27",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "CO",
+      "Datum": "2026-09-28",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "CO",
+      "Datum": "2026-09-29",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "CO",
+      "Datum": "2026-09-30",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "CO",
+      "Datum": "2026-10-01",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "CO",
+      "Datum": "2026-10-02",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "CO",
+      "Datum": "2026-10-03",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "CO",
+      "Datum": "2026-10-04",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "CO",
+      "Datum": "2026-10-05",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "CO",
+      "Datum": "2026-10-06",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "CO",
+      "Datum": "2026-10-07",
+      "available": 17,
+      "missing": 7
+    },
+    {
+      "Pollutant": "CO",
+      "Datum": "2026-10-08",
+      "available": 22,
+      "missing": 2
+    },
+    {
+      "Pollutant": "CO",
+      "Datum": "2026-10-09",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "CO",
+      "Datum": "2026-10-10",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "CO",
+      "Datum": "2026-10-11",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "CO",
+      "Datum": "2026-10-12",
+      "available": 22,
+      "missing": 2
+    },
+    {
+      "Pollutant": "CO",
+      "Datum": "2026-10-13",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "CO",
+      "Datum": "2026-10-14",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "CO",
+      "Datum": "2026-10-15",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "CO",
+      "Datum": "2026-10-16",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "CO",
+      "Datum": "2026-10-17",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "CO",
+      "Datum": "2026-10-18",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "CO",
+      "Datum": "2026-10-19",
+      "available": 22,
+      "missing": 2
+    },
+    {
+      "Pollutant": "CO",
+      "Datum": "2026-10-20",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "CO",
+      "Datum": "2026-10-21",
+      "available": 20,
+      "missing": 4
+    },
+    {
+      "Pollutant": "CO",
+      "Datum": "2026-10-22",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "CO",
+      "Datum": "2026-10-23",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "CO",
+      "Datum": "2026-10-24",
+      "available": 7,
+      "missing": 17
+    },
+    {
+      "Pollutant": "CO",
+      "Datum": "2026-10-25",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "CO",
+      "Datum": "2026-10-26",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "CO",
+      "Datum": "2026-10-27",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "CO",
+      "Datum": "2026-10-28",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "CO",
+      "Datum": "2026-10-29",
+      "available": 19,
+      "missing": 5
+    },
+    {
+      "Pollutant": "NO₂",
+      "Datum": "2026-09-13",
+      "available": 1,
+      "missing": 23
+    },
+    {
+      "Pollutant": "NO₂",
+      "Datum": "2026-09-14",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "NO₂",
+      "Datum": "2026-09-15",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "NO₂",
+      "Datum": "2026-09-16",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "NO₂",
+      "Datum": "2026-09-17",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "NO₂",
+      "Datum": "2026-09-18",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "NO₂",
+      "Datum": "2026-09-19",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "NO₂",
+      "Datum": "2026-09-20",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "NO₂",
+      "Datum": "2026-09-21",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "NO₂",
+      "Datum": "2026-09-22",
+      "available": 22,
+      "missing": 2
+    },
+    {
+      "Pollutant": "NO₂",
+      "Datum": "2026-09-23",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "NO₂",
+      "Datum": "2026-09-24",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "NO₂",
+      "Datum": "2026-09-25",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "NO₂",
+      "Datum": "2026-09-26",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "NO₂",
+      "Datum": "2026-09-27",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "NO₂",
+      "Datum": "2026-09-28",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "NO₂",
+      "Datum": "2026-09-29",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "NO₂",
+      "Datum": "2026-09-30",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "NO₂",
+      "Datum": "2026-10-01",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "NO₂",
+      "Datum": "2026-10-02",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "NO₂",
+      "Datum": "2026-10-03",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "NO₂",
+      "Datum": "2026-10-04",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "NO₂",
+      "Datum": "2026-10-05",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "NO₂",
+      "Datum": "2026-10-06",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "NO₂",
+      "Datum": "2026-10-07",
+      "available": 22,
+      "missing": 2
+    },
+    {
+      "Pollutant": "NO₂",
+      "Datum": "2026-10-08",
+      "available": 22,
+      "missing": 2
+    },
+    {
+      "Pollutant": "NO₂",
+      "Datum": "2026-10-09",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "NO₂",
+      "Datum": "2026-10-10",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "NO₂",
+      "Datum": "2026-10-11",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "NO₂",
+      "Datum": "2026-10-12",
+      "available": 22,
+      "missing": 2
+    },
+    {
+      "Pollutant": "NO₂",
+      "Datum": "2026-10-13",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "NO₂",
+      "Datum": "2026-10-14",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "NO₂",
+      "Datum": "2026-10-15",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "NO₂",
+      "Datum": "2026-10-16",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "NO₂",
+      "Datum": "2026-10-17",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "NO₂",
+      "Datum": "2026-10-18",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "NO₂",
+      "Datum": "2026-10-19",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "NO₂",
+      "Datum": "2026-10-20",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "NO₂",
+      "Datum": "2026-10-21",
+      "available": 20,
+      "missing": 4
+    },
+    {
+      "Pollutant": "NO₂",
+      "Datum": "2026-10-22",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "NO₂",
+      "Datum": "2026-10-23",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "NO₂",
+      "Datum": "2026-10-24",
+      "available": 7,
+      "missing": 17
+    },
+    {
+      "Pollutant": "NO₂",
+      "Datum": "2026-10-25",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "NO₂",
+      "Datum": "2026-10-26",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "NO₂",
+      "Datum": "2026-10-27",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "NO₂",
+      "Datum": "2026-10-28",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "NO₂",
+      "Datum": "2026-10-29",
+      "available": 19,
+      "missing": 5
+    },
+    {
+      "Pollutant": "O₃",
+      "Datum": "2026-09-13",
+      "available": 1,
+      "missing": 23
+    },
+    {
+      "Pollutant": "O₃",
+      "Datum": "2026-09-14",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "O₃",
+      "Datum": "2026-09-15",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "O₃",
+      "Datum": "2026-09-16",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "O₃",
+      "Datum": "2026-09-17",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "O₃",
+      "Datum": "2026-09-18",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "O₃",
+      "Datum": "2026-09-19",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "O₃",
+      "Datum": "2026-09-20",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "O₃",
+      "Datum": "2026-09-21",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "O₃",
+      "Datum": "2026-09-22",
+      "available": 22,
+      "missing": 2
+    },
+    {
+      "Pollutant": "O₃",
+      "Datum": "2026-09-23",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "O₃",
+      "Datum": "2026-09-24",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "O₃",
+      "Datum": "2026-09-25",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "O₃",
+      "Datum": "2026-09-26",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "O₃",
+      "Datum": "2026-09-27",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "O₃",
+      "Datum": "2026-09-28",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "O₃",
+      "Datum": "2026-09-29",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "O₃",
+      "Datum": "2026-09-30",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "O₃",
+      "Datum": "2026-10-01",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "O₃",
+      "Datum": "2026-10-02",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "O₃",
+      "Datum": "2026-10-03",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "O₃",
+      "Datum": "2026-10-04",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "O₃",
+      "Datum": "2026-10-05",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "O₃",
+      "Datum": "2026-10-06",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "O₃",
+      "Datum": "2026-10-07",
+      "available": 16,
+      "missing": 8
+    },
+    {
+      "Pollutant": "O₃",
+      "Datum": "2026-10-08",
+      "available": 22,
+      "missing": 2
+    },
+    {
+      "Pollutant": "O₃",
+      "Datum": "2026-10-09",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "O₃",
+      "Datum": "2026-10-10",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "O₃",
+      "Datum": "2026-10-11",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "O₃",
+      "Datum": "2026-10-12",
+      "available": 22,
+      "missing": 2
+    },
+    {
+      "Pollutant": "O₃",
+      "Datum": "2026-10-13",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "O₃",
+      "Datum": "2026-10-14",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "O₃",
+      "Datum": "2026-10-15",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "O₃",
+      "Datum": "2026-10-16",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "O₃",
+      "Datum": "2026-10-17",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "O₃",
+      "Datum": "2026-10-18",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "O₃",
+      "Datum": "2026-10-19",
+      "available": 22,
+      "missing": 2
+    },
+    {
+      "Pollutant": "O₃",
+      "Datum": "2026-10-20",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "O₃",
+      "Datum": "2026-10-21",
+      "available": 20,
+      "missing": 4
+    },
+    {
+      "Pollutant": "O₃",
+      "Datum": "2026-10-22",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "O₃",
+      "Datum": "2026-10-23",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "O₃",
+      "Datum": "2026-10-24",
+      "available": 7,
+      "missing": 17
+    },
+    {
+      "Pollutant": "O₃",
+      "Datum": "2026-10-25",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "O₃",
+      "Datum": "2026-10-26",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "O₃",
+      "Datum": "2026-10-27",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "O₃",
+      "Datum": "2026-10-28",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "O₃",
+      "Datum": "2026-10-29",
+      "available": 19,
+      "missing": 5
+    },
+    {
+      "Pollutant": "PM₁₀",
+      "Datum": "2026-09-13",
+      "available": 1,
+      "missing": 23
+    },
+    {
+      "Pollutant": "PM₁₀",
+      "Datum": "2026-09-14",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₁₀",
+      "Datum": "2026-09-15",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₁₀",
+      "Datum": "2026-09-16",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₁₀",
+      "Datum": "2026-09-17",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₁₀",
+      "Datum": "2026-09-18",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₁₀",
+      "Datum": "2026-09-19",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₁₀",
+      "Datum": "2026-09-20",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₁₀",
+      "Datum": "2026-09-21",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₁₀",
+      "Datum": "2026-09-22",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "PM₁₀",
+      "Datum": "2026-09-23",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₁₀",
+      "Datum": "2026-09-24",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₁₀",
+      "Datum": "2026-09-25",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₁₀",
+      "Datum": "2026-09-26",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₁₀",
+      "Datum": "2026-09-27",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₁₀",
+      "Datum": "2026-09-28",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₁₀",
+      "Datum": "2026-09-29",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₁₀",
+      "Datum": "2026-09-30",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₁₀",
+      "Datum": "2026-10-01",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₁₀",
+      "Datum": "2026-10-02",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₁₀",
+      "Datum": "2026-10-03",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₁₀",
+      "Datum": "2026-10-04",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₁₀",
+      "Datum": "2026-10-05",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₁₀",
+      "Datum": "2026-10-06",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₁₀",
+      "Datum": "2026-10-07",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "PM₁₀",
+      "Datum": "2026-10-08",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₁₀",
+      "Datum": "2026-10-09",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₁₀",
+      "Datum": "2026-10-10",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₁₀",
+      "Datum": "2026-10-11",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₁₀",
+      "Datum": "2026-10-12",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "PM₁₀",
+      "Datum": "2026-10-13",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₁₀",
+      "Datum": "2026-10-14",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₁₀",
+      "Datum": "2026-10-15",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₁₀",
+      "Datum": "2026-10-16",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₁₀",
+      "Datum": "2026-10-17",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₁₀",
+      "Datum": "2026-10-18",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₁₀",
+      "Datum": "2026-10-19",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₁₀",
+      "Datum": "2026-10-20",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₁₀",
+      "Datum": "2026-10-21",
+      "available": 21,
+      "missing": 3
+    },
+    {
+      "Pollutant": "PM₁₀",
+      "Datum": "2026-10-22",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₁₀",
+      "Datum": "2026-10-23",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₁₀",
+      "Datum": "2026-10-24",
+      "available": 7,
+      "missing": 17
+    },
+    {
+      "Pollutant": "PM₁₀",
+      "Datum": "2026-10-25",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₁₀",
+      "Datum": "2026-10-26",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₁₀",
+      "Datum": "2026-10-27",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₁₀",
+      "Datum": "2026-10-28",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₁₀",
+      "Datum": "2026-10-29",
+      "available": 20,
+      "missing": 4
+    },
+    {
+      "Pollutant": "PM₂.₅",
+      "Datum": "2026-09-13",
+      "available": 1,
+      "missing": 23
+    },
+    {
+      "Pollutant": "PM₂.₅",
+      "Datum": "2026-09-14",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₂.₅",
+      "Datum": "2026-09-15",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₂.₅",
+      "Datum": "2026-09-16",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₂.₅",
+      "Datum": "2026-09-17",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₂.₅",
+      "Datum": "2026-09-18",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₂.₅",
+      "Datum": "2026-09-19",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₂.₅",
+      "Datum": "2026-09-20",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₂.₅",
+      "Datum": "2026-09-21",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₂.₅",
+      "Datum": "2026-09-22",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "PM₂.₅",
+      "Datum": "2026-09-23",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₂.₅",
+      "Datum": "2026-09-24",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₂.₅",
+      "Datum": "2026-09-25",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₂.₅",
+      "Datum": "2026-09-26",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₂.₅",
+      "Datum": "2026-09-27",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₂.₅",
+      "Datum": "2026-09-28",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₂.₅",
+      "Datum": "2026-09-29",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₂.₅",
+      "Datum": "2026-09-30",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₂.₅",
+      "Datum": "2026-10-01",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₂.₅",
+      "Datum": "2026-10-02",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₂.₅",
+      "Datum": "2026-10-03",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₂.₅",
+      "Datum": "2026-10-04",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₂.₅",
+      "Datum": "2026-10-05",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₂.₅",
+      "Datum": "2026-10-06",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₂.₅",
+      "Datum": "2026-10-07",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "PM₂.₅",
+      "Datum": "2026-10-08",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₂.₅",
+      "Datum": "2026-10-09",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₂.₅",
+      "Datum": "2026-10-10",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₂.₅",
+      "Datum": "2026-10-11",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₂.₅",
+      "Datum": "2026-10-12",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "PM₂.₅",
+      "Datum": "2026-10-13",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₂.₅",
+      "Datum": "2026-10-14",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₂.₅",
+      "Datum": "2026-10-15",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₂.₅",
+      "Datum": "2026-10-16",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₂.₅",
+      "Datum": "2026-10-17",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₂.₅",
+      "Datum": "2026-10-18",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₂.₅",
+      "Datum": "2026-10-19",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₂.₅",
+      "Datum": "2026-10-20",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₂.₅",
+      "Datum": "2026-10-21",
+      "available": 21,
+      "missing": 3
+    },
+    {
+      "Pollutant": "PM₂.₅",
+      "Datum": "2026-10-22",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₂.₅",
+      "Datum": "2026-10-23",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₂.₅",
+      "Datum": "2026-10-24",
+      "available": 7,
+      "missing": 17
+    },
+    {
+      "Pollutant": "PM₂.₅",
+      "Datum": "2026-10-25",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₂.₅",
+      "Datum": "2026-10-26",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₂.₅",
+      "Datum": "2026-10-27",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₂.₅",
+      "Datum": "2026-10-28",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "PM₂.₅",
+      "Datum": "2026-10-29",
+      "available": 20,
+      "missing": 4
+    },
+    {
+      "Pollutant": "SO₂",
+      "Datum": "2026-09-13",
+      "available": 1,
+      "missing": 23
+    },
+    {
+      "Pollutant": "SO₂",
+      "Datum": "2026-09-14",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "SO₂",
+      "Datum": "2026-09-15",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "SO₂",
+      "Datum": "2026-09-16",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "SO₂",
+      "Datum": "2026-09-17",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "SO₂",
+      "Datum": "2026-09-18",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "SO₂",
+      "Datum": "2026-09-19",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "SO₂",
+      "Datum": "2026-09-20",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "SO₂",
+      "Datum": "2026-09-21",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "SO₂",
+      "Datum": "2026-09-22",
+      "available": 22,
+      "missing": 2
+    },
+    {
+      "Pollutant": "SO₂",
+      "Datum": "2026-09-23",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "SO₂",
+      "Datum": "2026-09-24",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "SO₂",
+      "Datum": "2026-09-25",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "SO₂",
+      "Datum": "2026-09-26",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "SO₂",
+      "Datum": "2026-09-27",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "SO₂",
+      "Datum": "2026-09-28",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "SO₂",
+      "Datum": "2026-09-29",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "SO₂",
+      "Datum": "2026-09-30",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "SO₂",
+      "Datum": "2026-10-01",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "SO₂",
+      "Datum": "2026-10-02",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "SO₂",
+      "Datum": "2026-10-03",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "SO₂",
+      "Datum": "2026-10-04",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "SO₂",
+      "Datum": "2026-10-05",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "SO₂",
+      "Datum": "2026-10-06",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "SO₂",
+      "Datum": "2026-10-07",
+      "available": 22,
+      "missing": 2
+    },
+    {
+      "Pollutant": "SO₂",
+      "Datum": "2026-10-08",
+      "available": 22,
+      "missing": 2
+    },
+    {
+      "Pollutant": "SO₂",
+      "Datum": "2026-10-09",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "SO₂",
+      "Datum": "2026-10-10",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "SO₂",
+      "Datum": "2026-10-11",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "SO₂",
+      "Datum": "2026-10-12",
+      "available": 22,
+      "missing": 2
+    },
+    {
+      "Pollutant": "SO₂",
+      "Datum": "2026-10-13",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "SO₂",
+      "Datum": "2026-10-14",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "SO₂",
+      "Datum": "2026-10-15",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "SO₂",
+      "Datum": "2026-10-16",
+      "available": 24,
+      "missing": 0
+    },
+    {
+      "Pollutant": "SO₂",
+      "Datum": "2026-10-17",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "SO₂",
+      "Datum": "2026-10-18",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "SO₂",
+      "Datum": "2026-10-19",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "SO₂",
+      "Datum": "2026-10-20",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "SO₂",
+      "Datum": "2026-10-21",
+      "available": 20,
+      "missing": 4
+    },
+    {
+      "Pollutant": "SO₂",
+      "Datum": "2026-10-22",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "SO₂",
+      "Datum": "2026-10-23",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "SO₂",
+      "Datum": "2026-10-24",
+      "available": 7,
+      "missing": 17
+    },
+    {
+      "Pollutant": "SO₂",
+      "Datum": "2026-10-25",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "SO₂",
+      "Datum": "2026-10-26",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "SO₂",
+      "Datum": "2026-10-27",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "SO₂",
+      "Datum": "2026-10-28",
+      "available": 23,
+      "missing": 1
+    },
+    {
+      "Pollutant": "SO₂",
+      "Datum": "2026-10-29",
+      "available": 19,
+      "missing": 5
+    }
+  ]
+}
