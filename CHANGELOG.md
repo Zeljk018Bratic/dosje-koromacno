@@ -1,5 +1,11 @@
 # Changelog — Dosje Koromačno
 
+## [2026-12-18] — NZZJZIŽ vremenska serija (1999.–2025.), ZPPI E-216 i QA/QC zraka (E-215)
+- **ZPPI očitovanje NZZJZIŽ (E-216):** Pohranjen izvorni `.eml` spis od 17. 12. 2026. (Ksenija Jurić, dipl. iur. / mr. sc. Danijela Lazarić Zec); zatvoren status „ČEKA ZPPI“ za Kršan i Svetu Nedelju; ustupljene točke 2 i 3 DZS-u i HZJZ-u.
+- **Vremenska serija Labinština 1999.–2025. (E-217, E-218, E-221):** Integrirani podaci iz 22 godišnjaka NZZJZIŽ-a (`data/mohorovic_iozs_final.json`, `data/STOPE_LABINSTINA_VS_IZ.json`) u `index_mohorovic.html` (stacionar DZ Labin, respiratorni sustav X, 20-godišnji demografski deficit −2.391).
+- **Forenzička QA/QC provjera zraka Koromačno (E-219, E-220):** Analizirano 1.071–1.078 satnih zapisa ISZZ (`id=40`) i mobilne postaje (`data/ISZZ_KOROMACNO_SVI_POLUTANTI_QAQC.json`); dokumentirano 46 negativnih sati za NO₂ (do −0,552 µg/m³), odstupanje mobilne vs. fiksne postaje (+208% u rujnu) te 17-satni sinkronizirani prekid svih 6 kanala 24. 10. 2026.
+- **Matrica dokaza i manifest:** Usklađen `docs/evidence/Evidence_Matrix_CANON_v2.csv` na 11 kanonskih stupaca (ukupno 216 zapisa, zaključno s `E-221`) i ažuriran `MANIFEST-SHA256.txt`.
+
 ## 12.12.2026 — Portal, prijevodi i prosinački dokazi
 
 ### Dodano i ažurirano

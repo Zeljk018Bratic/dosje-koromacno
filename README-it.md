@@ -229,3 +229,8 @@ Contenuto aperto. Tutti i documenti e le analisi sono disponibili per uso pubbli
 ---
 
 *Ultimo aggiornamento: 12 dicembre 2026.*
+
+### Aggiornamento stato prove (18. 12. 2026. · E-216 – E-221)
+- **Indicatori sanitari dell'area di Albona (1999–2025):** Serie ventiduennale NZZJZIŽ (`data/mohorovic_iozs_final.json`) conferma il deficit demografico naturale (−2.391 abitanti, 2000–2019) e il 31,0% dei ricoveri negli stazionari IDZ nel 2025 (`E-217`, `E-221`).
+- **Accesso agli atti ZPPI (17. 12. 2026.):** NZZJZIŽ ha confermato ufficialmente di non elaborare indicatori comparativi Albona vs. Regione Istriana/Croazia (`E-216`); termini di legge attivi per DZS e HZJZ.
+- **Verifica QA/QC qualità dell'aria a Valmazzinghi (Koromačno):** Nessun superamento dei limiti di legge nell'autunno 2026, ma rilevati 46 valori orari negativi per NO₂ e un'interruzione sincronizzata di 17 ore su tutti i 6 canali il 24. 10. 2026. (`E-219`, `E-220`).

@@ -306,3 +306,8 @@ Ova stranica sadrži linkove na vanjske web stranice (npr. službene registre, m
 > Sadržaj ovog repozitorija služi isključivo informiranju, dokumentiranju i zaštiti javnog interesa. Svi dokumenti i podaci prikupljeni su iz javnih izvora i/ili vlastitih zapisa. Ovo nije pravni savjet. Za poduzimanje pravnih radnji obratite se kvalificiranom odvjetniku.
 
 *Posljednje ažuriranje: 12. 12. 2026.*
+
+### Ažuriranje stanja dokaza (18. 12. 2026. · E-216 – E-221)
+- **Zdravstveni pokazatelji Labinštine (1999.–2025.):** Objedinjena 22-godišnja serija NZZJZIŽ-a (`data/mohorovic_iozs_final.json`) potvrđuje kontinuirani prirodni pad (−2.391 stanovnika, 2000.–2019.) i 31,0% udjela Labina u stacionarima IDZ-a u 2025. (`E-217`, `E-221`).
+- **ZPPI trag (17. 12. 2026.):** NZZJZIŽ službeno potvrdio da ne izrađuje usporedne pokazatelje Labin vs. IŽ/RH (`E-216`); rok od 15 dana teče za DZS i HZJZ.
+- **QA/QC kakvoće zraka Koromačno:** Analiza ISZZ (`id=40`) i mobilne postaje bilježi 0 zakonskih prekoračenja u jesen 2026., ali dokumentira 46 negativnih satnih očitanja za NO₂ i 17-satni sinkronizirani prekid svih kanala 24. 10. 2026. (`E-219`, `E-220`).

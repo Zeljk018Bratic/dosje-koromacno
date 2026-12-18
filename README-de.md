@@ -228,3 +228,8 @@ Offener Inhalt. Alle Dokumente und Analysen sind für die öffentliche Nutzung, 
 ---
 
 *Letzte Aktualisierung: 12. Dezember 2026.*
+
+### Aktualisierung des Beweisstands (18. 12. 2026 · E-216 – E-221)
+- **Gesundheitsindikatoren Labinština (1999–2025):** Die konsolidierte 22-jährige NZZJZIŽ-Zeitreihe (`data/mohorovic_iozs_final.json`) bestätigt das anhaltende natürliche Bevölkerungsdefizit (−2.391 Einwohner, 2000–2019) sowie einen Anteil von 31,0 % für Labin bei den IDZ-Stationäraufnahmen im Jahr 2025 (`E-217`, `E-221`).
+- **Informationsfreiheitsbescheid ZPPI (17. 12. 2026):** NZZJZIŽ bestätigte offiziell, keine vergleichenden Indikatoren für Labin gegenüber der Gespanschaft Istrien/Kroatien zu erstellen (`E-216`); gesetzliche 15-Tage-Frist für DZS und HZJZ läuft.
+- **QA/QC-Prüfung der Luftqualität Koromačno:** Die Auswertung von ISZZ (`id=40`) und der mobilen Messstation zeigt im Herbst 2026 keine gesetzlichen Grenzwertüberschreitungen, dokumentiert jedoch 46 negative NO₂-Stundenwerte (bis −0,552 µg/m³) sowie einen 17-stündigen synchronisierten Ausfall aller 6 Messkanäle am 24. 10. 2026 (`E-219`, `E-220`).

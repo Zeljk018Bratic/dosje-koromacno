@@ -228,3 +228,8 @@ Open content. All documents and analyses are available for public use, verificat
 ---
 
 *Last updated: December 12, 2026.*
+
+### Evidence Status Update (2026-12-18 · E-216 – E-221)
+- **Labinština Health Indicators (1999–2025):** Consolidated 22-year NZZJZIŽ series (`data/mohorovic_iozs_final.json`) confirms continuous natural population deficit (−2,391 residents, 2000–2019) and 31.0% Labin share in IDZ inpatient admissions in 2025 (`E-217`, `E-221`).
+- **FOIA / ZPPI Disclosure (2026-12-17):** NZZJZIŽ officially confirmed it does not produce comparative indicators for Labin vs. Istria County/Croatia (`E-216`); 15-day statutory deadline active for DZS and HZJZ.
+- **Koromačno Air Quality QA/QC Audit:** Analysis of ISZZ (`id=40`) and mobile station shows 0 statutory exceedances in autumn 2026, but documents 46 negative hourly NO₂ readings (down to −0.552 µg/m³) and a 17-hour synchronized blackout across all 6 channels on 2026-10-24 (`E-219`, `E-220`).
