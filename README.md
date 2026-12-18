@@ -315,3 +315,9 @@ Ova stranica sadrži linkove na vanjske web stranice (npr. službene registre, m
 - **Zdravstveni pokazatelji Labinštine (1999.–2025.):** Objedinjena 22-godišnja serija NZZJZIŽ-a (`data/mohorovic_iozs_final.json`) potvrđuje kontinuirani prirodni pad (−2.391 stanovnika, 2000.–2019.) i 31,0% udjela Labina u stacionarima IDZ-a u 2025. (`E-217`, `E-221`).
 - **ZPPI trag (17. 12. 2026.):** NZZJZIŽ službeno potvrdio da ne izrađuje usporedne pokazatelje Labin vs. IŽ/RH (`E-216`); rok od 15 dana teče za DZS i HZJZ.
 - **QA/QC kakvoće zraka Koromačno:** Analiza ISZZ (`id=40`) i mobilne postaje bilježi 0 zakonskih prekoračenja u jesen 2026., ali dokumentira 46 negativnih satnih očitanja za NO₂ i 17-satni sinkronizirani prekid svih kanala 24. 10. 2026. (`E-219`, `E-220`).
+
+### Najnovije dopune dosjea (18. 12. 2026. · zaključno s E-343)
+
+- **Prostorni plan Općine Raša i očitovanje ZPUIŽ-a (E-342 – E-343):** Dokumentiran status zone Koromačno u važećem PPUO Raša kao industrijske namjene I1 (23,48 ha), a ne infrastrukturne namjene za gospodarenje otpadom IS, te službeno očitovanje Zavoda za prostorno uređenje IŽ od 2. 3. 2026. (URBROJ: 2163-20/1-26-5) o neusklađenosti širenja cementare prema jugu (eksploatacijsko polje / Brovinje) sa Županijskim prostornim planom (docs/Mediji/2026-12-18_PPUO_RASA_I1_VS_IS_SAZETAK.md).
+- **Koordinacija ZPPI i financijskih jamstava (E-340 – E-341):** Evidentirani redaktirani paketi R-005 (očitovanje NZZJZIŽ-a od 14. 12. 2026. da nedostavljanje mišljenja nije pozitivna zdravstvena ocjena) i R-006 (produljenje roka MZOZT-a za financijsko jamstvo R1/R13).
+- **Detaljna revizija zdravstvenog stanja Labinštine (E-339):** Dokumentiran udio registriranog invaliditeta u Općini Raša od 15,5 % (Plan za zdravlje IŽ 2025.–2027., str. 14), šestogodišnja serija stacionara Labin 2020.–2025. (29,48 %) te studije Buterin 2022., Jakovljević 2022. i Medunić 2021. (docs/Analize/2026-12-18_DETALJNA_REVIZIJA_ZDRAVSTVENOG_STANJA_LABINSTINE.pdf).
