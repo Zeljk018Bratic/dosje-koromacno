@@ -1,0 +1,15 @@
+{
+  "populacija_labinstina_2024": 20749,
+  "populacija_iz_aproks": 206000,
+  "stacionar_ispisani_2025": {
+    "labin_apsolutno": 316,
+    "labin_stopa_1000": 15.23,
+    "udio_u_stacionarima_idz_pct": 31.0
+  },
+  "pzz_ukupno_2025": {
+    "labin_apsolutno": 21543,
+    "labin_stopa_1000": 1038.3,
+    "iz_apsolutno": 215894,
+    "iz_stopa_1000": 1048.0
+  }
+}
