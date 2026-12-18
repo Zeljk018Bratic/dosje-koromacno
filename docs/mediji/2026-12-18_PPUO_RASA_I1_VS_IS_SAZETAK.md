@@ -1,0 +1,9 @@
+# ŠTO TOČNO STOJI U SLUŽBENIM DOKUMENTIMA ZA PPUO RAŠA I KOROMAČNO? (I1 vs. IS + očitovanje Županije)
+
+Datum: 18. 12. 2026. | Arhivski zapisi Dosje Koromačno: E-339, E-342, E-343
+
+1. **Namjena zone u važećem PPUO Raša (I1, a ne IS):** Prema službenim dokumentima Općine Raša (pročišćeni tekst PPUO Raša, SN 12/11–7/25 i Sažetak za javnost V. ID PPUO iz srpnja 2026.), kompleks Tvornice cementa Koromačno (23,48 ha) određen je kao **proizvodna – pretežito industrijska namjena (I1)**, dok se građevine i površine za gospodarenje otpadom u planu vode zasebno pod **infrastrukturnom namjenom (IS)**.
+2. **Službeno upozorenje Županijskog zavoda (2. 3. 2026., URBROJ: 2163-20/1-26-5):** Zavod za prostorno uređenje Istarske županije već je 2. ožujka 2026. službeno upozorio da je širenje građevinskog područja cementare prema jugu (na eksploatacijsko polje i prema naselju **Brovinje**) neusklađeno sa Županijskim prostornim planom (PPIŽ).
+3. **Što Općina može sada, a što rješava Ministarstvo:** Općinsko vijeće Raše u najavljenoj ponovljenoj javnoj raspravi (siječanj 2027.) ima punu ovlast **spriječiti širenje zone prema Brovinju i zabraniti nove zahvate** (poput postrojenja **KOdeCO** i novih skladišta/obrade otpada). Pitanje zakonitosti već izdanih državnih dozvola za suspaljivanje rješava se pred nadležnim Ministarstvom (MZOZT) i upravnim sudom — uz obvezu poštivanja EU Direktive 2001/42/EZ i službenog podatka Istarske županije da Raša ima **15,5 % stanovnika s invaliditetom** (Plan za zdravlje IŽ 2025.–2027.).
+
+*Izvori: Službeni akti PPUO Raša (rasa.hr), Očitovanje ZPUIŽ 2163-20/1-26-5, Plan za zdravlje IŽ 2025.–2027. · Arhivski zapisi Dosje Koromačno: E-339, E-342, E-343.*
