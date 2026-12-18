@@ -307,7 +307,8 @@ Ova stranica sadrži linkove na vanjske web stranice (npr. službene registre, m
 
 *Posljednje ažuriranje: 12. 12. 2026.*
 
-### Ažuriranje stanja dokaza (18. 12. 2026. · zaključno s E-338)
+### Ažuriranje stanja dokaza (18. 12. 2026. · zaključno s E-339)
+- **Detaljna revizija zdravstvenog stanja Labinštine (E-339):** Dokumentiran udio registriranog invaliditeta u Općini Raša od 15,5 % (Plan za zdravlje IŽ 2025.–2027., str. 14), šestogodišnja serija stacionara Labin 2020.–2025. (29,48 %) te studije Buterin 2022., Jakovljević 2022. i Medunić 2021. (docs/Analize/2026-12-18_DETALJNA_REVIZIJA_ZDRAVSTVENOG_STANJA_LABINSTINE.pdf).
 
 - **Poslovne veze i registri EKONERG-a (E-338):** Pohranjena arhivska dopuna o ulozi ovlaštenika EKONERG d.o.o. u projektima Holcim KOdeCO, Gospić (litijeva soda), TE Plomin, Rockwool i nacionalnim inventarima MZOZT-a (docs/Analize/2026-12-18_EKONERG_POSLOVNE_VEZE.md).
 - **EU SEA Direktiva i CEMS mjerenja (E-332 – E-337):** Evidentirana Direktiva 2001/42/EZ (Prilog II. – screening kriteriji u vezi s E-003 i E-216), polusatna CEMS očitanja s ispusta Z1 (16. i 17. 12. 2026. uz ogradu mg/m³ vs. mg/Nm³) te javne izjave i ostavka načelnika Općine Raša.
