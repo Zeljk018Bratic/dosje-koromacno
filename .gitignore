@@ -19,3 +19,16 @@ nadji_nedostajuce_fajlove.txt
 hash_audit_*.txt
 .tmp/
 *~
+
+# Lokale Arbeits- und OCR-Artefakte
+dosje-koromacno/
+eng.traineddata
+hash3.py
+hash_evidence.py
+hash_report.txt
+IOZS_TEKST_PO_GODINAMA/
+POPIS_SVIH_FAJLOVA_IOZS.txt
+NZZJZIZ_LABINSTINA_KOMPLET.md
+NZZJZIZ_LABINSTINA_1999_2025.md
+NZZJZIZ_TABLICE_LABIN.csv
+REZULTATI_IOZS_1999_2025.md
