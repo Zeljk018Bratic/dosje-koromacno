@@ -1,0 +1,284 @@
+{
+  "n_ugovora": 546,
+  "benford_ukupno": {
+    "chi2": 14.902,
+    "n": 546,
+    "tumacenje": "chi2>20.09 (df=8, p<0.01) = statisticka INDIKACIJA, NE dokaz prevare"
+  },
+  "benford_isplate": {
+    "chi2": 10.351,
+    "n": 197
+  },
+  "shannon_ukupno": 2.79,
+  "vendor_top10": [
+    {
+      "vendor": "De Conte d. o. o.",
+      "n_ug": 6,
+      "eur": 22514918.9,
+      "udio_vrijednosti": 0.395
+    },
+    {
+      "vendor": "RADNIK d.d.",
+      "n_ug": 1,
+      "eur": 8690234.05,
+      "udio_vrijednosti": 0.1525
+    },
+    {
+      "vendor": "Zajed. ponud.: VLADIMIR GORTAN d. d. - nositelj, DOMUS PLUS d.o.o. - član",
+      "n_ug": 1,
+      "eur": 3814703.42,
+      "udio_vrijednosti": 0.0669
+    },
+    {
+      "vendor": "EKSPERT GRADNJA d.o.o.",
+      "n_ug": 1,
+      "eur": 2686132.16,
+      "udio_vrijednosti": 0.0471
+    },
+    {
+      "vendor": "AUTOTRANS d. d.",
+      "n_ug": 21,
+      "eur": 2011159.76,
+      "udio_vrijednosti": 0.0353
+    },
+    {
+      "vendor": "BRIONI D.O.O.",
+      "n_ug": 5,
+      "eur": 1593276.96,
+      "udio_vrijednosti": 0.028
+    },
+    {
+      "vendor": "MONTONE & CO d. o. o.",
+      "n_ug": 7,
+      "eur": 1062173.71,
+      "udio_vrijednosti": 0.0186
+    },
+    {
+      "vendor": "LONE d.o.o.",
+      "n_ug": 6,
+      "eur": 1026334.48,
+      "udio_vrijednosti": 0.018
+    },
+    {
+      "vendor": "HP - Hrvatska pošta d.d.",
+      "n_ug": 3,
+      "eur": 766172.28,
+      "udio_vrijednosti": 0.0134
+    },
+    {
+      "vendor": "SWING INFORMATIKA, d.o.o.",
+      "n_ug": 6,
+      "eur": 722623.62,
+      "udio_vrijednosti": 0.0127
+    }
+  ],
+  "aneks_gt10pct": [
+    {
+      "evid": "5-24-VV",
+      "vendor": "De Conte d. o. o.",
+      "pocetni": 2931037.32,
+      "izmjena": 493640.28,
+      "ratio": 0.168
+    },
+    {
+      "evid": "12-24-MV",
+      "vendor": "Zajed. ponud.: VLADIMIR GORTAN d. d. - nositelj, DOMUS PLUS d.o.o. - član",
+      "pocetni": 3214448.75,
+      "izmjena": 600254.67,
+      "ratio": 0.187
+    },
+    {
+      "evid": "04-26-JN-21",
+      "vendor": "MALING d. o. o.",
+      "pocetni": 31940.0,
+      "izmjena": 4158.0,
+      "ratio": 0.13
+    },
+    {
+      "evid": "20-25-JN",
+      "vendor": "A1 Hrvatska d.o.o.",
+      "pocetni": 19749.85,
+      "izmjena": 5924.96,
+      "ratio": 0.3
+    },
+    {
+      "evid": "21-24-MV",
+      "vendor": "De Conte d. o. o.",
+      "pocetni": 2445928.03,
+      "izmjena": 457762.66,
+      "ratio": 0.187
+    },
+    {
+      "evid": "10-25-JN",
+      "vendor": "OBRT ZA TISKARSKE USLUGE I TRGOVINU \" TISKARA G.E.M.\" PIĆAN,SV.KATARINA BR.5",
+      "pocetni": 11930.4,
+      "izmjena": 3579.12,
+      "ratio": 0.3
+    },
+    {
+      "evid": "02-26-JN-18",
+      "vendor": "MASHINA Studio, obrt za ilustraciju, animaciju i zvuk, vl. Vibor Juhas, Pula, Dobrilina 10",
+      "pocetni": 3200.0,
+      "izmjena": 460.0,
+      "ratio": 0.144
+    },
+    {
+      "evid": "24.15-25-JN",
+      "vendor": "Allianz Hrvatska d.d.",
+      "pocetni": 8883.09,
+      "izmjena": 2577.75,
+      "ratio": 0.29
+    },
+    {
+      "evid": "16.9-24-JN",
+      "vendor": "VADEMECUM j.d.o.o.",
+      "pocetni": 19200.0,
+      "izmjena": 3000.0,
+      "ratio": 0.156
+    },
+    {
+      "evid": "16.1-24-JN",
+      "vendor": "A1 Hrvatska d.o.o.",
+      "pocetni": 18347.17,
+      "izmjena": 4000.0,
+      "ratio": 0.218
+    },
+    {
+      "evid": "6-24-VV",
+      "vendor": "APG-INŽENJERING d.o.o.",
+      "pocetni": 229000.0,
+      "izmjena": 65000.0,
+      "ratio": 0.284
+    },
+    {
+      "evid": "2-24-MV",
+      "vendor": "HP - Hrvatska pošta d.d.",
+      "pocetni": 186272.06,
+      "izmjena": 55695.34,
+      "ratio": 0.299
+    },
+    {
+      "evid": "15-24-MV",
+      "vendor": "MALING d. o. o.",
+      "pocetni": 198198.5,
+      "izmjena": 24623.66,
+      "ratio": 0.124
+    },
+    {
+      "evid": "47-24-JN",
+      "vendor": "VALLUS ING. d.o.o.",
+      "pocetni": 4500.0,
+      "izmjena": 750.0,
+      "ratio": 0.167
+    },
+    {
+      "evid": "17-24-MV",
+      "vendor": "SINEL SPORT d.o.o.",
+      "pocetni": 137000.0,
+      "izmjena": 39130.0,
+      "ratio": 0.286
+    },
+    {
+      "evid": "50.1-23-JN",
+      "vendor": "STUDIO 92 d. o. o.",
+      "pocetni": 18500.0,
+      "izmjena": 4000.0,
+      "ratio": 0.216
+    }
+  ],
+  "aneks_gt10pct_broj": 16,
+  "veliki_ugovori_gt500k": [
+    {
+      "evid": "05-26-MV-10",
+      "vendor": "De Conte d. o. o.",
+      "ukupno": 2278148.62,
+      "predmet": "Radovi na rekonstrukciji i dogradnji školske zgrade Gimnazije i strukovne škole Jurje Dobr"
+    },
+    {
+      "evid": "2-23-VV",
+      "vendor": "RADNIK d.d.",
+      "ukupno": 8690234.05,
+      "predmet": "RADOVI NA DOGRADNJI DOMA ZA STARIJE OSOBE ALFREDO ŠTIGLIĆ, PULA"
+    },
+    {
+      "evid": "9-25-VV",
+      "vendor": "De Conte d. o. o.",
+      "ukupno": 8681123.53,
+      "predmet": "Radovi na rekonstrukciji i dogradnji školskih zgrada Osnovne škole Vladimira Gortana u Žmi"
+    },
+    {
+      "evid": "05-26-MV-16",
+      "vendor": "EKSPERT GRADNJA d.o.o.",
+      "ukupno": 2686132.16,
+      "predmet": "Radovi na izgradnji školske sportske dvorane Osnovne škole Vladimira Nazora Potpićan"
+    },
+    {
+      "evid": "5-24-VV",
+      "vendor": "De Conte d. o. o.",
+      "ukupno": 3424677.6,
+      "predmet": "Radovi na rekonstrukciji i dogradnji školske zgrade Osnovne škole Svetvinčenat"
+    },
+    {
+      "evid": "12-24-MV",
+      "vendor": "Zajed. ponud.: VLADIMIR GORTAN d. d. - nositelj, DOMUS PLUS d.o.o. - član",
+      "ukupno": 3814703.42,
+      "predmet": "Radovi izgradnje školske zgrade Talijanske osnovne škole Novigrad - Scuola elementare ital"
+    },
+    {
+      "evid": "21-24-MV",
+      "vendor": "De Conte d. o. o.",
+      "ukupno": 2903690.69,
+      "predmet": "Rekonstrukcija višestambene zgrade za medicinsko osoblje"
+    },
+    {
+      "evid": "11.3-25-VV",
+      "vendor": "BRIONI D.O.O.",
+      "ukupno": 578183.16,
+      "predmet": "Usluga prijevoza učenika za 3 osnovne škole osnivača Istarske županije za šk. god. 2025./2"
+    },
+    {
+      "evid": "9-25-VV",
+      "vendor": "De Conte d. o. o.",
+      "ukupno": 3929431.05,
+      "predmet": "Radovi na rekonstrukciji i dogradnji školskih zgrada Osnovne škole Vladimira Gortana u Žmi"
+    },
+    {
+      "evid": "14-24-MV",
+      "vendor": "De Conte d. o. o.",
+      "ukupno": 1297847.41,
+      "predmet": "Radovi adaptacije prostora Osnovne škole Vladimira Nazora Krnica"
+    }
+  ],
+  "moguce_cijepanje_isti_oib_cpv_mjesec_ge3": [
+    {
+      "oib": "47614296387",
+      "cpv": "71541000",
+      "mjesec": "2026-10",
+      "n": 3
+    },
+    {
+      "oib": "19819724166",
+      "cpv": "60130000",
+      "mjesec": "2026-08",
+      "n": 10
+    },
+    {
+      "oib": "00512645870",
+      "cpv": "60130000",
+      "mjesec": "2026-08",
+      "n": 3
+    },
+    {
+      "oib": "00512645870",
+      "cpv": "60130000",
+      "mjesec": "2025-09",
+      "n": 3
+    },
+    {
+      "oib": "19819724166",
+      "cpv": "60130000",
+      "mjesec": "2025-09",
+      "n": 10
+    }
+  ]
+}
