@@ -1,0 +1,635 @@
+{
+  "case_metadata": {
+    "case_id": "HR360-CASE-001",
+    "name": "Dosje Koromačno (Holcim Hrvatska d.o.o.)",
+    "location": "Koromačno, Općina Raša, Istarska županija",
+    "status": "AKTIVAN",
+    "generated": "2026-12-19",
+    "source_matrix": "docs/evidence/Evidence_Matrix_CANON_v2.csv",
+    "pilot_phase": "Istra 360 - Faza 1"
+  },
+  "entities": [
+    {
+      "name": "Holcim (Hrvatska) d.o.o.",
+      "role": "Operater postrojenja",
+      "risk_level": "VISOK"
+    },
+    {
+      "name": "Sekundar Usluge d.o.o.",
+      "role": "Povezani subjekt (većinsko vlasništvo po MO pismu)",
+      "risk_level": "VISOK",
+      "note": "TVRDNJA do verifikacije iz sudskog registra"
+    },
+    {
+      "name": "Kaštijun d.o.o.",
+      "role": "Ugovorni partner Sekundara",
+      "risk_level": "SREDNJI"
+    },
+    {
+      "name": "Općina Raša",
+      "role": "Nadležna JLS (PPUO)",
+      "risk_level": "NADZOR"
+    },
+    {
+      "name": "MZOZT",
+      "role": "Državne okolišne dozvole",
+      "risk_level": "NADZOR"
+    },
+    {
+      "name": "ZPUIŽ",
+      "role": "Prostorno uređenje (županija)",
+      "risk_level": "NADZOR"
+    },
+    {
+      "name": "Istarska županija",
+      "role": "Nadležna za Vanjski plan CZ (E-345/E-346)",
+      "risk_level": "NADZOR"
+    }
+  ],
+  "forensic_modules": {
+    "environmental": {
+      "iszz_station_id": 40,
+      "cems_source": "nzzjziz.hr/mjerenje/cems/",
+      "cems_raw_interval_min": 1,
+      "cems_public_interval_min": 15,
+      "alerts": [
+        {
+          "e_id": "E-335",
+          "date": "2026-12-17",
+          "max": {
+            "CO_mg_m3": 13021.2,
+            "NH3_mg_m3": 240.72,
+            "TOC_mg_m3": 64.83
+          },
+          "status": "FAKT",
+          "caveat": "mg/m3 != mg/Nm3; usporedba s GVE traži korekciju na normalne uvjete"
+        },
+        {
+          "e_id": "E-334",
+          "date": "2026-12-16",
+          "max": {
+            "CO_mg_m3": 5778.67,
+            "NH3_mg_m3": 303.09,
+            "TOC_mg_m3": 40.61
+          },
+          "status": "FAKT",
+          "caveat": "isto"
+        },
+        {
+          "e_id": "E-041",
+          "period": "2026-10-07/11",
+          "type": "nedostupnost polusatnih mjerenja",
+          "status": "TVRDNJA+NEGATIVAN NALAZ ARHIVE"
+        },
+        {
+          "e_id": "E-219",
+          "type": "46 negativnih satnih očitanja NO2",
+          "status": "FAKT (QA/QC)"
+        },
+        {
+          "e_id": "E-220",
+          "type": "17-satni sinkronizirani prekid svih kanala 24.10.2026.",
+          "status": "FAKT (QA/QC)"
+        }
+      ]
+    },
+    "financial": {
+      "eu_funding": [
+        {
+          "e_id": "E-015",
+          "program": "CINEA / Innovation Fund",
+          "grant_id": "101133120",
+          "amount_eur": 116926000,
+          "status": "FAKT"
+        },
+        {
+          "e_id": "E-030",
+          "program": "EEA Grants",
+          "project_id": "2023/363890",
+          "amount_eur": 1068624,
+          "status": "FAKT"
+        },
+        {
+          "e_id": "E-026",
+          "program": "OLAF prijava (irregularities)",
+          "amount_eur": 1068624,
+          "status": "POSLANO"
+        }
+      ],
+      "contracts_csv": "ugovori_istra.csv",
+      "amounts_detected_in_matrix": [
+        {
+          "e_id": "E-014",
+          "amounts_eur": [
+            8800000.0,
+            357500.0,
+            270000.0
+          ]
+        },
+        {
+          "e_id": "E-015",
+          "amounts_eur": [
+            116926000.0
+          ]
+        },
+        {
+          "e_id": "E-026",
+          "amounts_eur": [
+            1068624.0
+          ]
+        },
+        {
+          "e_id": "E-030",
+          "amounts_eur": [
+            1068624.0
+          ]
+        },
+        {
+          "e_id": "E-038",
+          "amounts_eur": [
+            6000000.0,
+            2000000.0
+          ]
+        },
+        {
+          "e_id": "E-043",
+          "amounts_eur": [
+            350000000.0,
+            117000000.0,
+            9000000.0
+          ]
+        },
+        {
+          "e_id": "E-045",
+          "amounts_eur": [
+            237000000.0
+          ]
+        },
+        {
+          "e_id": "E-164",
+          "amounts_eur": [
+            357500.0
+          ]
+        }
+      ]
+    },
+    "legal_administrative": {
+      "zppi_requests_in_case": 7,
+      "key_documents": [
+        {
+          "e_id": "E-342",
+          "tip": "Prostorni plan / Pravna analiza",
+          "institucija": "Općina Raša (PPUO Raša)",
+          "klasa_urbroj": "SN Općine Raša 12/11–7/25 (pročišćeni tekst)",
+          "status": "DOKUMENTIRANO",
+          "sha256": "db4f2433d0df1905e9eb318ca66a151f75f0c9de2837f1fdb1d022cbb0644d4b",
+          "lokacija": "docs/Prostorni-planovi/2026-07_V_ID_PPUO_Rasa_Sazetak_za_javnost.pdf",
+          "veza": "E-003; E-337; E-340"
+        },
+        {
+          "e_id": "E-343",
+          "tip": "Očitovanje / Prostorno uređenje",
+          "institucija": "Zavod za prostorno uređenje Istarske županije",
+          "klasa_urbroj": "KLASA 350-02/23-04/09; URBROJ 2163-20/1-26-5",
+          "status": "DOKUMENTIRANO (kros-referenca u Odluci)",
+          "sha256": null,
+          "lokacija": "docs/Prostorni-planovi/2026-03-02_ZPUIZ_ocitovanje_URBROJ_2163-20-1-26-5.pdf",
+          "veza": "E-003; E-342; E-344"
+        },
+        {
+          "e_id": "E-350",
+          "tip": "Pravni akt / Odluka",
+          "institucija": "Općina Raša / načelnik Leo Knapić",
+          "klasa_urbroj": "KLASA 024-02/26-01/14; URBROJ 2163-31-1-26-2",
+          "status": "DOKUMENTIRANO (službeni akt, rasa.hr)",
+          "sha256": null,
+          "lokacija": "docs/Pravni-akti/2026-04-03_ODLUKA_SPUO_PPUO_RASA.pdf",
+          "veza": "E-003; E-337; E-343"
+        },
+        {
+          "e_id": "E-340",
+          "tip": "ZPPI očitovanje / Koordinacija (R-005)",
+          "institucija": "NZZJZIŽ / Općina Raša / Istarska županija",
+          "klasa_urbroj": "R-005 (redaktirani paket, 6 PDF-ova)",
+          "status": "DOKUMENTIRANO",
+          "sha256": null,
+          "lokacija": "Privatna arhiva / Zajednička evidencija (R-005)",
+          "veza": "E-003; E-216; E-337; E-339"
+        },
+        {
+          "e_id": "E-341",
+          "tip": "Upravna obavijest / Financijsko jamstvo (R-006)",
+          "institucija": "MZOZT / FZOEU",
+          "klasa_urbroj": "R-006; HZ-2026-006; HZ-2026-008; P-08; P-09",
+          "status": "DOKUMENTIRANO",
+          "sha256": null,
+          "lokacija": "Privatna arhiva / Zajednička evidencija (R-006)",
+          "veza": "E-331"
+        }
+      ],
+      "active_deadlines": [
+        {
+          "e_id": "E-345",
+          "subject": "Vanjski plan CZ",
+          "body": "Istarska županija",
+          "deadline": "2027-01-02",
+          "status": "OTVORENO"
+        },
+        {
+          "e_id": "E-163",
+          "subject": "ZPPI Civilna zaštita (29.11.2026.)",
+          "body": "IŽ / Grad Labin / Ravnateljstvo CZ",
+          "deadline": "istekao",
+          "status": "OTVOREN"
+        }
+      ],
+      "link_rot_watch": [
+        {
+          "e_id": "E-332",
+          "note": "izvor 5portal id=60951 uklonjen; Wayback bez snimke; citat sekundaran"
+        }
+      ]
+    }
+  },
+  "evidence_index": [
+    {
+      "e_id": "E-003",
+      "tip": "Prostorni plan",
+      "institucija": "Općina Raša",
+      "klasa_urbroj": "",
+      "status": "DOKAZANO",
+      "sha256": null,
+      "lokacija": "Općina Raša; službeni PDF",
+      "veza": "docs/ZPPI-03/zahtjev-zppi-prostorni-plan-ubas-koromacno.md"
+    },
+    {
+      "e_id": "E-014",
+      "tip": "Sanacija",
+      "institucija": "FZOEU",
+      "klasa_urbroj": "",
+      "status": "DOKAZANO",
+      "sha256": null,
+      "lokacija": "FZOEU; službena stranica",
+      "veza": "docs/ZPPI-09/FZOEU (650 t big-bag).md"
+    },
+    {
+      "e_id": "E-015",
+      "tip": "EU financiranje",
+      "institucija": "Europska komisija / CINEA",
+      "klasa_urbroj": "101133120",
+      "status": "DOKAZANO",
+      "sha256": null,
+      "lokacija": "CINEA registar",
+      "veza": "docs/Forenzika/LNG_KRK_BAVARSKA_ANALIZA.md"
+    },
+    {
+      "e_id": "E-026",
+      "tip": "OLAF prijava",
+      "institucija": "OLAF (+ CC EPPO; EU Env; MZOZT; Sabor)",
+      "klasa_urbroj": "",
+      "status": "POSLANO",
+      "sha256": "3d744d9c6ea364d7fbfbc8092f8f3f730a65aec5b4a3c23a75d70b181ad3701c",
+      "lokacija": "docs/Slanje_Dokaza_09_10_2026/",
+      "veza": "docs/Slanje_Dokaza_09_10_2026/"
+    },
+    {
+      "e_id": "E-030",
+      "tip": "EU projekt",
+      "institucija": "EEA and Norway Grants",
+      "klasa_urbroj": "2023/363890 / HR-INNOVATION-0044",
+      "status": "DOKAZANO",
+      "sha256": null,
+      "lokacija": "EEA Grants registar",
+      "veza": "docs/Slanje_Dokaza_09_10_2026/"
+    },
+    {
+      "e_id": "E-038",
+      "tip": "Ugovori (javna nabava?)",
+      "institucija": "Sekundar Usluge d.o.o. ↔ Kaštijun",
+      "klasa_urbroj": "",
+      "status": "TVRDNJA (do verifikacije iz nabave)",
+      "sha256": null,
+      "lokacija": "MO pismo 12.10.2026.; EOJN provjera otvorena",
+      "veza": "docs/Forenzika/2026-10-13_MO_KOROMACNO_PISMO_ANALIZA.md"
+    },
+    {
+      "e_id": "E-042",
+      "tip": "Studija o utjecaju na okoliš - netehnički sažetak",
+      "institucija": "Holcim (Hrvatska) d.o.o. / EKONERG d.o.o. (I-03-1212)",
+      "klasa_urbroj": "",
+      "status": "FAKT (službeni dokument; javno objavljen)",
+      "sha256": null,
+      "lokacija": "https://mzozt.gov.hr/UserDocsImages//UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Puo//14_08_2026_Sažetak_tvornica_cementa_Koromačno.pdf ; SHA-256 431b0d03dfd76474f79f08450f2b8f57ae9000c963359f5c8fe8c6ff75ded146 ; evidence/MZOZT_Netehnicki_sazetak_Koromacno_14-08-2026.pdf",
+      "veza": "docs/Forenzika/2026-10-13_NETEHNICKI_SAZETAK_ANALIZA.md"
+    },
+    {
+      "e_id": "E-043",
+      "tip": "Medijski izvještaj s izjavom investitora",
+      "institucija": "Poslovni dnevnik (Marija Brnić)",
+      "klasa_urbroj": "",
+      "status": "FAKT (citirane izjave) + TVRDNJA (izjave Holcima; atribuirano)",
+      "sha256": null,
+      "lokacija": "https://www.poslovni.hr/hrvatska/holcim-premjestit-cemo-pogon-a-117-milijuna-od-eu-nece-propasti-4553185 ; SHA-256 bbba2847e8943afd02fdbc2054410c3d2ef9e992b0ff304c229998f84350948d ; evidence/Poslovni_2026-09-03_Holcim_premjestit_cemo_pogon.html",
+      "veza": "docs/Forenzika/2026-10-13_NETEHNICKI_SAZETAK_ANALIZA.md"
+    },
+    {
+      "e_id": "E-044",
+      "tip": "Postupak PUO - javna rasprava i obustava",
+      "institucija": "MZOZT / Istarska županija",
+      "klasa_urbroj": "",
+      "status": "FAKT (medijski izvještaj o službenim aktima) / OTVORENO: izvješće o tijeku javne rasprave + rješenje o obustavi (ZPPI)",
+      "sha256": null,
+      "lokacija": "https://istrain.hr/istrain/vijesti/6a9957914595d/preokret-u-koromacnu-holcim-povukao-zahtjev-otkazana-i-danasnja-javna-rasprava/vijest ; SHA-256 e817bfb043702a81564eba153e07875d32fb8fd294f4a51010c27b936de08902 ; evidence/IstraIN_2026-09-03_Holcim_povukao_zahtjev.html",
+      "veza": "docs/Forenzika/2026-10-13_NETEHNICKI_SAZETAK_ANALIZA.md"
+    },
+    {
+      "e_id": "E-045",
+      "tip": "Prezentacija (Info dan Inovacijskog fonda)",
+      "institucija": "MZOZT / Holcim Hrvatska",
+      "klasa_urbroj": "",
+      "status": "FAKT (sluzbena prezentacija na MZOZT Info danu)",
+      "sha256": null,
+      "lokacija": "https://mzozt.gov.hr/UserDocsImages//klimatske_aktivnosti/Inovacijski%20fond%20EU/info_dan/II_Info_dan_2024//KOdeCO_net_zero-iskustvo_prijave.pdf ; SHA-256 0cf0c29edaa7bcd4c979054f059972835faba05c639206771aab1c8bcf818200 ; evidence/KOdeCO_net_zero-iskustvo_prijave.pdf",
+      "veza": "docs/Forenzika/2026-10-14_DUBINSKA_PROVJERA_REGISTRI_I_STUDIJA.md"
+    },
+    {
+      "e_id": "E-163",
+      "tip": "ZPPI Zahtjev",
+      "institucija": "IŽ / Grad Labin / Ravnateljstvo CZ",
+      "klasa_urbroj": "",
+      "status": "POSLANO",
+      "sha256": null,
+      "lokacija": "Labin / Raša / IŽ",
+      "veza": "docs/ZPPI/Civilna_Zastita_Holcim_2026-11-29.pdf"
+    },
+    {
+      "e_id": "E-164",
+      "tip": "Odluka Vlade RH",
+      "institucija": "Vlada Republike Hrvatske",
+      "klasa_urbroj": "022-03/26-04/400; 50301-05/31-26-3",
+      "status": "FAKT (izvorni akt)",
+      "sha256": "A15593E7FF7227BA49791DD74FBF28487D78252B0311193EE932EA8D59977B3F",
+      "lokacija": "Gospić",
+      "veza": "docs/zppi_fzoeu/01 Odluka_vlade_rh.pdf"
+    },
+    {
+      "e_id": "E-169",
+      "tip": "Odluka o poništenju JN",
+      "institucija": "Fond za zaštitu okoliša i energetsku učinkovitost",
+      "klasa_urbroj": "406-07/26-03/7; 563-10/61-26-50",
+      "status": "FAKT (izvorni akt)",
+      "sha256": "26EFF1E1911F8178A3DF8E5514F6C971BC34C96906CADBC88F3C235B47BC2C34",
+      "lokacija": "Gospić / Zagreb",
+      "veza": "docs/zppi_fzoeu/03 ODLUKA O PONIŠTENJU GOSPIĆ- faza 2.pdf"
+    },
+    {
+      "e_id": "E-216",
+      "tip": "ZPPI očitovanje — Ispostava Labin",
+      "institucija": "docs/evidence/RE_ __Predmet___ Zahtjev za pristup informacijama – zdravstveni pokazatelji Ispostave Labin 2026-12-18T02_18_42+01_00.eml",
+      "klasa_urbroj": "",
+      "status": "",
+      "sha256": null,
+      "lokacija": "",
+      "veza": ""
+    },
+    {
+      "e_id": "E-217",
+      "tip": "Agregirana vremenska serija Labinština",
+      "institucija": "data/mohorovic_iozs_final.json",
+      "klasa_urbroj": "542947ff53f9dff28fd09c76080936cf83b12beefd613e581799595f3e0ce1b6",
+      "status": "",
+      "sha256": null,
+      "lokacija": "",
+      "veza": ""
+    },
+    {
+      "e_id": "E-219",
+      "tip": "ISZZ (id=40) / Mobilna",
+      "institucija": "CO satna analiza Koromačno",
+      "klasa_urbroj": "data/CO_KOROMACNO_E215_ANALIZA.json",
+      "status": "DOKUMENTIRANO",
+      "sha256": null,
+      "lokacija": "cfc9b347827e2d817377e858837d0f7674782cfd80e40deb0e1f36a62de7b15c",
+      "veza": ""
+    },
+    {
+      "e_id": "E-220",
+      "tip": "ISZZ (id=40) + Mobilna",
+      "institucija": "QA/QC analiza svih kanala Koromačno",
+      "klasa_urbroj": "data/ISZZ_KOROMACNO_SVI_POLUTANTI_QAQC.json",
+      "status": "DOKUMENTIRANO",
+      "sha256": null,
+      "lokacija": "a96e2ee91952a6b354b8ca85a8472b178b4f769225178762be4aded733ce78d0",
+      "veza": ""
+    },
+    {
+      "e_id": "E-221",
+      "tip": "NZZJZIŽ + DZS (2025)",
+      "institucija": "Standardizirane stope Labinština vs IŽ",
+      "klasa_urbroj": "data/STOPE_LABINSTINA_VS_IZ.json",
+      "status": "DOKUMENTIRANO",
+      "sha256": null,
+      "lokacija": "5fc115740c5cd546b7e6c5a319330c7753effc22689967a793b68802afcf225c",
+      "veza": ""
+    },
+    {
+      "e_id": "E-332",
+      "tip": "Izjava",
+      "institucija": "Općina Raša / Leo Knapić",
+      "klasa_urbroj": "",
+      "status": "TVRDNJA (link-rot; bez arhive)",
+      "sha256": null,
+      "lokacija": "docs/Mediji/2026-11-03_KNAPIC_IZJAVA.md",
+      "veza": "E-333; E-343\"E-333"
+    },
+    {
+      "e_id": "E-333",
+      "tip": "Izjava",
+      "institucija": "Općina Raša / Leo Knapić",
+      "klasa_urbroj": "",
+      "status": "TVRDNJA (atribuirano; živi izvor)",
+      "sha256": null,
+      "lokacija": "docs/Mediji/2026-11-19_KNAPIC_IZJAVA_arhiva.html",
+      "veza": "E-332"
+    },
+    {
+      "e_id": "E-334",
+      "tip": "Emisije (CEMS)",
+      "institucija": "NZJZ Istarske županije",
+      "klasa_urbroj": "",
+      "status": "FAKT (javno dostupni podaci)",
+      "sha256": null,
+      "lokacija": "docs/CEMS/2026-12-16_CEMS.csv",
+      "veza": ""
+    },
+    {
+      "e_id": "E-335",
+      "tip": "Emisije (CEMS)",
+      "institucija": "NZJZ Istarske županije",
+      "klasa_urbroj": "",
+      "status": "FAKT (javno dostupni podaci)",
+      "sha256": null,
+      "lokacija": "docs/CEMS/2026-12-17_CEMS.csv",
+      "veza": ""
+    },
+    {
+      "e_id": "E-336",
+      "tip": "Ostavka",
+      "institucija": "Općina Raša / Leo Knapić",
+      "klasa_urbroj": "",
+      "status": "FAKT (medijski izvještaj)",
+      "sha256": null,
+      "lokacija": "docs/Mediji/2026-10-08_KNAPIC_ODLASKA.md",
+      "veza": ""
+    },
+    {
+      "e_id": "E-337",
+      "tip": "Pravni akt (EU)",
+      "institucija": "Europski parlament i Vijeće EU",
+      "klasa_urbroj": "Direktiva 2001/42/EZ (Prilog II.)",
+      "status": "FAKT (važeći pravni izvor EU)",
+      "sha256": null,
+      "lokacija": "EUR-Lex 32001L0042",
+      "veza": "E-003; E-216"
+    },
+    {
+      "e_id": "E-338",
+      "tip": "Forenzička analiza / Registar",
+      "institucija": "EKONERG d.o.o. / MZOZT",
+      "klasa_urbroj": "OIB 71690188016; UP/I-351-02/24-08/8",
+      "status": "DOKUMENTIRANO",
+      "sha256": "881bdfb36e6fc2172e61e32b8d6cf8ec8c35e135ef67eeb3e34aca3e19f0f4b2",
+      "lokacija": "docs/Analize/2026-12-18_EKONERG_POSLOVNE_VEZE.md",
+      "veza": "E-042; E-053; E-055; E-056; E-059"
+    },
+    {
+      "e_id": "E-339",
+      "tip": "Forenzička revizija / Zdravstvo",
+      "institucija": "NZZJZIŽ / HZJZ / Istarska županija",
+      "klasa_urbroj": "Plan za zdravlje IŽ 2025.-2027. (10.12.2024.)",
+      "status": "DOKUMENTIRANO",
+      "sha256": "4e451dfe7658b8c287eb7c1f0cd84dddc7d50cc1d86aa2732ca3f2c4ca2e269d",
+      "lokacija": "docs/Analize/2026-12-18_DETALJNA_REVIZIJA_ZDRAVSTVENOG_STANJA_LABINSTINE.pdf",
+      "veza": "E-003; E-216; E-217; E-221; E-337"
+    },
+    {
+      "e_id": "E-340",
+      "tip": "ZPPI očitovanje / Koordinacija (R-005)",
+      "institucija": "NZZJZIŽ / Općina Raša / Istarska županija",
+      "klasa_urbroj": "R-005 (redaktirani paket, 6 PDF-ova)",
+      "status": "DOKUMENTIRANO",
+      "sha256": null,
+      "lokacija": "Privatna arhiva / Zajednička evidencija (R-005)",
+      "veza": "E-003; E-216; E-337; E-339"
+    },
+    {
+      "e_id": "E-341",
+      "tip": "Upravna obavijest / Financijsko jamstvo (R-006)",
+      "institucija": "MZOZT / FZOEU",
+      "klasa_urbroj": "R-006; HZ-2026-006; HZ-2026-008; P-08; P-09",
+      "status": "DOKUMENTIRANO",
+      "sha256": null,
+      "lokacija": "Privatna arhiva / Zajednička evidencija (R-006)",
+      "veza": "E-331"
+    },
+    {
+      "e_id": "E-342",
+      "tip": "Prostorni plan / Pravna analiza",
+      "institucija": "Općina Raša (PPUO Raša)",
+      "klasa_urbroj": "SN Općine Raša 12/11–7/25 (pročišćeni tekst)",
+      "status": "DOKUMENTIRANO",
+      "sha256": "db4f2433d0df1905e9eb318ca66a151f75f0c9de2837f1fdb1d022cbb0644d4b",
+      "lokacija": "docs/Prostorni-planovi/2026-07_V_ID_PPUO_Rasa_Sazetak_za_javnost.pdf",
+      "veza": "E-003; E-337; E-340"
+    },
+    {
+      "e_id": "E-343",
+      "tip": "Očitovanje / Prostorno uređenje",
+      "institucija": "Zavod za prostorno uređenje Istarske županije",
+      "klasa_urbroj": "KLASA 350-02/23-04/09; URBROJ 2163-20/1-26-5",
+      "status": "DOKUMENTIRANO (kros-referenca u Odluci)",
+      "sha256": null,
+      "lokacija": "docs/Prostorni-planovi/2026-03-02_ZPUIZ_ocitovanje_URBROJ_2163-20-1-26-5.pdf",
+      "veza": "E-003; E-342; E-344"
+    },
+    {
+      "e_id": "E-344",
+      "tip": "Podnesak / Javna rasprava (Poslano)",
+      "institucija": "Općina Raša (Načelnik i Općinsko vijeće)",
+      "klasa_urbroj": "protokol@rasa.hr (V. ID PPUO Raša)",
+      "status": "POSLANO",
+      "sha256": "9ea95938f66634174664abc62427c5c2c349f08d82e723850dd858f1e4354aa2",
+      "lokacija": "docs/Pravni-akti/2026-12-18_PODNESAK_PPUO_RASA_POSLANO.pdf",
+      "veza": "E-003; E-337; E-339; E-340; E-342; E-343"
+    },
+    {
+      "e_id": "E-345",
+      "tip": "ZPPI odgovor / Ustupanje",
+      "institucija": "Zavod za prostorno uređenje Istarske županije",
+      "klasa_urbroj": "KLASA 008-01/26-02/00002; URBROJ 2163-20/1-26-3",
+      "status": "DOKUMENTIRANO",
+      "sha256": "41A851B9F9900C3BCFCC689A8352231B7BF9DFC00172BE1D77BA153FE6D60B0B",
+      "lokacija": "docs/evidence/ZPPI-odgovori-2026-12-18/obavijest o ustupanju zahtjeva- dostavlja se.pdf",
+      "veza": "E-163"
+    },
+    {
+      "e_id": "E-346",
+      "tip": "ZPPI ustupanje / IŽ nadležnost",
+      "institucija": "ZPUIŽ → Istarska županija (Kabinet župana, n/p Ljiljana Skilić)",
+      "klasa_urbroj": "KLASA 008-01/26-02/00002; URBROJ 2163-20/1-26-2",
+      "status": "DOKUMENTIRANO",
+      "sha256": "C678CFFC1FDD5AB2FC19CD98AFD1BB0C31EAEB88D94CE05765E170429C0DC930",
+      "lokacija": "docs/evidence/ZPPI-odgovori-2026-12-18/ustupanje zahtjeva.pdf",
+      "veza": "E-163"
+    },
+    {
+      "e_id": "E-347",
+      "tip": "ZPPI primitak / E-mail dokaz",
+      "institucija": "ZPUIŽ → podnositelj",
+      "klasa_urbroj": "KLASA 008-01/26-02/00002; URBROJ 2163-20/1-26-3",
+      "status": "DOKUMENTIRANO",
+      "sha256": "40F91093BDA7B696261B2FEE8F8BA25CC30D5F2BFE63E5F27BB26471BFC1136D",
+      "lokacija": "docs/evidence/ZPPI-odgovori-2026-12-18/ZAHTJEV ZA PRISTUP INFORMACIJAMA – ustupa se 2026-12-18T14_29_14+01_00.eml",
+      "veza": "E-163; E-344"
+    },
+    {
+      "e_id": "E-348",
+      "tip": "ZPPI primitak / E-mail dokaz",
+      "institucija": "ZPUIŽ → podnositelj",
+      "klasa_urbroj": "KLASA 008-01/26-02/00002; URBROJ 2163-20/1-26-3",
+      "status": "DOKUMENTIRANO",
+      "sha256": "A85007FBAD431281E946181B529DCBCAB72B010B52E6FD6D8C5C844443F5EF61",
+      "lokacija": "docs/evidence/ZPPI-odgovori-2026-12-18/RE_ PREDMET_ ZAHTJEV ZA PRISTUP INFORMACIJAMA – Vanjski plan zaštite i spašavanja za Holcim Koromačno (tijelo nadležno za usvajanje) 2026-12-18T14_35_21+01_00.eml",
+      "veza": "E-163; E-344"
+    },
+    {
+      "e_id": "E-349",
+      "tip": "Dopuna podneska / Dokaz slanja",
+      "institucija": "Općina Raša (protokol@rasa.hr)",
+      "klasa_urbroj": "—",
+      "status": "POSLANO (dokaz slanja)",
+      "sha256": "6FF8C66E07306683486C0660DC6F9B90C56254363E65C7AFA6D2880D33C65097",
+      "lokacija": "docs/evidence/ZPPI-odgovori-2026-12-18/Dopuna_Rasa_2026-12-19.eml",
+      "veza": "E-163; E-344; E-345"
+    },
+    {
+      "e_id": "E-350",
+      "tip": "Pravni akt / Odluka",
+      "institucija": "Općina Raša / načelnik Leo Knapić",
+      "klasa_urbroj": "KLASA 024-02/26-01/14; URBROJ 2163-31-1-26-2",
+      "status": "DOKUMENTIRANO (službeni akt, rasa.hr)",
+      "sha256": null,
+      "lokacija": "docs/Pravni-akti/2026-04-03_ODLUKA_SPUO_PPUO_RASA.pdf",
+      "veza": "E-003; E-337; E-343"
+    }
+  ],
+  "semafor_status": {
+    "overall": "ŽUTO",
+    "reasons": [
+      "CEMS: mg/m3 vs mg/Nm3 korekcija neprovedena (E-334/E-335)",
+      "E-163 otvoren; IŽ rok ~02.01.2027.",
+      "E-332 link-rot bez arhive",
+      "E-038 ugovori Sekundar/Kaštijun bez EOJN verifikacije"
+    ]
+  }
+}
