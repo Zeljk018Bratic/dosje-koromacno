@@ -412,4 +412,4 @@ E-372	2026-12-22		Analiza / PPUO RaÅ¡a pravna osnova	Vlastiti rad (Dosje KoromaÄ
 - docs/pravni-akti/VUS_Usz-2061_2023-4_presuda.pdf: AB227C1E6D62FB80F68617E1711E7D36A8C32D0BA28FB90A8AF1290911D53E9C` (367 redaka, zadnji ID: `E-372`, bez duplikata)
 - `docs/Zalbe-Povjereniku/R-008_manifest.json`: `1EC6F746C22644334280D4F2127C8CB756F534861B7DF9D87B16EA4BE5A63F09`
 -----------------------------------------------------------------------------------------------------------
-
+- docs/evidence/E-353_Dopuna_2026-12-22_poslano.eml: 7AA6B3E72205F0DDB10F044337F4A496A3CE4A4B79EF7DBD7A98FA2EBC7453A8
