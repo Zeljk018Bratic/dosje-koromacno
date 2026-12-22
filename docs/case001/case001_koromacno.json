@@ -440,7 +440,7 @@
       "status": "TVRDNJA (link-rot; bez arhive)",
       "sha256": null,
       "lokacija": "docs/Mediji/2026-11-03_KNAPIC_IZJAVA.md",
-      "veza": "E-333; E-343\"E-333"
+      "veza": "E-333; E-343"
     },
     {
       "e_id": "E-333",
@@ -449,7 +449,7 @@
       "klasa_urbroj": "",
       "status": "TVRDNJA (atribuirano; živi izvor)",
       "sha256": null,
-      "lokacija": "docs/Mediji/2026-11-19_KNAPIC_IZJAVA_arhiva.html",
+      "lokacija": "docs/Mediji/2026-11-19_KNAPIC_IZJAVA.md",
       "veza": "E-332"
     },
     {
