@@ -1,0 +1,109 @@
+Return-Path: <no-reply@dirh.hr>
+X-Original-To: dosje.koromacno@proton.me
+Delivered-To: dosje.koromacno@proton.me
+Received: from mx1.dirh.hr (mx1.dirh.hr [195.29.185.177]) (using TLSv1.2 with cipher
+ ECDHE-RSA-AES256-GCM-SHA384 (256/256 bits)) (No client certificate requested) by
+ mailin050.protonmail.ch (Postfix) with ESMTPS id 4jtt1N34gWz90 for
+ <dosje.koromacno@proton.me>; Tue, 22 Dec 2026 11:19:04 +0000 (UTC)
+Received: from localhost by mx1.dirh.hr;
+  22 Dec 2026 12:18:58 +0100
+Authentication-Results: mail.protonmail.ch; dmarc=pass (p=quarantine dis=none)
+ header.from=dirh.hr
+Authentication-Results: mail.protonmail.ch; spf=pass smtp.mailfrom=dirh.hr
+Authentication-Results: mail.protonmail.ch; arc=none smtp.remote-ip=195.29.185.177
+Authentication-Results: mail.protonmail.ch; dkim=pass (2048-bit key) header.d=dirh.hr
+ header.i=@dirh.hr header.b="PSlJgT++"
+Dkim-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+  d=dirh.hr; i=@dirh.hr; q=dns/txt; s=selector1;
+  t=1797938344; x=1829474344;
+  h=date:to:from:content-transfer-encoding:subject:
+   message-id;
+  bh=VeAy+rGkHTuDfoDbOp4mIZHv12ZE7CtirTbDl0z0mog=;
+  b=PSlJgT++DnJ0zHtRgpGKwh14EIC4tSMIpujME1KQTRdYY8pNk7rOELNV
+   edFZNW5iqkDUDL1kVulifTrxohsISGVxXb8try0udfDqBUQ+kwN3VGR+Z
+   wgZgdszF69NXvuGZXKFZz10m/NmafFe9QJEGAZD+YYt4gUZ5zzqEi4wun
+   Hn8B6JNhY8PUFKf5muLu9jH7xZPFLR2Fq0u/qUbR7CSYoU4KeAHLIarUZ
+   v7GjRDVf9S/GmqbQeT5H6vxPXU6t0i20Gri1IZEZIfJ9LmLONlepV+0vr
+   bxSJLQqf5aAt3Q5uOLa5qLT2xc1DdI3Nygbj0aQIubTwRhdsh7jXOSVsJ
+   g==;
+Message-Id: <fc8a9a$9lqrg@mail-106101.protonmail.ch>
+Date: 22 Dec 2026 12:18:58 +0100
+To: dosje.koromacno@proton.me
+From: <no-reply@dirh.hr>
+Content-Type: multipart/mixed;boundary=---------------------fbbefa179ac0e606eddf08ba552c3db9
+Content-Transfer-Encoding: quoted-printable
+Subject: =?utf-8?Q?Predmet:_Zahtjev_za_dostavu_dokumentacije_i_inspekcijsko_o=C4=8Ditovanje_=E2=80=93_Holcim_Koroma=C4=8Dno_(godi=C5=A1nja_mjerenja_2026.,_CEMS_16.=E2=80=9317._12._2026.,_rokovi_pokusnog_rada_i_=C4=8Dl._138._Uredbe_NN_42/21)?=
+X-Pm-Spam: 0yezJI6cihyJeYR3pi42biOpJJvbmsCIeI1msjN3X3blJp7IjSlBITQ0iz0iOCNiwJPU
+ FQF9RUVkEUNUSUSO9owIjSCJLUIy6uETLTMsE9kIl1WJZZ91pvZmbjI7pBSIli0QTOsnih1Wa2ZfVF
+ tbm6SIZIhmzjFGd1am95laW13RXbVmk1B3XzXwIYxMj4DIMIwiipFWbFbz8JfcHkW9bZwWitJiOWYs
+ lByM3yS0LMID2xUDMSMw5IsdChm1IaxWfyB3M3XyBIib2sjAOI1mh0xWaXZ0hVtX2kmVYZlGut91Z2
+ blRI6bCumlIdZGs0F2b2L11RpbHuGlbZV3hl1CbSNz1FsbWsCIbIBnfhB3cSb6I4wMCyDIMMEj44ED
+ NzM3AAyNj2DANLJCwwN3XWYf1FzYm6SIZM4CwyIDMjM4EE4ND3zAMNAjy2ADNCLwJN3X3jXRaa9F0w
+ 91bGazlluaG6yIZM4CwxIDMDOxUQyNT1DANNgz0sMTMnI1J9ubllW1YIojisxWYWLlZR1YXzmVcLBX
+ 13N3XXajRJ9aCsX0fINnyiQWaiO2IJhYjhWNNYEW1zEmZGM3QkwZD5DcNMkDifX0=
+X-Pm-Origin: external
+X-Pm-Transfer-Encryption: TLSv1.2 with cipher ECDHE-RSA-AES256-GCM-SHA384 (256/256 bits)
+X-Pm-Content-Encryption: on-delivery
+X-Pm-Spamscore: 0
+X-Pm-Spam-Action: inbox
+Mime-Version: 1.0
+
+-----------------------fbbefa179ac0e606eddf08ba552c3db9
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain;charset=utf-8
+
+Po=C5=A1tovani,
+
+potvr=C4=91ujemo primitak va=C5=A1e elektroni=C4=8Dke poruke.
+
+S po=C5=A1tovanjem,
+________________________________________
+Pisarnica
+
+
+=C5=A0ubi=C4=87eva 29
+HR =E2=80=93 10000 Zagreb
+
+web      https://dirh.gov.hr
+
+
+PRAVNA NAPOMENA: Ova elektroni=C4=8Dka po=C5=A1ta (sa svim pripadaju=C4=87=
+im prilozima) namijenjena je isklju=C4=8Divo nazna=C4=8Denom primatelju/pr=
+imateljima. Ako Vi niste nazna=C4=8Deni primatelj i ovu ste po=C5=A1tu pri=
+mili pogre=C5=A1kom, molimo Vas, bez odlaganja o tome obavijestite po=C5=A1=
+iljatelja, te izbri=C5=A1ete izvornu po=C5=A1tu i priloge bez umno=C5=BEa=
+vanja, distribucije i preno=C5=A1enja sadr=C5=BEaja bilo kojoj osobi ili o=
+rganizaciji. Neovla=C5=A1tena uporaba, objavljivanje, pohranjivanje i umno=
+=C5=BEavanje sadr=C5=BEaja elektroni=C4=8Dke po=C5=A1te strogo su zabranje=
+ni.
+Sadr=C5=BEaj, stavovi i mi=C5=A1ljenja izra=C5=BEeni u ovoj elektroni=C4=8D=
+koj po=C5=A1ti ne predstavljaju nu=C5=BEno stavove Dr=C5=BEavnog inspekto=
+rata.
+Prijenos elektroni=C4=8Dke po=C5=A1te ne garantira da su sadr=C5=BEane inf=
+ormacije sigurne ili bez pogre=C5=A1aka s obzirom da elektroni=C4=8Dke inf=
+ormacije mogu kasniti ili biti nepotpune, da se mogu presretati, o=C5=A1te=
+titi, izgubiti ili sadr=C5=BEavati viruse. Dr=C5=BEavni inspektorat odbacu=
+je svaku odgovornost za eventualnu =C5=A1tetu nastalu primitkom i/ili kori=
+=C5=A1tenjem ove poruke kao i priloga sadr=C5=BEanih u ovoj poruci.
+Razmislite o utjecaju na okoli=C5=A1 prije ispisa ove elektroni=C4=8Dke po=
+=C5=A1te i/ili dokumenata u privitku.
+
+LEGAL DISCLAIMER: This email (with any attachments) is intended for the at=
+tention of the addressee(s) only. If you are not the intended recipient, p=
+lease inform the sender straight away before deleting the message without =
+copying, distributing or disclosing its contents to any other person or or=
+ganisation. Unauthorised use, disclosure, storage or copying is not permit=
+ted.
+Any views or opinions expressed in this e-mail do not necessarily reflect =
+the State Inspectorate policy.
+E-mail transmission cannot be guaranteed to be secure or error-free as inf=
+ormation could be intercepted, corrupted, lost, destroyed, arrive late or =
+incomplete, or contain viruses. State Inspectorate therefore does not acce=
+pt liability for any errors or omissions in the contents of this message, =
+which arise as a result of e-mail transmission.
+Please consider the environment before printing this email and/or any atta=
+chments.
+
+
+
+-----------------------fbbefa179ac0e606eddf08ba552c3db9--
