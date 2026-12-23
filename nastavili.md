@@ -1,5 +1,57 @@
 ﻿# DOSJE KOROMAČNO — MASTER INDEX
 
+ ---
+## F) Nadogradnja matrice dokaza (presjek 23.12.2026. · E-178 do E-372)
+
+### 1. Središnja pravna linija — Prostorni plan, presuda VUS RH i ništavost dozvola (`E-342`–`E-344`, `E-350`–`E-363`, `E-368`, `E-372`)
+- **Pravomoćna presuda VUS RH `Usž-2061/2023-4` (`E-351`):** Visoki upravni sud poništio je dozvolu za oporabu otpada u tvornici vapna (Drniš) utvrdivši da je prostornoplanska usklađenost kumulativni uvjet, da pogon mora biti planiran za gospodarenje otpadom te da ranije dozvole **ne daju stečena prava** mimo prostornog plana.
+- **Županijska podloga — PPIŽ (`E-363`):** Verificiran izvornik Prostornog plana Istarske županije (`SN IŽ 14/2016`, str. 124, čl. 151. st. 2. i 3.) — oporaba otpada moguća je u industrijskim postrojenjima, ali se **lokacije građevina za obradu/oporabu otpada izričito određuju u prostornim planovima uređenja gradova i općina (PPUO)**.
+- **Neusklađenost s PPUO Općine Raša (`E-342`, `E-352`, `E-368`, `E-372`):** U važećem PPUO-u Raša zona Koromačno ima namjenu **I1 (proizvodna, 23,48 ha)** gdje je dopušteno isključivo skladištenje, dok je gospodarenje otpadom usmjereno u zonu **K3 Most Raša**, uz zabranu gradnje u 100 m ZOP-a. Na temelju toga je **19.12.2026. poslan zahtjev MZOZT-u i DIRH-u (`E-353`)** za upravni/inspekcijski nadzor i oglašavanje ništavima svih dozvola (`R1/R5/R13`) izdanih Holcimu od 2015. nadalje.
+- **SPUO lanac i ZPUIŽ spis (`E-178`–`E-182`, `E-343`, `E-350`, `E-355`–`E-361`):**
+  - Verificirani izvornici mišljenja UO za održivi razvoj IŽ od 04.11.2025. (`KLASA 350-03/25-01/398`, `E-178`) i mišljenja JU Natura Histrica od 11.02.2026. (`KLASA 350-02/26-01/4`, `E-180`) kojim se značajan negativan utjecaj na okoliš i ekološku mrežu (`HR2001334 Poluotok Ubaš` ~1,5 km) **ne može isključiti**.
+  - Pribavljen cjeloviti spis ZPUIŽ-a (`2023.–2026.`): početni stav `URBROJ 2163-20-01/2-23-02` (`E-355`, čl. 103. PPIŽ — zabrana širenja GP prema eksploatacijskom polju <500 m), upozorenje od 02.03.2026. (`URBROJ 2163-20/1-26-5`, `E-343`), požurnice (`-6`, `-8`, CD `02.09.`) te konačno mišljenje od 07.09.2026. (`URBROJ 2163-20/1-26-12`, `E-360`) koje utvrđuje neusklađenost isključivo za Brovinje, dok ranija upozorenja za Koromačno izostaju.
+  - Odluka načelnika Općine Raša od 03.04.2026. (`KLASA 024-02/26-01/14`, `E-350`) o neprovođenju SPUO-a donesena unatoč suprotnom mišljenju JU Natura Histrica. Nakon ostavke načelnika u prosincu 2026., Općinsko vijeće Raše u siječnju 2027. može izričito zabraniti nove zahvate u PPUO-u (`E-372`).
+
+### 2. Mjerenja emisija, živa (Hg), ISZZ i rješenja MZOZT-a (`E-198`–`E-215`, `E-219`–`E-220`, `E-314`–`E-331`, `E-334`–`E-335`)
+- **Paket `OD_holcim` (`E-314`–`E-330`):** Pohranjena rješenja MZOZT-a (`2014., 2018., 2021., 2022., 2024.`), odgovor MZOZT-a od 10.12.2026. (`E-317`) te 9 privitaka o dnevnim mjerenjima žive (`Hg`), kvarovima i servisima mjernih uređaja (`27.03.`, `15.05.` i `29.07.2026.`), izvješćima `I-533-13-26` i `I-576-13-26` te očitovanju Holcima.
+- **Sirovi ISZZ podaci (`E-199`–`E-215`) i QA/QC (`E-219`, `E-220`):** Pohranjene sve satne `.xls` serije za postaju Koromačno (`ID=40`, `NO₂`, `O₃`, `PM10`, `PM2.5`, `SO₂`, `CO`) od 06.10. do 16.12.2026.; potvrđeno 0 prekoračenja 8-satne GV za `CO`, ali zabilježeno 46 negativnih sati `NO₂` (do `-0,552 µg/m³`), odstupanje mobilne stanice naspram ISZZ-a (`+208 %`) te 17-satni prekid 24.10.2026.
+- **Polusatna CEMS očitanja NZJZ-a (`E-334`, `E-335`):** Zabilježeni vršni ispadi na ispustu Z1 — 16.12.2026. (`CO` max `5.778,67 mg/m³`, `NH₃` `303,09 mg/m³`, `TOC` `40,61 mg/m³`) i 17.12.2026. (`CO` max `13.021,20 mg/m³`, `NH₃` `240,72 mg/m³`, `TOC` `64,83 mg/m³`), uz obveznu ogradu o konverziji `mg/m³` u `mg/Nm³`.
+
+### 3. Zdravstvo, vodni resursi, sanacija Gospić i ovlaštenici (`E-183`, `E-216`–`E-218`, `E-221`, `E-331`, `E-337`–`E-340`, `E-362`)
+- **Zdravstvena revizija Labinštine (`E-216`–`E-218`, `E-221`, `E-339`, `E-340`):** Dokumentirano da Labinština čini ~10,1 % stanovništva IŽ (`20.749` st.), ali nosi **31,0 %** ispisanih u stacionarima IDZ-a u 2025. (`15,23/1.000` st.), šestogodišnji prosjek stacionara `29,48 %` (`2020.–2025.`), registrirani invaliditet u Raši **15,5 % (2023.)** i **14,8 % (2024.)**, vitalni deficit `-2.391` (`2000.–2019.`) te studije Buterin 2022., Jakovljević 2022. (`PAH`) i Medunić 2021. (`selen`). NZZJZIŽ (`E-340`) potvrdio da nedostavljanje mišljenja ne znači pozitivnu zdravstvenu ocjenu.
+- **Podzemne vode i PFAS (`E-362`):** Revizija hidrogeološkog sliva `JKGN-02 Središnja Istra` (`1.717 km²`, 77 % ranjivost) i III. zone sanitarne zaštite Blaž (`~7,3 km`), uz inicijativu za neovisnu hidrogeološku studiju (Direktiva 2020/2184: `0,10 µg/l` za zbroj 20 PFAS-a, `0,50 µg/l` ukupni PFAS).
+- **Sanacija Gospić (`E-183`, `E-331`):** FZOEU 08.12.2026. potvrdio da ugovor još nije potpisan, odabrana zajednica ponuditelja (`SAUBERMACHER-TS + C.I.A.K. + KEMIS-TERMOCLEAN + KEMOKOP`) s odredištima zbrinjavanja u DE, AT, BE, HU, FR, dok je Faza 3 (`PPK Velebit`) u pregovaračkom postupku bez prethodne objave.
+- **Poslovne veze EKONERG-a (`E-338`):** Dokumentirana uloga ovlaštenika u projektima Holcim KOdeCO, Gospić, TE Plomin i Rockwool.
+
+### 4. Civilna zaštita, ZPPI zahtjevi i žalbe Povjerenici za informiranje (`E-184`–`E-197`, `E-341`, `E-345`–`E-349`, `E-364`–`E-371`)
+- **Civilna zaštita i Vanjski plan (`E-187`, `E-192`–`E-197`, `E-345`–`E-349`):** Grad Labin 14.12.2026. potvrdio da je Vanjski plan za Holcim usvojila Istarska županija, provedbu vodi Općina Raša, a Labin je samo izvor interventnih snaga. ZPUIŽ je 18.12.2026. (`URBROJ 2163-20/1-26-2`) službeno ustupio zahtjev Istarskoj županiji kao nadležnom tijelu.
+- **Ukupni status ZPPI-ja i žalbi (`E-371` / `R-008`):** Evidentirano **33 ZPPI zahtjeva** i **15 žalbi Povjerenici za informiranje** (ispravci 6 žalbi odrađeni 19.12.2026. pod oznakama FZOEU `1895/1896`, Raša `1897`, Kaštijun `1898`, NZJZ SDŽ `1899`; 5 novih žalbi + 1 dopuna poslano 22.12.2026.):
+  - `E-364` (`HZ-2026-018`, MZOZT): `QAL2/AST` izvješća AMS-a `2023.–2025.`
+  - `E-365` (`HZ-2026-021`, MZOZT): nalazi dioksina i furana (`PCDD/PCDF`) `2025.–2026.`
+  - `E-366` (`HZ-2026-022`, MINGO): uvrštenje `KOdeCO`-a na Listu strateških projekata i izvješća Operativne skupine.
+  - `E-367` (`HZ-2026-023`, Općina Raša): dopis MINGO-a o `KOdeCO`-u i tekstualne odredbe V. izmjena PPUO-a.
+  - `E-369` (`HZ-2026-025`, JU Natura Histrica): mišljenje NH `KLASA 350-02/26-01/4` i monitoring `HR2001334`.
+  - `E-370` (`HZ-2026-019 / P-32`, Općina Raša): **dopuna postojeće žalbe P-32** za prekid mjerenja žive (`19.11.–04.12.2025.`).
+
+---
+
+## G) Ažurirani sljedeći koraci (nakon 23.12.2026.)
+
+1. **Sanacija i čišćenje matrice `Evidence_Matrix_CANON_v2.csv`:**
+   - Ukloniti ne-dokazne stavke iz matrice i s diska: privremenu lock datoteku **`E-232`** (`.~lock...xlsx#`), stare logove/backupove (**`E-246`, `E-251`, `E-252`**) te označiti/spojiti čiste duplikate (**`E-234`**, **`E-240`**, **`E-319`**, **`E-354`**).
+   - Ispraviti pomaknute stupce u redovima **`E-216`–`E-331`** kako bi putanje, statusi i SHA-256 hashovi bili u ispravnim stupcima (`Lokacija`, `Status`, `Dokazna_vrijednost`).
+   - Dopuniti prazno polje datuma/oznake u **`E-179`** (`SN 05/26`, usp. `E-356`) i izračunati preostale SHA-256 hashove umjesto placeholdera (**`E-198`, `E-333`, `E-343`, `E-350`, `E-352`, `E-364`–`E-368`, `E-372`**).
+2. **Čišćenje korijenske mape (`C:\Users\zeljk\dosje-koromacno`):**
+   - Obrisati privremene datoteke (`how --stat*`, `neu 87.txt`, `izlazTxt`, prazni `cjeloviti_git_actions_timeline.json`).
+   - Dodati `stanje_*.txt`, `stanje_*.csv`, `tree_*.txt`, `struktura.txt` i `~$*` / `.~lock*` u `.gitignore`.
+   - Premjestiti zastarjele snimke iz listopada (`Evidence_Matrix_CANON_13-10.csv`, `*.OLD`, `README_14-10.md`) u `_ARHIVA_2026/`.
+3. **Priprema za sjednicu Općinskog vijeća Raše (siječanj 2027.):**
+   - Pripremiti vijećnicima sažeti pravni paket temeljen na presudi **VUS RH `Usž-2061/2023-4` (`E-351`)**, **čl. 151. st. 3. PPIŽ-a (`E-363`)** i statusu zone **`I1` (`E-342`)** radi donošenja izričite zabrane novih zahvata oporabe otpada i prenamjene u `IS`.
+4. **Praćenje upravnog nadzora i rokova po žalbama:**
+   - Pratiti postupanje MZOZT-a i DIRH-a po zahtjevu za ukidanje/ništavost dozvola od 19.12.2026. (`E-353`), rok Istarske županije po ustupljenom zahtjevu za Vanjski plan CZ (`E-346`, rok `31.12.2026.`), rok DZS/HZJZ (`E-216`) te rješavanje svih **15 žalbi** kod Povjerenice za informiranje (`R-008`).
+5. **Završni audit i GitHub sinkronizacija:**
+   - Pokrenuti hash i link provjeru nakon sanacije matrice, ažurirati `README.md` (pomaknuti presjek s `E-343` na **`E-372`**) i `CHANGELOG.md` te napraviti čist `git commit` + `push`.
+
 **Stanje presjeka:** 02.12.2026.
 **Repozitorij:** [Zeljk018Bratic/dosje-koromacno](https://github.com/Zeljk018Bratic/dosje-koromacno)
 **Primarni registar dokaza:** `docs/evidence/Evidence_Matrix_CANON_v2.csv`
