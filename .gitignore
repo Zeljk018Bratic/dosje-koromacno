@@ -47,3 +47,9 @@ docs/lucijan_nastavi.md
 *.zip
 *.rar
 *.7z
+stanje_*.txt
+stanje_*.csv
+tree_*.txt
+struktura.txt
+~$*
+.~lock*
